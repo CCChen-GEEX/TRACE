@@ -29,7 +29,7 @@ Place the downloaded `data/` and `cache/` directories in the repository root, ne
 Google Drive provides two pretrained checkpoints in `cache/checkpoints/`:
 
 - `graphclip.pt` is the [GraphCLIP](https://github.com/ZhuYun97/GraphCLIP) checkpoint used by default in TRACE evaluation.
-- `DCGFM_graphclip.pt` contains weights produced by the separate DCGFM model described in *Advancing Graph Foundation Models: A Data-Centric Perspective* (Li et al., KDD 2025). Please cite that work if you use this checkpoint:
+- `DCGFM_graphclip.pt` contains weights produced by the separate DCGFM model described in *Advancing Graph Foundation Models: A Data-Centric Perspective* (Li et al., KDD 2025). We trained this checkpoint in approximately four hours on four NVIDIA A800 GPUs using the authors' publicly released code. Please cite that work if you use this checkpoint:
 
   ```bibtex
   @inproceedings{li2025advancing,
