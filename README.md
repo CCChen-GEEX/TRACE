@@ -12,12 +12,21 @@
 
 ## 🔧 Setup
 
-Use Python 3.10. Download `TRACE-assets.tar.gz` and place it in the repository root.
+### Environment
+
+Use Python 3.10 and install the dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Data preparation
+
+Download `TRACE-assets.tar.gz` and place it in the repository root.
 The archive includes all ten datasets, the [GraphCLIP checkpoint](https://drive.google.com/file/d/178RikDLXPy-4eMGDhG5V6RzmlJhp-8fy/view?usp=sharing),
 and the MiniLM encoder and tokenizer (`sentence-transformers/all-MiniLM-L6-v2`).
 
 ```bash
-python -m pip install -r requirements.txt
 tar -xzf TRACE-assets.tar.gz
 ```
 
@@ -25,6 +34,8 @@ Keep the extracted `data/` and `cache/` directories next to `evaluate.py`.
 Once the dependencies are installed, evaluation works offline.
 
 ## 🚀 Run
+The main evaluation program is `evaluate.py`. Use the following commands for a clean graph, an attacked graph, or the full suite:
+
 
 ```bash
 # Clean graph
@@ -54,3 +65,15 @@ Iteration 0 is the GraphCLIP baseline. The last iteration is the TRACE result.
 [Dataset settings](configs/datasets.json) apply across all conditions for each dataset.
 Use `python evaluate.py --dataset actor --show-config` to inspect them.
 The [TRACE implementation](utils/anti_attack.py) uses the same update rule for all ten datasets.
+
+## 📰 Updates
+
+2026-12-17: Organized the setup, data preparation, and evaluation instructions and added the figures.
+
+## 📚 Reference
+
+TRACE uses GraphCLIP as its backbone. See [GraphCLIP: Enhancing Transferability in Graph Foundation Models for Text-Attributed Graphs](https://arxiv.org/abs/2410.10329).
+
+## Acknowledgement
+
+We thank the authors of [GraphCLIP](https://github.com/ZhuYun97/GraphCLIP), [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), and the dataset creators for making their work available.
