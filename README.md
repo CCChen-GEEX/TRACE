@@ -24,7 +24,22 @@ python -m pip install -r requirements.txt
 
 Download the TRACE resources from https://drive.google.com/drive/folders/1t8mWROrO6Yu1vzwVGZpMTJyRkGlpae2Z.
 
-Place the downloaded `data/` and `cache/` directories in the repository root, next to `evaluate.py`. The resources include all ten datasets, the GraphCLIP checkpoint (see [GraphCLIP source code](https://github.com/ZhuYun97/GraphCLIP)), and the MiniLM encoder and tokenizer (`sentence-transformers/all-MiniLM-L6-v2`).
+Place the downloaded `data/` and `cache/` directories in the repository root, next to `evaluate.py`. The resources include all ten datasets and the MiniLM encoder and tokenizer (`sentence-transformers/all-MiniLM-L6-v2`).
+
+Google Drive provides two pretrained checkpoints in `cache/checkpoints/`:
+
+- `graphclip.pt` is the [GraphCLIP](https://github.com/ZhuYun97/GraphCLIP) checkpoint used by default in TRACE evaluation.
+- `DCGFM_graphclip.pt` contains weights produced by the separate DCGFM model described in *Advancing Graph Foundation Models: A Data-Centric Perspective* (Li et al., KDD 2025). Please cite that work if you use this checkpoint:
+
+  ```bibtex
+  @inproceedings{li2025advancing,
+    title={Advancing graph foundation models: A data-centric perspective},
+    author={Li, Yuhan and Wang, Yuyao and Tang, Jianheng and Chang, Heng and Ren, Yuxiang and Li, Jia},
+    booktitle={Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
+    pages={1635--1646},
+    year={2025}
+  }
+  ```
 
 Once the dependencies are installed, evaluation works offline.
 
