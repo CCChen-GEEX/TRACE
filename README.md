@@ -22,15 +22,10 @@ python -m pip install -r requirements.txt
 
 ### Data preparation
 
-Download `TRACE-assets.tar.gz` and place it in the repository root.
-The archive includes all ten datasets, the GraphCLIP checkpoint (see the [GraphCLIP source code](https://github.com/ZhuYun97/GraphCLIP)),
-and the MiniLM encoder and tokenizer (`sentence-transformers/all-MiniLM-L6-v2`).
+Download the TRACE resources from https://drive.google.com/drive/folders/1t8mWROrO6Yu1vzwVGZpMTJyRkGlpae2Z.
 
-```bash
-tar -xzf TRACE-assets.tar.gz
-```
+Place the downloaded `data/` and `cache/` directories in the repository root, next to `evaluate.py`. The resources include all ten datasets, the GraphCLIP checkpoint (see [GraphCLIP source code](https://github.com/ZhuYun97/GraphCLIP)), and the MiniLM encoder and tokenizer (`sentence-transformers/all-MiniLM-L6-v2`).
 
-Keep the extracted `data/` and `cache/` directories next to `evaluate.py`.
 Once the dependencies are installed, evaluation works offline.
 
 ## 🚀 Run
