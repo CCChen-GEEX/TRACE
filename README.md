@@ -23,7 +23,7 @@ python -m pip install -r requirements.txt
 ### Data preparation
 
 Download `TRACE-assets.tar.gz` and place it in the repository root.
-The archive includes all ten datasets, the [GraphCLIP checkpoint](https://drive.google.com/file/d/178RikDLXPy-4eMGDhG5V6RzmlJhp-8fy/view?usp=sharing),
+The archive includes all ten datasets, the GraphCLIP checkpoint (see the [GraphCLIP source code](https://github.com/ZhuYun97/GraphCLIP)),
 and the MiniLM encoder and tokenizer (`sentence-transformers/all-MiniLM-L6-v2`).
 
 ```bash
