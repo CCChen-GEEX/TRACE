@@ -1,9 +1,16 @@
 # TRACE
 
-TRACE adjusts each test node's neighborhood for zero-shot classification with a frozen GraphCLIP model.
-It uses spectral entropy to select neighborhoods and feature gradients to rank edge updates.
+**Overview:** TRACE adjusts each test node's neighborhood for zero-shot classification with a frozen GraphCLIP model. It uses spectral entropy to select neighborhoods and feature gradients to rank edge updates.
 
-## Setup
+## 🖼️ Framework
+
+![TRACE framework](https://github.com/user-attachments/assets/fe056bc5-2528-4dbc-b775-793631224557)
+
+## 🧩 Toy Example
+
+![Toy example](https://github.com/user-attachments/assets/fdb6dd26-0a2f-4124-bb4f-b217311f72b7)
+
+## 🔧 Setup
 
 Use Python 3.10. Download `TRACE-assets.tar.gz` and place it in the repository root.
 The archive includes all ten datasets, the [GraphCLIP checkpoint](https://drive.google.com/file/d/178RikDLXPy-4eMGDhG5V6RzmlJhp-8fy/view?usp=sharing),
@@ -17,7 +24,7 @@ tar -xzf TRACE-assets.tar.gz
 Keep the extracted `data/` and `cache/` directories next to `evaluate.py`.
 Once the dependencies are installed, evaluation works offline.
 
-## Evaluation
+## 🚀 Run
 
 ```bash
 # Clean graph
@@ -37,7 +44,7 @@ Use `--seeds 0 --limit 8` for a quick check. The default seeds are 0 through 4.
 Each JSON file in `results/` records the settings and accuracy per seed and iteration.
 Iteration 0 is the GraphCLIP baseline. The last iteration is the TRACE result.
 
-## Datasets
+## 📊 Datasets
 
 | Datasets | Available graphs |
 | --- | --- |
