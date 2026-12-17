@@ -74,6 +74,18 @@ The [TRACE implementation](utils/anti_attack.py) uses the same update rule for a
 
 TRACE uses GraphCLIP as its backbone. See [GraphCLIP: Enhancing Transferability in Graph Foundation Models for Text-Attributed Graphs](https://arxiv.org/abs/2410.10329).
 
+### TRACE citation
+
+```bibtex
+@inproceedings{
+chen2026test,
+title={Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models},
+author={Chen, Chunchun and Luo, Zhen and Wei, Xing and Zhang, Yuxing and Cao, Xiaofeng and Fan, Rui and Singh, Ambuj  and Ye, Wei},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026}
+}
+```
+
 ## Acknowledgement
 
 We thank the authors of [GraphCLIP](https://github.com/ZhuYun97/GraphCLIP), [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), and the dataset creators for making their work available.
