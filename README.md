@@ -72,7 +72,7 @@ The [TRACE implementation](utils/anti_attack.py) uses the same update rule for a
 
 ## 📚 Reference
 
-TRACE uses GraphCLIP as its backbone. See [GraphCLIP: Enhancing Transferability in Graph Foundation Models for Text-Attributed Graphs](https://arxiv.org/abs/2410.10329).
+TRACE uses GraphCLIP as its backbone. See [GraphCLIP: Enhancing Transferability in Graph Foundation Models for Text-Attributed Graphs](https://doi.org/10.1145/3696410.3714801).
 
 ### TRACE citation
 
@@ -88,4 +88,14 @@ year={2026}
 
 ## Acknowledgement
 
-We thank the authors of [GraphCLIP](https://github.com/ZhuYun97/GraphCLIP), [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), and the dataset creators for making their work available.
+We thank the authors of [GraphCLIP](https://github.com/ZhuYun97/GraphCLIP) for making their work available. Please consider citing their paper:
+
+```bibtex
+@inproceedings{zhu2025graphclip,
+  title={Graphclip: Enhancing transferability in graph foundation models for text-attributed graphs},
+  author={Zhu, Yun and Shi, Haizhou and Wang, Xiaotang and Liu, Yongchao and Wang, Yaoke and Peng, Boci and Hong, Chuntao and Tang, Siliang},
+  booktitle={Proceedings of the ACM on Web Conference 2025},
+  pages={2183--2197},
+  year={2025}
+}
+```
