@@ -1,0 +1,1201 @@
+class_name,class_index,description_index,fine_grained_description
+World,0,0,which examines the domestication of plants and animals during the Neolithic Revolution across multiple world regions.
+World,0,1,which investigates the urban revolution in ancient Sumer and the rise of city-states like Uruk.
+World,0,2,which analyzes the development and significance of cuneiform writing for Mesopotamian administration.
+World,0,3,which explores the religious and political symbolism embedded in Old Kingdom Egyptian pyramid complexes.
+World,0,4,which studies the standardized weights and drainage systems of the Indus Valley civilization.
+World,0,5,which traces the diffusion of chariot technology and composite bows across Afro-Eurasia in the Bronze Age.
+World,0,6,which compares Minoan palace economies with Mycenaean warrior societies in the Aegean Bronze Age.
+World,0,7,which examines the Shang dynasty's use of oracle bone divination and early Chinese state formation.
+World,0,8,which surveys the Vedic period in South Asia and the composition of early Sanskrit texts.
+World,0,9,which analyzes the imperial administration and road networks of the Achaemenid Persian Empire.
+World,0,10,which explores the philosophical and scientific contributions of Classical Athens in the fifth century BCE.
+World,0,11,which studies the political transformation of the Roman Republic into the Principate under Augustus.
+World,0,12,which examines Ashoka's adoption of Buddhism and its impact on Mauryan imperial ideology.
+World,0,13,which investigates the construction of the Terracotta Army and the Qin dynasty's legalist unification of China.
+World,0,14,which traces the Silk Road's role in facilitating trade between the Han Dynasty and Central Asia.
+World,0,15,which explores Meroitic civilization and the Kingdom of Kush's interactions with Pharaonic Egypt.
+World,0,16,which analyzes the emergence and spread of Bantu-speaking communities across sub-Saharan Africa.
+World,0,17,which studies the Kingdom of Aksum's adoption of Christianity and its coinage as political propaganda.
+World,0,18,"which examines the collapse of the Western Roman Empire through a lens of political, economic, and military factors."
+World,0,19,which investigates the reign of Justinian I and the codification of Roman law in the Byzantine Empire.
+World,0,20,which explores the early Islamic conquests and the formation of the Umayyad Caliphate.
+World,0,21,which studies the Carolingian Empire's administrative reforms and cultural revival under Charlemagne.
+World,0,22,which analyzes the cosmopolitan culture of Tang dynasty China and its Silk Road connections.
+World,0,23,which traces the maritime expansion and settlement patterns of the Vikings across the North Atlantic.
+World,0,24,which examines the translation movement at the Abbasid House of Wisdom in Baghdad.
+World,0,25,which investigates the trans-Saharan gold and salt trade of the Ghana Empire.
+World,0,26,which studies the development of feudalism and the samurai class under the Kamakura shogunate in Japan.
+World,0,27,"which analyzes the Crusades through Muslim, Jewish, and Byzantine perspectives."
+World,0,28,which explores the Mongol Empire's creation of the Pax Mongolica and its impact on Eurasian trade.
+World,0,29,which traces the Swahili city-states' role in Indian Ocean commerce and Islamic scholarship.
+World,0,30,which examines the demographic and social consequences of the Black Death in fourteenth-century Afro-Eurasia.
+World,0,31,which studies the rise of the Aztec Triple Alliance and the tribute-based economy of Tenochtitlan.
+World,0,32,which analyzes the Inca road system and quipu as tools of imperial integration.
+World,0,33,which explores the Italian Renaissance's revival of classical humanism and its artistic innovations.
+World,0,34,which investigates the Ming dynasty's Zheng He maritime expeditions and their diplomatic goals.
+World,0,35,which studies the Ottoman devshirme system and the military-administrative structure of the empire.
+World,0,36,which examines the causes and political consequences of the Protestant Reformation in Europe.
+World,0,37,"which traces the Columbian Exchange of crops, livestock, and pathogens between the New and Old Worlds."
+World,0,38,which analyzes the scale and impact of the transatlantic slave trade on West and Central African societies.
+World,0,39,which investigates Mughal emperor Akbar's religious policies and syncretic court culture.
+World,0,40,which explores the Scientific Revolution's challenge to geocentric cosmology and scholasticism.
+World,0,41,which studies the Enlightenment's political philosophy and its diffusion across the Atlantic world.
+World,0,42,which examines the Seven Years' War as the first truly global conflict for imperial dominance.
+World,0,43,which analyzes the American Revolution within the broader context of Atlantic revolutions.
+World,0,44,which investigates the radical phase of the French Revolution and the rise of the Terror.
+World,0,45,which explores the origins of the Industrial Revolution in Britain and its transformation of global labor.
+World,0,46,which studies the Napoleonic Wars and the spread of nationalism and legal reform across Europe.
+World,0,47,which traces the Haitian Revolution and its influence on abolitionist movements.
+World,0,48,which examines the Meiji Restoration's rapid modernization and industrialization of Japan.
+World,0,49,which analyzes the Scramble for Africa and the Berlin Conference's arbitrary colonial borders.
+World,0,50,which investigates the Opium Wars and the imposition of unequal treaties on Qing China.
+World,0,51,which explores Otto von Bismarck's unification of Germany and the European balance of power.
+World,0,52,"which studies the causes of World War I, including alliance systems and imperial rivalries."
+World,0,53,which examines the Russian Revolution of 1917 and the establishment of the Soviet state.
+World,0,54,which analyzes the Treaty of Versailles and the remaking of the post-World War I geopolitical order.
+World,0,55,which investigates the Great Depression's global economic impact and political radicalization.
+World,0,56,which explores the rise of fascism in Italy and National Socialism in Germany during the interwar period.
+World,0,57,"which studies the Holocaust through perpetrator, victim, and bystander historiographies."
+World,0,58,"which examines the Pacific Theater of World War II, including island-hopping campaigns and atomic weapons."
+World,0,59,which traces decolonization movements in South Asia and Africa after 1945.
+World,0,60,"which analyzes the origins and flashpoints of the Cold War, from the Berlin Blockade to the Korean War."
+World,0,61,which investigates the Chinese Communist Revolution and the consolidation of power under Mao Zedong.
+World,0,62,which explores the Bandung Conference and the emergence of the Non-Aligned Movement.
+World,0,63,which examines the global dimensions of the U.S. Civil Rights Movement and its human rights legacy.
+World,0,64,which studies the Cuban Missile Crisis and the dynamics of Cold War nuclear brinkmanship.
+World,0,65,which analyzes the Vietnam War as a protracted Cold War proxy conflict and its global protest movements.
+World,0,66,which investigates the Cultural Revolution in China and its catastrophic social and cultural disruption.
+World,0,67,which explores the 1970s oil crises and the restructuring of the global economy.
+World,0,68,which studies the Iranian Revolution of 1979 and the rise of political Islam as a transnational force.
+World,0,69,which examines the end of apartheid in South Africa and the negotiated transition to majority rule.
+World,0,70,which analyzes the collapse of the Soviet Union and the dissolution of the Eastern Bloc through political economy.
+World,0,71,which investigates the 1994 Rwandan Genocide and the failure of international intervention.
+World,0,72,which traces European integration from the Schuman Declaration to the establishment of the European Union.
+World,0,73,which explores China's economic reforms under Deng Xiaoping and its re-entry into global markets.
+World,0,74,which studies the Arab Spring uprisings and their divergent outcomes across the Middle East and North Africa.
+World,0,75,which examines the global War on Terror following September 11 and its long-term geopolitical effects.
+World,0,76,"which analyzes the digital revolution in historical context, comparing it to the impact of the printing press."
+World,0,77,which applies world-systems theory to the rise and current reconfiguration of global core-periphery relations.
+World,0,78,"which uses comparative methods to study empire-building strategies of the Roman, Mongol, and British empires."
+World,0,79,which employs environmental history to investigate the Little Ice Age and its societal impacts worldwide.
+World,0,80,which traces the history of pandemics from the Plague of Justinian to the COVID-19 crisis.
+World,0,81,which investigates women's roles and gender structures in world history from prehistory to modernity.
+World,0,82,which studies the global history of slavery and abolition movements from antiquity to the nineteenth century.
+World,0,83,"which examines the evolution of international financial systems, from the gold standard to cryptocurrency."
+World,0,84,which explores the great Atlantic migrations of the nineteenth century and their demographic effects.
+World,0,85,which traces the development of international human rights law after the Nuremberg Trials.
+World,0,86,which analyzes the Indian Ocean trade network as a long-lasting intercultural maritime arena.
+World,0,87,"which studies the Silk Road's transmission of papermaking, gunpowder, and other technologies."
+World,0,88,which investigates Polynesian voyaging and settlement of Remote Oceania through archaeology and oral tradition.
+World,0,89,which examines the introduction of New World crops and their role in Eurasian population growth.
+World,0,90,which evaluates the historiography of the “Great Divergence” between Europe and East Asia.
+World,0,91,which applies quantitative history methods to reconstruct precolonial African trade routes and demography.
+World,0,92,which explores the printing press as an agent of the Reformation and catalyst for mass literacy.
+World,0,93,which analyzes the global arms trade's role in fueling both interstate and civil conflicts since 1945.
+World,0,94,"which studies cultural and scholarly exchanges along the trans-Saharan routes, focusing on Timbuktu."
+World,0,95,which examines the Mesoamerican ballgame as political ritual and reflection of social hierarchy.
+World,0,96,which investigates the Himalayan region as a zone of imperial contact and competition.
+World,0,97,which explores Indigenous Australian deep history and the concept of Dreamtime before European settlement.
+World,0,98,which analyzes the use of war elephants in ancient and medieval armies from India to the Mediterranean.
+World,0,99,which engages with postcolonial theory to critique Western-centric narratives of historical progress.
+Americas,1,0,which examines the Pre-Columbian Mississippian culture and its complex chiefdoms centered at Cahokia.
+Americas,1,1,which analyzes the political and economic structures of the Aztec Triple Alliance before European contact.
+Americas,1,2,which explores the Inca Empire's administrative systems and the quipu recording method.
+Americas,1,3,which investigates the Norse colonization attempts at L'Anse aux Meadows and their eventual abandonment.
+Americas,1,4,which chronicles the voyages of Christopher Columbus and the initiation of the Columbian Exchange.
+Americas,1,5,which studies the Treaty of Tordesillas and its role in dividing the New World between Spain and Portugal.
+Americas,1,6,"which focuses on the Spanish conquest of the Mexica, led by Hernán Cortés and his indigenous allies."
+Americas,1,7,which details the fall of the Inca Empire to Francisco Pizarro and the subsequent colonial reorganization.
+Americas,1,8,which traces the development of the transatlantic slave trade and its demographic impact on the Americas.
+Americas,1,9,which examines the encomienda system and its effects on indigenous labor and population decline.
+Americas,1,10,which analyzes the Jesuit missions in Paraguay and their unique socio-economic experiment with the Guaraní.
+Americas,1,11,which explores the French fur trade network in New France and its alliance with the Huron-Wendat.
+Americas,1,12,which details the founding of Jamestown in 1607 and the tobacco-based economy of the Virginia Colony.
+Americas,1,13,which investigates the Mayflower Compact and the early governance of Plymouth Colony.
+Americas,1,14,which covers the Dutch colonization of New Netherland and its legacy of tolerance and commerce.
+Americas,1,15,which studies the Pueblo Revolt of 1680 and its temporary expulsion of Spanish settlers from New Mexico.
+Americas,1,16,"which examines the Atlantic World paradigm to understand interconnected histories of Africa, Europe, and the Americas."
+Americas,1,17,which investigates the Salem witch trials within the context of Puritan religious anxiety and social tensions.
+Americas,1,18,which analyzes the economic theory of mercantilism and its influence on colonial trade regulations.
+Americas,1,19,which explores the Bourbon Reforms in Spanish America and their centralizing impact on colonial administration.
+Americas,1,20,which examines the role of the Catholic Church in the Spanish colonies through the Inquisition and education.
+Americas,1,21,which details the Seven Years' War in North America and its role in reshaping imperial power dynamics.
+Americas,1,22,which analyzes Pontiac's Rebellion and the British Proclamation of 1763 restricting colonial expansion.
+Americas,1,23,"which traces the ideological origins of the American Revolution, including republicanism and the Enlightenment."
+Americas,1,24,which studies the Boston Tea Party as a pivotal act of colonial resistance against British taxation.
+Americas,1,25,which examines the Declaration of Independence as a rhetorical and political document justifying separation.
+Americas,1,26,"which explores the military strategies and key battles of the American Revolutionary War, such as Saratoga and Yorktown."
+Americas,1,27,which analyzes the Articles of Confederation and the early challenges of U.S. national governance.
+Americas,1,28,which focuses on the Constitutional Convention of 1787 and the compromises over slavery and representation.
+Americas,1,29,which studies the Haitian Revolution and its profound impact on slavery and colonialism in the Americas.
+Americas,1,30,which examines the Louisiana Purchase and its doubling of U.S. territory under Jeffersonian agrarianism.
+Americas,1,31,which investigates the War of 1812 and its consequences for U.S.-British relations and indigenous sovereignty.
+Americas,1,32,which analyzes the Monroe Doctrine and its long-term influence on U.S. foreign policy in the Western Hemisphere.
+Americas,1,33,which explores the Mexican War of Independence and the leadership of figures like Miguel Hidalgo and José María Morelos.
+Americas,1,34,which details Simón Bolívar's Gran Colombia project and the challenges of post-colonial unification in South America.
+Americas,1,35,which examines the Brazilian independence process under Dom Pedro I and its relatively bloodless transition.
+Americas,1,36,which studies the Trail of Tears and the forced removal of the Cherokee and other southeastern nations.
+Americas,1,37,"which analyzes the California Gold Rush and its transformative effects on migration, economy, and indigenous displacement."
+Americas,1,38,which explores the Underground Railroad as a network of resistance to slavery and its central figures like Harriet Tubman.
+Americas,1,39,which details the Dred Scott v. Sandford decision and its legal rationale on citizenship and property.
+Americas,1,40,"which examines the causes of the U.S. Civil War, focusing on sectionalism, states' rights, and the expansion of slavery."
+Americas,1,41,which analyzes Abraham Lincoln's Emancipation Proclamation as a strategic war measure and its limitations.
+Americas,1,42,"which investigates Reconstruction's policies, including the Freedmen's Bureau and the 13th, 14th, and 15th Amendments."
+Americas,1,43,which studies the War of the Triple Alliance and its devastating demographic and territorial consequences for Paraguay.
+Americas,1,44,which examines the Canadian Confederation of 1867 and the political compromises that united the provinces.
+Americas,1,45,which explores the U.S. transcontinental railroad's construction and its facilitation of westward expansion and economic integration.
+Americas,1,46,which details the Dawes Act and its effort to assimilate Native Americans through individual land allotment.
+Americas,1,47,"which analyzes the Porfiriato in Mexico, a period of modernization, foreign investment, and authoritarian rule under Porfirio Díaz."
+Americas,1,48,"which studies the Spanish-American War and the subsequent U.S. acquisition of Puerto Rico, Guam, and the Philippines."
+Americas,1,49,which examines the Platt Amendment and its establishment of U.S. hegemony over Cuba.
+Americas,1,50,which investigates the Panama Canal's construction and its geopolitical and economic significance for hemispheric trade.
+Americas,1,51,"which explores the Mexican Revolution and its multifaceted class, agrarian, and nationalist dimensions under leaders like Zapata and Villa."
+Americas,1,52,"which analyzes the New Deal's impact on U.S. society, labor relations, and the expansion of the federal government."
+Americas,1,53,which studies the internment of Japanese Americans during World War II through the lens of civil liberties and national security.
+Americas,1,54,which examines the Manhattan Project's development in the U.S. and its culmination in the atomic bombings of Hiroshima and Nagasaki.
+Americas,1,55,"which details the impact of the Cold War on Latin America, including U.S. interventions and the spread of authoritarian regimes."
+Americas,1,56,"which analyzes the Cuban Revolution, Fidel Castro's rise to power, and the subsequent Bay of Pigs Invasion and Missile Crisis."
+Americas,1,57,"which explores the Civil Rights Movement in the United States, highlighting the Montgomery Bus Boycott and the March on Washington."
+Americas,1,58,which studies the military regimes in Argentina during the Dirty War and their legacies of human rights abuses.
+Americas,1,59,which investigates the Canadian Quiet Revolution and the secularization and modernization of Quebec society.
+Americas,1,60,which examines the North American Free Trade Agreement (NAFTA) and its economic integration across the continent.
+Americas,1,61,which analyzes the Zapatista uprising in Chiapas and its demands for indigenous rights in the context of neoliberal globalization.
+Americas,1,62,which explores the role of indigenous languages as primary sources for reconstructing pre-contact and colonial histories.
+Americas,1,63,"which discusses oral history methodologies for recovering subaltern voices in the Americas, such as enslaved and indigenous communities."
+Americas,1,64,"which applies environmental history approaches to the Dust Bowl and its interaction between agriculture, climate, and migration."
+Americas,1,65,which uses Atlantic history frameworks to examine the creolization of cultures in port cities like New Orleans and Cartagena.
+Americas,1,66,which analyzes the history of cartography and how European mapmaking reflected imperial ambitions in the Americas.
+Americas,1,67,which investigates gender history through the analysis of women's roles in colonial textile production and domestic economies.
+Americas,1,68,which applies an economic history approach to the Potosí silver mines and their global inflationary effects.
+Americas,1,69,which examines the diplomatic history of the Good Neighbor Policy and its recalibration of U.S.-Latin American relations.
+Americas,1,70,which studies the history of medicine by exploring the yellow fever eradication campaigns in Havana under Walter Reed.
+Americas,1,71,"which applies comparative slavery studies to contrast plantation systems in the U.S. South, Cuba, and Brazil."
+Americas,1,72,which uses microhistory methods to reconstruct the life of a single enslaved woman through court records in colonial Peru.
+Americas,1,73,which analyzes the history of architecture through the evolution of the Spanish missions in California.
+Americas,1,74,which explores intellectual history through the transcendentalist movement and its critique of American materialism.
+Americas,1,75,which investigates the history of print culture through the role of broadsides and pamphlets in the American Revolution.
+Americas,1,76,which applies digital humanities methods to map the spatial dynamics of the transatlantic slave trade voyages.
+Americas,1,77,which studies diplomatic history through the XYZ Affair and the quasi-war with France under the Adams administration.
+Americas,1,78,which examines the War on Drugs as a historically constructed policy and its militarization effects in Colombia and Mexico.
+Americas,1,79,which analyzes the history of science through the development of agronomy and the Green Revolution in Mexico.
+Americas,1,80,which investigates the labor history of the Industrial Workers of the World and the Ludlow Massacre in the U.S.
+Americas,1,81,which applies a postcolonial lens to analyze the Haitian state's forced indemnity payment to France for lost slave property.
+Americas,1,82,which explores urban history by studying the suburbanization of the United States post-World War II and the role of the GI Bill.
+Americas,1,83,"which uses food history to trace the global diffusion and cultural adaptation of corn, potatoes, and chilies from the Americas."
+Americas,1,84,which details the legal history of the Marshall Trilogy and its definition of tribal sovereignty within the U.S. constitutional framework.
+Americas,1,85,"which examines the history of childhood in the Americas, contrasting child labor in industrial mills with pre-industrial family economies."
+Americas,1,86,which studies religious history through the Great Awakening and its democratizing effect on colonial American society.
+Americas,1,87,which applies memory studies to analyze the public commemorations and monuments of the U.S. Civil War's Lost Cause narrative.
+Americas,1,88,which explores the historical geography of the Caribbean’s plantation islands and the environmental transformation for sugar monoculture.
+Americas,1,89,which investigates the history of photography and its role in shaping public opinion during the Great Depression via the FSA project.
+Americas,1,90,which uses a global history approach to situate the American Revolution within a wider age of Atlantic revolutions.
+Americas,1,91,"which analyzes the history of the U.S.-Mexico border, not as a fixed line, but as a fluid region shaped by migration and capital."
+Americas,1,92,"which details the political history of populism in the Americas, contrasting the People's Party in the U.S. with Peronism in Argentina."
+Americas,1,93,"which examines the historiography of the American West, comparing Frederick Jackson Turner's frontier thesis with New Western History critiques."
+Americas,1,94,which applies an ethnic studies approach to understand Chicano activism in the 1960s and the demand for educational and land rights.
+Americas,1,95,which investigates the economic transformation of Brazil through the coffee cycle and its transition to an Old Republic.
+Americas,1,96,"which explores the diplomatic negotiations leading to the Alaska Purchase and its initial characterization as ""Seward's Folly."
+Americas,1,97,which studies the legacy of residential schooling for indigenous children in Canada and the United States as a policy of assimilation.
+Americas,1,98,"which analyzes the role of baseball in the Americas as a cultural practice reflecting imperialism, identity, and integration."
+Americas,1,99,which interrogates archival silences in the historical record to uncover queer experiences in early 20th-century Harlem.
+Asia,2,0,"which examines the role of the Silk Road in facilitating trade and cultural exchange between China, Central Asia, and the Mediterranean world from the 2nd century BCE to the 15th century CE."
+Asia,2,1,"which analyzes the impact of the Mongol invasions under Genghis Khan and his successors on the political landscapes of 13th-century Asia, from China to Persia."
+Asia,2,2,"which explores the development and spread of Buddhism from its origins in India to East and Southeast Asia, focusing on doctrinal adaptations and monastic institutions."
+Asia,2,3,"which investigates the administrative systems and legal codes of the Tang Dynasty in China, highlighting the equal-field system and the code of law."
+Asia,2,4,"which traces the maritime trading networks of the Indian Ocean, emphasizing the role of monsoon winds and the exchange of goods between East Africa, Arabia, India, and Southeast Asia prior to European dominance."
+Asia,2,5,"which studies the cultural and scientific achievements of the Abbasid Caliphate’s House of Wisdom in Baghdad, and its role in preserving and advancing Greek, Persian, and Indian knowledge."
+Asia,2,6,"which assesses the consequences of the Meiji Restoration in Japan, including rapid industrialization, military modernization, and the transformation of the social order."
+Asia,2,7,"which examines the historiography of the partition of British India in 1947, focusing on communal violence, mass migration, and its long-term impact on South Asian geopolitics."
+Asia,2,8,which analyzes the role of Confucian statecraft in shaping the bureaucracy and civil service examination system of imperial China from the Han to the Qing dynasty.
+Asia,2,9,"which investigates the rise and fall of the Khmer Empire in Southeast Asia, with emphasis on Angkor Wat’s architectural and hydrological innovations."
+Asia,2,10,which explores the economic and cultural significance of the spice trade in the Maluku Islands (Moluccas) and its influence on global exploration and colonization.
+Asia,2,11,"which examines the Taiping Rebellion in 19th-century China as a millenarian movement challenging the Qing dynasty, analyzing its religious, social, and military dimensions."
+Asia,2,12,which delves into the historiography of the Aryan migration debate and its impact on the understanding of early Vedic civilization in the Indian subcontinent.
+Asia,2,13,"which traces the development of samurai ethics and the bushido code in feudal Japan, and its reinterpretation during the modernization of the army in the late 19th century."
+Asia,2,14,"which evaluates the role of women in the nationalist movements of early 20th-century Asia, focusing on figures like Sarojini Naidu in India and Qiu Jin in China."
+Asia,2,15,"which studies the transformation of the Silk Road cities such as Samarkand and Bukhara under Timurid rule, examining urban planning, art, and astronomy."
+Asia,2,16,"which analyzes the Opium Wars between Britain and China, focusing on the economic imbalances created by the tea and opium trade and their long-term political repercussions."
+Asia,2,17,"which explores the diffusion of Islam into Southeast Asia through merchant networks and Sufi orders, and the syncretism with local traditions in places like Java and Sumatra."
+Asia,2,18,"which examines the environmental history of the Aral Sea disaster, linking Soviet agricultural policies in Central Asia to ecological and social crises."
+Asia,2,19,"which investigates the methods of historical archaeology used to reconstruct the Indus Valley Civilization, analyzing urban planning in Mohenjo-daro and Harappa."
+Asia,2,20,"which considers the impact of the Korean War on the division of the Korean peninsula, focusing on superpower intervention, civilian casualties, and the armistice that never ended."
+Asia,2,21,"which analyzes the historiography of the “Great Game” between the British and Russian empires in Central Asia during the 19th century, and its legacy for regional borders."
+Asia,2,22,"which studies the role of the Ramayana epic in shaping political legitimacy and cultural identity in Southeast Asian kingdoms, such as Ayutthaya and Angkor."
+Asia,2,23,"which examines the scientific and technological innovations of Song Dynasty China, including movable type printing, gunpowder development, and compass navigation."
+Asia,2,24,which traces the development of the caste system in India from ancient varna classifications to the complex jati structures under colonial and post-colonial rule.
+Asia,2,25,which evaluates the impact of Western imperialism on the Qing dynasty’s self-strengthening movement and the subsequent failures of reform.
+Asia,2,26,"which explores the influence of Sufi mysticism on the political and cultural life of the Delhi Sultanate, particularly under the Chishti order."
+Asia,2,27,"which analyzes the demographic and social consequences of the Mongol peace (Pax Mongolica) on cross-continental trade and disease transmission, including the Black Death."
+Asia,2,28,"which studies the maritime expeditions of Zheng He during the early Ming dynasty, assessing his fleet’s diplomatic and economic objectives rather than colonial ambitions."
+Asia,2,29,which examines the role of ayurvedic and unani medical systems in the Indian subcontinent and their encounter with colonial Western medicine.
+Asia,2,30,"which investigates the causes and effects of the Russo-Japanese War (1904-05), focusing on its implications for Asian nationalism and the global perception of non-Western powers."
+Asia,2,31,which analyzes the land reform policies in post-World War II Japan under the Allied Occupation and their role in dismantling the feudal landlord system.
+Asia,2,32,"which considers the impact of the Cultural Revolution (1966-76) on China’s intellectual and cultural heritage, including the destruction of historical relics and persecution of scholars."
+Asia,2,33,"which explores the history of pearl diving and trade in the Persian Gulf, linking economies of coastal communities in present-day UAE, Qatar, and Bahrain before oil discovery."
+Asia,2,34,"which studies the dissemination of Mahayana Buddhism along the Northern Silk Road, focusing on cave temple complexes like Mogao at Dunhuang."
+Asia,2,35,which evaluates the political philosophy of Kautilya’s Arthashastra and its influence on the Mauryan Empire’s statecraft under Chandragupta and Ashoka.
+Asia,2,36,"which traces the transformation of Vietnam from Chinese tributary state to independent dynastic rule, focusing on the Lý and Trần dynasties’ resistance to Mongol invasions."
+Asia,2,37,"which examines the role of memorials and commemorative rituals in maintaining ancestor worship traditions in East Asian societies, with a focus on Korea’s Jongmyo shrine."
+Asia,2,38,which analyzes the economic history of the Indian indigo trade and the peasant revolts against European planters in Bengal during the 19th century.
+Asia,2,39,"which investigates the development of Islamic legal theory in the Malay world, particularly the adaptation of Shafi’i jurisprudence in sultanates like Malacca."
+Asia,2,40,which explores the archaeological evidence for early Austronesian migrations from southern China to the islands of Southeast Asia and the Pacific.
+Asia,2,41,"which examines the role of the Chinese diaspora in Southeast Asia during the colonial period, focusing on their economic networks and cultural hybridity in cities like Singapore and Penang."
+Asia,2,42,"which analyzes the shift from the Caliphate to the Sultanate in medieval West Asia, examining the rise of military patronage states and iqta’ land grants."
+Asia,2,43,"which studies the history of Tibetan Buddhism’s establishment as a theocratic state under the Dalai Lamas, including its relations with Mongol and Manchu patrons."
+Asia,2,44,"which evaluates competing historiographical interpretations of the 1857 Indian Rebellion, viewing it variously as a mutiny, a war of independence, or a peasant uprising."
+Asia,2,45,which traces the long-term effects of the atomic bombings of Hiroshima and Nagasaki on Japan’s post-war pacifist constitution and nuclear trauma narratives.
+Asia,2,46,"which examines the evolution of Persianate court culture from the Samanids to the Mughals, emphasizing the role of poetry, miniature painting, and architecture."
+Asia,2,47,"which analyzes the role of water management and irrigation systems in the sustainability of agrarian empires, such as the Khmer baray or the qanat systems in Iran."
+Asia,2,48,"which explores the intellectual exchanges between Buddhist, Daoist, and Confucian thought during the Six Dynasties period in China and their impact on literary theory."
+Asia,2,49,which studies the impact of the British colonial “divide and rule” policies on ethnic identities and communal politics in late colonial Sri Lanka.
+Asia,2,50,which investigates the history of the Chinese examination system as a model of meritocracy and its influence on the Vietnamese and Korean mandarin systems.
+Asia,2,51,"which considers the role of trade diasporas, such as the Armenian merchant networks, in connecting Safavid Iran with Europe and Asia in the 17th century."
+Asia,2,52,"which analyzes the formation of national language policies in post-colonial Indonesia and Malaysia, focusing on the adoption of Malay/Indonesian as a unifying tool."
+Asia,2,53,which examines the technological diffusion of papermaking from Han China to the Islamic world and medieval Europe via Central Asian cities like Samarkand.
+Asia,2,54,"which explores the historical geography of the Ganges River basin in shaping urban centers, pilgrimage routes, and agricultural surpluses in North India."
+Asia,2,55,"which studies the role of secret societies, such as the Tiandihui (Heaven and Earth Society), in anti-Qing rebellions and overseas Chinese communities."
+Asia,2,56,"which evaluates the economic impact of the Manila Galleon trade linking the Philippines to Mexico, and the resulting flow of silver from the Americas to Asia."
+Asia,2,57,"which analyzes the historiography of Emperor Ashoka’s conversion to Buddhism and his policy of dhamma, debating whether it was pragmatic or genuinely spiritual."
+Asia,2,58,"which traces the architectural evolution of Hindu temple design from the Gupta period to the Chola dynasty, focusing on symbolic cosmology and urban function."
+Asia,2,59,"which examines the role of Central Asian nomadic confederations, such as the Xiongnu and the Huns, in triggering migrations and military innovations along Eurasian frontiers."
+Asia,2,60,"which investigates the impact of the Green Revolution on rice cultivation in South and Southeast Asia, including social and environmental consequences in countries like India and the Philippines."
+Asia,2,61,"which analyzes the political and cultural significance of the imperial cult in Japan’s State Shinto during the Meiji period, and its later diss establishment after WWII."
+Asia,2,62,"which studies the material culture of tea consumption in East Asia, tracing the history of tea ceremonies from Tang China to Japanese chanoyu and Korean darye."
+Asia,2,63,"which evaluates the role of Indian Ocean slave trade, particularly the transportation of African slaves to South Asia and the Middle East, before European abolition."
+Asia,2,64,"which explores the origins and influence of the Bhakti movement in medieval India, focusing on poet-saints like Kabir and Mirabai who challenged caste and gender norms."
+Asia,2,65,"which examines the Sino-Soviet split of the 1960s and its impact on communist movements across Asia, including ideological and military dimensions."
+Asia,2,66,"which traces the development of Arabic script adaptations for local languages like Persian, Urdu, and Malay Jawi, and their role in literary and administrative traditions."
+Asia,2,67,"which analyzes the causes and consequences of the 1971 Bangladesh Liberation War, including regional geopolitics, humanitarian crisis, and identity formation."
+Asia,2,68,"which studies the history of astronomy and observatories in Asia, from Ulugh Beg’s observatory in Samarkand to Jai Singh’s Jantar Mantars in India."
+Asia,2,69,which investigates the methodology of using oral histories to recover experiences of comfort women during World War II in Japanese-occupied Asia.
+Asia,2,70,which examines the role of Buddhist monastic institutions as economic landowners and banking centers in medieval China and Tibet.
+Asia,2,71,"which analyzes the historiography surrounding the decline of the Ottoman Empire, debating internal decay versus external pressures from European imperialism."
+Asia,2,72,"which explores the historical evolution of martial arts traditions in East Asia, linking Shaolin legends, military training, and national identity formation."
+Asia,2,73,"which studies the significance of the 1997 Asian Financial Crisis, its roots in currency speculation, and its socio-political impact on countries like Thailand and Indonesia."
+Asia,2,74,"which examines the cultural syncretism of the Sogdian traders along the Silk Road, drawing on archaeological finds from Panjakent to illustrate Zoroastrian, Buddhist, and Manichaean influences."
+Asia,2,75,"which analyzes the role of the Portuguese Estado da Índia in establishing a seaborne empire in Asia, focusing on trade, missionary work, and military strongholds like Goa and Malacca."
+Asia,2,76,which traces the continuity and change in Chinese village governance from the baojia system of imperial times to the commune system under Mao.
+Asia,2,77,which explores the intellectual contributions of medieval Islamic geographers like al-Idrisi and Ibn Battuta to the cartography of Asia and the Indian Ocean world.
+Asia,2,78,"which examines the impact of the Bengal Famine of 1943, critically evaluating British wartime policies, food distribution failures, and demographic catastrophe."
+Asia,2,79,which studies the role of the Ramakrishna Mission and Vivekananda in the global re-presentation of Hindu philosophy and its ties to Indian nationalism.
+Asia,2,80,"which analyzes the development of woodblock printing in East Asia, its use for Buddhist sutras and later commercial publishing in Edo-period Japan."
+Asia,2,81,"which investigates the history of oil discovery and nationalization in the Middle East, focusing on Iran’s 1951 nationalization under Mossadegh and the subsequent coup."
+Asia,2,82,which evaluates the influence of the Ramayana and Mahabharata on classical Javanese literature and wayang shadow puppet performances.
+Asia,2,83,"which examines the ecological and economic history of the Chinese tea-horse road, where tea from Yunnan was traded for Tibetan horses."
+Asia,2,84,which studies the role of the Buddhist concept of mappō (latter days of the law) in shaping religious reform movements in Heian and Kamakura Japan.
+Asia,2,85,"which traces the post-colonial reconstruction of national identities in erstwhile British India, focusing on the contrasting narratives of Pakistan’s Islamic identity and India’s secularism."
+Asia,2,86,"which analyzes the impact of the Mongol destruction of Baghdad in 1258 on the Islamic world’s intellectual and political center of gravity, leading to a shift to Cairo and other regions."
+Asia,2,87,"which examines the history of salt production and state monopolies in imperial China, especially the Tang and Song salt reforms and their role in financing the state."
+Asia,2,88,"which explores the establishment and legacy of the Straits Settlements (Penang, Malacca, Singapore) as hubs of British colonial free trade and migration."
+Asia,2,89,"which investigates the use of diplomatic marriages and tribute exchanges in East Asian international relations, focusing on the Ming dynasty’s policies with Joseon Korea."
+Asia,2,90,"which studies the textile industry in pre-colonial and colonial South Asia, with particular attention to Bengal muslin’s global reputation and deindustrialization under British rule."
+Asia,2,91,which analyzes the role of Fengshui geomancy in the planning and architecture of imperial capitals like Chang’an and Beijing.
+Asia,2,92,which evaluates the competing historiographical traditions of the Crusades from the perspective of Middle Eastern Muslim chroniclers and their depictions of Frankish invaders.
+Asia,2,93,"which examines the history of medical pluralism in colonial Hong Kong, focusing on the interaction between traditional Chinese medicine, colonial biomedicine, and public health."
+Asia,2,94,"which traces the development of the Japanese writing system, including the adoption and adaptation of Chinese characters (kanji), and the invention of kana syllabaries."
+Asia,2,95,"which analyzes the Cold War proxy conflicts in Asia, particularly the Vietnam War and the Soviet-Afghan War, in terms of their regional and global historical consequences."
+Asia,2,96,which explores the historical significance of the monsoon wind cycle in regulating agricultural cycles and maritime trade patterns across the Indian Ocean rim.
+Asia,2,97,"which studies the transformation of pilgrimage practices, comparing the Hajj to Mecca with the Kumbh Mela in India and the Shikoku pilgrimage in Japan."
+Asia,2,98,"which examines the international relations of the Tibetan Empire during the 7th-9th centuries, including its diplomatic and military engagements with Tang China and the Abbasid Caliphate."
+Asia,2,99,"which uses digital humanities methods to analyze large corpora of Asian historical texts, mapping social networks and textual reuse across time and space."
+Military,3,0,which analyzes the Peloponnesian War as a pivotal conflict in classical Greek history and its lasting influence on Western military thought.
+Military,3,1,which examines the evolution of Roman legionary tactics from the manipular system to the cohort and their role in imperial expansion.
+Military,3,2,which investigates the Mongol Empire's cavalry strategies and their transformative impact on Eurasian warfare and trade routes.
+Military,3,3,which explores the Hundred Years’ War and the emerging role of longbowmen and gunpowder artillery in late medieval Europe.
+Military,3,4,which focuses on the Takeda clan's mounted samurai tactics during Japan's Sengoku period and their legacy in Japanese martial culture.
+Military,3,5,"which assesses the military revolution thesis of the early modern period, analyzing changes in fortification, army size, and state finance."
+Military,3,6,which details the Spanish Armada campaign of 1588 and its consequences for the balance of naval power in Europe.
+Military,3,7,which studies the Thirty Years' War as a crucible of state-building and a turning point for the laws of armed conflict.
+Military,3,8,which evaluates the rise of the British Royal Navy's line-of-battle doctrine and its role in colonial dominance.
+Military,3,9,which analyzes the French Revolutionary armies' levée en masse and the mobilization of national sentiment for total war.
+Military,3,10,which examines Napoleon Bonaparte's grand strategy and the corps system that reshaped European warfare.
+Military,3,11,"which investigates the Crimean War as the first modern industrial war, highlighting logistics, telegraphy, and war correspondents."
+Military,3,12,which explores the American Civil War's Anaconda Plan and the union of naval blockade with riverine warfare.
+Military,3,13,"which focuses on the Taiping Rebellion and its massive social upheaval, military organization, and impact on Qing China."
+Military,3,14,which studies the Franco-Prussian War and the German strategy of rapid mobilization and breech-loading rifles.
+Military,3,15,which assesses the role of the machine gun in colonial expansion during the late 19th century New Imperialism.
+Military,3,16,which examines the Anglo-Zulu War of 1879 and the tactical defeat at Isandlwana amid asymmetric warfare.
+Military,3,17,which analyzes the Russo-Japanese War as a preview of industrialized warfare and its impact on naval doctrine.
+Military,3,18,which explores the Schlieffen Plan and the strategic miscalculations that led to prolonged trench warfare in World War I.
+Military,3,19,"which focuses on the Gallipoli Campaign and the amphibious operations' failures, underscoring the importance of joint command."
+Military,3,20,which investigates the Arab Revolt's guerrilla tactics and T.E. Lawrence's role in modern insurgency theory.
+Military,3,21,which studies the development of blitzkrieg doctrine in interwar Germany and its combined-arms innovation.
+Military,3,22,which examines the Battle of Midway as a decisive carrier engagement and its intelligence-driven turning point in the Pacific War.
+Military,3,23,which analyzes the Soviet partisan movement during World War II and its effects on German rear-area operations.
+Military,3,24,which explores the Manhattan Project and the atomic bombings as a revolutionary military-technological leap and ethical watershed.
+Military,3,25,which focuses on the Chinese People's War of Resistance and the development of Maoist protracted warfare.
+Military,3,26,which assesses the Cold War nuclear standoff and the evolution of deterrence theory and mutual assured destruction.
+Military,3,27,which details the Vietnam War's air mobile warfare and the limits of technology against insurgent forces.
+Military,3,28,which studies the Israeli Defense Forces' principles of preemptive strike and combined-arms in the 1967 Six-Day War.
+Military,3,29,"which examines the Iran–Iraq War's trench warfare, chemical weapons use, and the ""war of the cities."
+Military,3,30,"which investigates the Falklands War as a case study in power projection, naval task force operations, and limited war."
+Military,3,31,"which explores the Rwandan Civil War and genocide, analyzing the role of small arms, propaganda, and international intervention failures."
+Military,3,32,which analyzes the Gulf War's Operation Desert Storm and the dawn of precision-guided munitions and real-time media coverage.
+Military,3,33,which focuses on the Chechen wars and the challenges of asymmetric warfare in urban environments for a conventional military.
+Military,3,34,"which studies the Syrian civil war's external proxy involvement, hybrid warfare, and the tactical use of drones."
+Military,3,35,which examines the history of military logistics and supply chains from Roman roads to modern forward operating bases.
+Military,3,36,which analyzes the influence of siege warfare on medieval urban planning and the development of trace italienne fortifications.
+Military,3,37,"which explores the cultural memory of battles through war memorials, commemorations, and their role in national identity."
+Military,3,38,"which focuses on military medicine and the evolution of field hospitals, triage, and trauma care from the Napoleonic Wars to today."
+Military,3,39,which assesses prisoner-of-war experiences and treatment according to evolving international law and conventions.
+Military,3,40,"which studies the economic warfare, including blockades, sanctions, and resource denial, as a historically persistent tool of statecraft."
+Military,3,41,which details the role of espionage and military intelligence in decisive campaigns such as the Battle of the Atlantic.
+Military,3,42,"which examines war propaganda and the shaping of public opinion through posters, film, and radio from WWI to the War on Terror."
+Military,3,43,"which analyzes the development of military engineering, from Roman castra to modern bridging and mine-clearing vehicles."
+Military,3,44,which explores the history of naval blockade strategy from the Age of Sail to the Cold War and its legal and economic impacts.
+Military,3,45,which focuses on cavalry's transformation from mounted warriors to armored reconnaissance units in the 20th century.
+Military,3,46,"which investigates the conscription systems and their relation to citizenship, nation-building, and resistance movements."
+Military,3,47,"which examines the role of women in war, from support auxiliaries to combatants, and shifting gender norms in military institutions."
+Military,3,48,"which studies child soldiers in historical context, focusing on recruitment, coercion, and post-conflict reintegration from Sierra Leone to WWII Volkssturm."
+Military,3,49,"which analyzes the military tactics of Alexander the Great, emphasizing combined arms and siege warfare in his conquest of the Persian Empire."
+Military,3,50,"which explores the Byzantine Empire's use of diplomacy, espionage, and the theme system to defend its frontiers."
+Military,3,51,"which details the Viking raids and their longship technology, settlement patterns, and transformation of early medieval Europe."
+Military,3,52,"which examines samurai loyalty codes (bushido) and their impact on behavior, ritual suicide, and military discipline in feudal Japan."
+Military,3,53,"which focuses on the Janissary corps of the Ottoman Empire: their recruitment through devshirme, training, and political power."
+Military,3,54,which investigates the Aztec Empire's flower wars and the role of captive-taking for sacrifice in military strategy.
+Military,3,55,"which studies the rise of gunpowder empires (Ottoman, Safavid, Mughal) and the integration of artillery into traditional cavalry armies."
+Military,3,56,which analyzes the Dutch military reforms of Maurice of Nassau and the revival of linear tactics in the Eighty Years' War.
+Military,3,57,which explores the Thirty Years’ War debates on military entrepreneurship and the mercenary system under Wallenstein.
+Military,3,58,which examines Frederick the Great's oblique order attack and the Prussian army's discipline during the Silesian Wars.
+Military,3,59,"which studies the Haitian Revolution’s use of irregular warfare, disease, and ideology to defeat multiple European armies."
+Military,3,60,which analyzes the Napoleonic Code’s influence on military law and the professionalization of the officer corps across continental Europe.
+Military,3,61,which explores the Boxer Rebellion’s siege of legations and the international response highlighting colonial military cooperation.
+Military,3,62,which focuses on the Boer War’s commandos and their impact on British counterinsurgency doctrine and civilian concentration camp policies.
+Military,3,63,"which investigates the Armenian Genocide in the context of WWI, the role of military authorities, and the era’s international legal failures."
+Military,3,64,"which examines the Zeppelin and strategic bombing raids in WWI, foreshadowing total war’s erosion of distinction between front and home front."
+Military,3,65,which studies the interwar disarmament conferences and naval treaties’ influence on warship design and strategic planning.
+Military,3,66,which analyzes the Battle of Kursk as the apex of armored warfare and a turning point in the Eastern Front through operational depth.
+Military,3,67,"which explores the Allied strategic bombing campaign over Germany and Japan, its morality, and its debated effectiveness."
+Military,3,68,which focuses on Special Operations Executive (SOE) and OSS irregular warfare missions and their legacy for modern special forces.
+Military,3,69,"which examines the Partition of India in 1947 as a military challenge of mass migration, communal violence, and border demarcation."
+Military,3,70,"which analyzes the Korean War’s static phase and negotiations, examining battlefield stalemate’s influence on limited war theory."
+Military,3,71,"which studies the Mau Mau Uprising’s forest fighters and the British response incorporating ""villagization"" and psychological operations."
+Military,3,72,"which investigates the Algerian War of Independence and French counter-revolutionary warfare theory, including torture’s normalization."
+Military,3,73,"which explores the Soviet-Afghan War’s mujahideen resistance, Stinger missiles, and the conflict’s contribution to Soviet collapse."
+Military,3,74,which focuses on the Iran–Contra affair and clandestine military support as an instrument of foreign policy in the Cold War.
+Military,3,75,"which examines the role of UN peacekeeping in historical conflicts from the Congo to Bosnia, and the evolution of mandates."
+Military,3,76,"which studies the Yugoslav Wars of the 1990s, especially ethnic cleansing and the Srebrenica massacre’s legal aftermath."
+Military,3,77,which analyzes the 9/11 attacks and the resulting doctrine of preemptive war and global counterterrorism operations.
+Military,3,78,"which explores the Second Intifada and the Israeli separation barrier, examining asymmetric tactics and urban insurgency."
+Military,3,79,which examines the history of private military companies and mercenaries from ancient condottieri to modern Executive Outcomes.
+Military,3,80,which investigates the concept of military revolutions and the punctuated equilibrium versus incremental evolution debate.
+Military,3,81,"which analyzes the archaeological approaches to ancient battlefields, identifying mass graves, weapon distributions, and fortification remnants."
+Military,3,82,which studies oral history methodologies in capturing veterans’ experiences and the transmission of combat trauma narratives.
+Military,3,83,"which explores cliometric analyses of war’s economic impacts, including cost-benefit assessments and long-term growth disruptions."
+Military,3,84,"which focuses on comparative historical analysis of counterinsurgency doctrines, from Malaya to Vietnam to Iraq."
+Military,3,85,"which examines the cultural history of arms and armor, their symbolism, and display in museums and ceremonial contexts."
+Military,3,86,which analyzes war termination theories through cases like the Korean Armistice and the Paris Peace Accords.
+Military,3,87,"which studies military occupation and governance, comparing post-WWII Germany, Japan, and the Coalition Provisional Authority in Iraq."
+Military,3,88,"which explores the just war tradition in historical practice, from Augustine to Hugo Grotius and modern humanitarian law."
+Military,3,89,"which details the development of amphibious doctrine from Gallipoli to Inchon and beyond, focusing on inter-service cooperation."
+Military,3,90,"which investigates the role of climate and geography in military campaigns, such as the Russian winter’s effect on Napoleon and Hitler."
+Military,3,91,which examines war photography and visual documentation’s influence on public perception and historical record from the Crimean War onward.
+Military,3,92,"which analyzes military coups and the political role of armed forces in post-colonial states, with cases from Africa and Latin America."
+Military,3,93,"which explores the social history of the soldier, including recruitment, training, demographics, and desertion patterns over centuries."
+Military,3,94,"which studies the impact of railway and telegraph on 19th-century warfare, enabling mass mobilization and centralized command."
+Military,3,95,"which focuses on the Cambodian Genocide and the Khmer Rouge military structure, ideology, and its historical roots in the Vietnam War spillover."
+Military,3,96,which examines the nuclear tests in the Pacific and their cultural and environmental consequences for indigenous communities.
+Military,3,97,which analyzes the ongoing conflict in eastern Ukraine as a case of hybrid warfare combining conventional and irregular methods with information war.
+Military,3,98,"which explores the decolonization wars and the dynamics of insurgency and counterinsurgency in imperial retreat, from Kenya to Indochina."
+Military,3,99,which investigates the ritualized warfare of pre-Columbian Mesoamerica and its cosmological underpinnings beyond resource acquisition.
+Europe,4,0,which examines the political structure of the Athenian democracy during the 5th century BCE
+Europe,4,1,which analyzes the administrative and military reforms of Augustus and the establishment of the Roman Principate
+Europe,4,2,which focuses on the spread of Christianity in the Roman Empire and its eventual legalization under Constantine
+Europe,4,3,which explores the causes and consequences of the fall of the Western Roman Empire in 476 CE
+Europe,4,4,which investigates the formation of the Carolingian Empire under Charlemagne and the Carolingian Renaissance
+Europe,4,5,which scrutinizes the feudal system and manorialism in medieval Europe between the 9th and 15th centuries
+Europe,4,6,which details the Norman Conquest of England in 1066 and its transformative impact on English society
+Europe,4,7,which evaluates the motivations and outcomes of the Crusades from the 11th to the 13th centuries
+Europe,4,8,"which describes the rise of the medieval university system in Bologna, Paris, and Oxford"
+Europe,4,9,which studies the Magna Carta of 1215 and its long-term influence on constitutional governance
+Europe,4,10,which examines the economic and demographic effects of the Black Death in the 14th century
+Europe,4,11,which interprets the cultural and intellectual revival of the Italian Renaissance in the 15th century
+Europe,4,12,which analyzes Niccolò Machiavelli’s political theories and their application to Renaissance statecraft
+Europe,4,13,which reviews the role of the Medici family in the patronage of arts and politics in Florence
+Europe,4,14,which follows the voyages of Christopher Columbus and the beginning of European overseas expansion in 1492
+Europe,4,15,which investigates the protest of Martin Luther in 1517 and the subsequent Protestant Reformation
+Europe,4,16,which contrasts the English Reformation under Henry VIII with the Lutheran movement on the continent
+Europe,4,17,which discusses the Catholic Counter-Reformation and the decrees of the Council of Trent
+Europe,4,18,which assesses the Peace of Westphalia in 1648 and the emergence of the modern state system
+Europe,4,19,which critiques the development of absolute monarchy under Louis XIV of France
+Europe,4,20,which dissects the English Civil War and the temporary establishment of a republican Commonwealth
+Europe,4,21,which evaluates the significance of the Glorious Revolution of 1688 and the Bill of Rights
+Europe,4,22,"which surveys the intellectual currents of the Enlightenment across France, Britain, and Germany"
+Europe,4,23,which details Adam Smith’s “The Wealth of Nations” and its influence on economic liberalism
+Europe,4,24,which recounts the causes and phases of the French Revolution from 1789 to 1799
+Europe,4,25,which analyzes the Reign of Terror and the role of the Committee of Public Safety
+Europe,4,26,which explains the rise of Napoleon Bonaparte and the Napoleonic Code’s legal legacy
+Europe,4,27,which chronologies the Congress of Vienna and the balance-of-power system after 1815
+Europe,4,28,which examines the Industrial Revolution’s origins in Great Britain and its spread across Europe
+Europe,4,29,"which explores the social consequences of industrialization, including urbanization and labor movements"
+Europe,4,30,which details the revolutions of 1848 and their collective impact on European monarchies
+Europe,4,31,which describes the unification of Italy under Cavour and Garibaldi in the 19th century
+Europe,4,32,which contrasts the unification of Germany under Bismarck’s Realpolitik with liberal nationalist attempts
+Europe,4,33,which assesses the colonial scramble for Africa formalized at the Berlin Conference of 1884–1885
+Europe,4,34,which interprets the causes of the First World War through the lens of alliance systems and militarism
+Europe,4,35,which documents the trench warfare on the Western Front and its psychological toll
+Europe,4,36,which analyzes the Russian Revolution of 1917 and the establishment of the Soviet Union
+Europe,4,37,which reviews the Treaty of Versailles and its role in shaping interwar European politics
+Europe,4,38,which examines the rise of fascism in Mussolini’s Italy and its ideological underpinnings
+Europe,4,39,which investigates the Weimar Republic’s political instability and economic hyperinflation
+Europe,4,40,which outlines the ascent of Adolf Hitler and the Nazi Party’s consolidation of power
+Europe,4,41,which records the Holocaust and the systematic genocide of six million Jews
+Europe,4,42,"which surveys the military campaigns of World War II, including the fall of France and the Eastern Front"
+Europe,4,43,which examines the D-Day landings and the liberation of Western Europe
+Europe,4,44,which discusses the origins of the Cold War and the division of Europe by the Iron Curtain
+Europe,4,45,which analyzes the Marshall Plan and its role in Western European economic recovery
+Europe,4,46,which evaluates the Berlin Airlift of 1948–1949 as a symbolic victory for the West
+Europe,4,47,which traces the development of the European Coal and Steel Community and early integration
+Europe,4,48,which chronicles the 1956 Hungarian Uprising and the Soviet response
+Europe,4,49,which details the construction and fall of the Berlin Wall as a symbol of Cold War division
+Europe,4,50,which interprets the Prague Spring of 1968 and the Brezhnev Doctrine
+Europe,4,51,which investigates the Solidarity movement in Poland and the decline of communist authority
+Europe,4,52,which outlines the Velvet Revolution in Czechoslovakia and the peaceful transition in 1989
+Europe,4,53,which examines the dissolution of the Soviet Union and its impact on Eastern Europe
+Europe,4,54,which reviews the Yugoslav Wars of the 1990s and the challenge of ethnic nationalism
+Europe,4,55,which studies the Maastricht Treaty and the creation of the European Union
+Europe,4,56,which evaluates the enlargement of the EU to include Central and Eastern European states
+Europe,4,57,which explores the historic role of the Black Sea in trade and conflict from antiquity to the present
+Europe,4,58,which analyzes the Hanseatic League’s commercial network in medieval Northern Europe
+Europe,4,59,which investigates the Vikings’ expansion and settlement patterns in the British Isles and beyond
+Europe,4,60,which details the maritime republics of Genoa and Venice and their Mediterranean empires
+Europe,4,61,which describes the Reconquista and the Christian conquest of the Iberian Peninsula
+Europe,4,62,which scrutinizes the Spanish Inquisition and its methods of religious conformity
+Europe,4,63,"which assesses the Dutch Golden Age and its contributions to art, science, and trade"
+Europe,4,64,"which examines the Elizabethan era in England, including the defeat of the Spanish Armada"
+Europe,4,65,which evaluates the Thirty Years’ War and its devastating demographic impact on Central Europe
+Europe,4,66,which interprets the Baroque as an artistic expression of Counter-Reformation faith
+Europe,4,67,which charts the development of the scientific revolution from Copernicus to Newton
+Europe,4,68,which details the contributions of Galileo Galilei to experimental physics and astronomy
+Europe,4,69,which analyzes the philosophical legacy of Immanuel Kant and the concept of cosmopolitanism
+Europe,4,70,which explores Romanticism as a cultural reaction against Enlightenment rationalism
+Europe,4,71,which dissects Karl Marx’s “Capital” and the emergence of socialist ideology
+Europe,4,72,which traces the women’s suffrage movement in Europe from the late 19th century
+Europe,4,73,which investigates Ireland’s Great Famine and its demographic and political consequences
+Europe,4,74,which evaluates the impact of the railroad on 19th-century European economic integration
+Europe,4,75,which describes the Paris Commune of 1871 and its legacy for radical leftist movements
+Europe,4,76,which examines the Balkan Wars of 1912–1913 as precursors to the First World War
+Europe,4,77,which records the Armenian genocide during the dissolution of the Ottoman Empire
+Europe,4,78,which interprets the Spanish Civil War as a proxy conflict and ideological battleground
+Europe,4,79,which critiques appeasement policies toward Nazi Germany in the 1930s
+Europe,4,80,which documents the resistance movements across occupied Europe during World War II
+Europe,4,81,which analyzes the Nuremberg Trials and the establishment of international law precedents
+Europe,4,82,"which discusses decolonization’s impact on European powers like France, Britain, and Portugal"
+Europe,4,83,which evaluates Sweden’s model of neutrality and welfare state development after 1945
+Europe,4,84,which studies the student protests and social upheavals of 1968 across Western Europe
+Europe,4,85,which explores the Eurozone crisis and the sovereign debt challenges of the 2010s
+Europe,4,86,which assesses Brexit as a historic reconfiguration of EU membership
+Europe,4,87,which uses archaeological methods to reconstruct everyday life in a Roman frontier fort
+Europe,4,88,which applies quantitative analysis to medieval tax records for demographic history
+Europe,4,89,which employs gender history to reinterpret courtly culture in Renaissance Italy
+Europe,4,90,which uses comparative history to analyze the different paths of industrialization
+Europe,4,91,which relies on oral history collections to understand the lived experience of the Cold War
+Europe,4,92,which integrates geographic information systems to map the changing borders of 17th-century states
+Europe,4,93,which adopts a global history perspective on Europe’s interactions with non-European civilizations
+Europe,4,94,which examines historiography on the French Revolution and shifting interpretive frameworks
+Europe,4,95,which uses prosopography to study the collective biography of medieval clergy
+Europe,4,96,which interprets diplomatic correspondence to reveal the alliance dynamics before World War I
+Europe,4,97,which analyzes environmental history through the study of deforestation and climate in early modern Europe
+Europe,4,98,which represents a fine-grained characteristic (99) within the Europe category.
+Europe,4,99,which represents a fine-grained characteristic (100) within the Europe category.
+Russia,5,0,which analyzes the political fragmentation of Kievan Rus' and the rise of regional principalities before the Mongol invasion
+Russia,5,1,which examines the Mongol invasion of Rus' and the establishment of the Golden Horde's suzerainty over eastern Slavic lands
+Russia,5,2,which studies the reign of Ivan IV Vasilyevich and the creation of the oprichnina as a tool of state terror and centralization
+Russia,5,3,"which explores the Time of Troubles and the dynastic, social, and foreign interventions that plunged Muscovy into anarchy"
+Russia,5,4,which assesses the impact of the Polish-Lithuanian occupation of Moscow and the national uprising led by Kuzma Minin and Dmitry Pozharsky
+Russia,5,5,which investigates the Romanov dynasty's consolidation of power under Tsar Michael I after the end of the Smuta
+Russia,5,6,which analyzes the church schism (Raskol) under Patriarch Nikon and the emergence of Old Believer communities
+Russia,5,7,"which evaluates Peter the Great's Westernization reforms, including the creation of the Table of Ranks and the new capital St. Petersburg"
+Russia,5,8,which examines the Great Northern War and Russia's emergence as a Baltic power and its transformation into an empire
+Russia,5,9,which studies the reign of Catherine the Great and the implementation of enlightened absolutism alongside the expansion of serfdom
+Russia,5,10,which analyzes the Pugachev Rebellion and peasant-Cossack uprisings as expressions of social crisis in the eighteenth century
+Russia,5,11,which explores the partitions of Poland and Russia's westward territorial expansion under Catherine II
+Russia,5,12,"which examines Russia's role in the Napoleonic Wars, the 1812 campaign, and the Congress of Vienna's reshaping of Europe"
+Russia,5,13,which investigates the Decembrist revolt of 1825 and the ideological roots of the Russian revolutionary movement
+Russia,5,14,"which studies the conservative autocracy of Nicholas I and the doctrine of Official Nationality (Orthodoxy, Autocracy, Nationality)"
+Russia,5,15,"which analyzes the Crimean War and its exposure of Russian military, technological, and administrative backwardness"
+Russia,5,16,which evaluates the emancipation of the serfs in 1861 and the subsequent agrarian reforms under Alexander II
+Russia,5,17,"which examines the Great Reforms era, including judicial, military, and zemstvo local government transformations"
+Russia,5,18,which explores the rise of the Russian intelligentsia and the debates between Westernizers and Slavophiles in the nineteenth century
+Russia,5,19,"which studies the populist (Narodnik) movement, the ""going to the people"" campaigns, and the turn to revolutionary terrorism"
+Russia,5,20,which analyzes the assassination of Alexander II and the conservative counter-reforms under Alexander III
+Russia,5,21,which investigates the industrialization drive of Sergei Witte and the construction of the Trans-Siberian Railway
+Russia,5,22,which examines the Russo-Japanese War and its consequences for imperial prestige and domestic revolutionary unrest
+Russia,5,23,"which studies the 1905 Revolution, the formation of soviets, and the October Manifesto's establishment of the Duma"
+Russia,5,24,which explores the political landscape of the constitutional monarchy period (1906-1914) and the Stolypin agrarian reforms
+Russia,5,25,"which analyzes Russia's entry into World War I, military defeats, and the erosion of tsarist legitimacy"
+Russia,5,26,"which investigates the February Revolution of 1917, the abdication of Nicholas II, and the establishment of the Provisional Government"
+Russia,5,27,"which examines the October Revolution, the Bolshevik seizure of power, and the early decrees on peace and land"
+Russia,5,28,"which studies the Russian Civil War, the Red and White armies, and the intervention of foreign powers"
+Russia,5,29,"which evaluates the policy of War Communism, mass mobilization, and the resulting famine and economic collapse"
+Russia,5,30,which analyzes the New Economic Policy (NEP) as a partial retreat from socialist economics and its social contradictions
+Russia,5,31,which explores the formation of the USSR in 1922 and the constitutional structures of the multinational federation
+Russia,5,32,which examines the power struggle after Lenin's death and the rise of Stalin's faction within the Communist Party
+Russia,5,33,"which studies the collectivization of agriculture, dekulakization, and the Holodomor famine in Soviet Ukraine and elsewhere"
+Russia,5,34,"which investigates the first five-year plans, rapid heavy industrialization, and the transformation of the Soviet economy"
+Russia,5,35,"which analyzes the Great Purges, the Moscow show trials, and the expansion of the Gulag system under Stalin"
+Russia,5,36,"which examines Soviet foreign policy in the interwar period, including the Molotov-Ribbentrop Pact and the partition of Poland"
+Russia,5,37,"which studies the Great Patriotic War, the Battle of Stalingrad, and the Soviet role in the defeat of Nazi Germany"
+Russia,5,38,"which explores the wartime alliance between the USSR, the United States, and Britain, and the origins of the Cold War"
+Russia,5,39,which investigates the post-war reconstruction of the Soviet economy and the re-imposition of ideological orthodoxy (Zhdanovshchina)
+Russia,5,40,"which analyzes the death of Stalin and the collective leadership period, including the rise of Khrushchev and destalinization"
+Russia,5,41,which examines the Secret Speech of 1956 and its domestic and international repercussions in the Soviet bloc
+Russia,5,42,which studies the Hungarian Revolution of 1956 and the Soviet military intervention to suppress it
+Russia,5,43,"which explores the Khrushchev Thaw, cultural liberalization, and the limits of de-Stalinization in literature and arts"
+Russia,5,44,which investigates the Cuban Missile Crisis and the role of nuclear brinkmanship in Soviet-American relations
+Russia,5,45,"which analyzes the Brezhnev era of stagnation, stability of cadres, and the consolidation of the bureaucracy"
+Russia,5,46,which examines the Prague Spring of 1968 and the Brezhnev Doctrine of limited sovereignty within the Warsaw Pact
+Russia,5,47,"which studies the dissident movement, samizdat publishing, and human rights activism in the late Soviet period"
+Russia,5,48,which explores the Soviet invasion of Afghanistan and its long-term impact on military morale and domestic discontent
+Russia,5,49,"which analyzes the economic slowdown, black market, and systemic inefficiencies of the planned economy in the 1980s"
+Russia,5,50,which investigates the Chernobyl nuclear disaster and its implications for glasnost and environmental criticism
+Russia,5,51,"which examines the Gorbachev reforms of perestroika and glasnost, and the unintended unraveling of the Soviet system"
+Russia,5,52,which studies the nationalities question and the rise of separatist movements in the Baltic republics and the Caucasus
+Russia,5,53,which explores the failed coup of August 1991 and the subsequent dissolution of the Soviet Union
+Russia,5,54,"which analyzes the post-Soviet transition under Boris Yeltsin, including shock therapy privatization and economic collapse"
+Russia,5,55,which examines the constitutional crisis of 1993 and the violent showdown between the president and the parliament
+Russia,5,56,which studies the First Chechen War and the resurgence of ethno-national conflict in the Russian Federation
+Russia,5,57,"which investigates the rise of Vladimir Putin, the consolidation of a managed democracy, and the restoration of vertical power"
+Russia,5,58,which explores the transformation of Russian Orthodoxy from a persecuted church under Bolshevik rule to a pillar of post-Soviet identity
+Russia,5,59,which analyzes the role of the Russian nobility and serf-owning landowning class in shaping imperial social structure
+Russia,5,60,"which examines the peasant commune (mir) and its functions in taxation, land redistribution, and social control before 1917"
+Russia,5,61,"which studies urban life, labor unrest, and the formation of a working class in late imperial Russia's industrial centers"
+Russia,5,62,which investigates women's history and gender roles from the era of the Domostroi to Bolshevik feminist policies
+Russia,5,63,which explores the history of the Cossacks as a distinct military estate and their shifting allegiances across imperial and Soviet periods
+Russia,5,64,"which analyzes the expansion of the Russian Empire into Siberia, the fur trade, and the subjugation of indigenous peoples"
+Russia,5,65,"which examines the conquest and incorporation of the Caucasus region, including the long wars of resistance led by figures like Shamil"
+Russia,5,66,"which studies Russia's imperial rivalry with Britain in Central Asia, known as the Great Game, and its impact on regional borders"
+Russia,5,67,"which explores the history of the Russian Far East, including relations with China, the Amur annexation, and the port of Vladivostok"
+Russia,5,68,which investigates the development of Russian science and technology from Lomonosov to the Soviet space program and Sputnik
+Russia,5,69,"which analyzes Russian literary culture as a vehicle for historical consciousness, from Pushkin and Tolstoy to Solzhenitsyn"
+Russia,5,70,"which examines the avant-garde art movements of the early twentieth century, revolutionary aesthetics, and later socialist realism"
+Russia,5,71,"which studies the history of Russian music, including the Mighty Handful composers, Stravinsky, and the constraints under Stalinist cultural policy"
+Russia,5,72,which explores the educational system from parish schools to the mass literacy campaigns of the early Soviet period
+Russia,5,73,"which investigates demographic history, including population losses from wars, famines, and repressions, and changing mortality patterns"
+Russia,5,74,"which analyzes the environmental history of Russia, from the draining of marshes to nuclear testing sites and industrial pollution legacies"
+Russia,5,75,"which studies the history of Russian Jewry, the Pale of Settlement, pogroms, and waves of emigration and cultural renaissance"
+Russia,5,76,"which examines the Volga Germans and other minority communities under tsarist and Soviet rule, including deportations under Stalin"
+Russia,5,77,which explores the history of the Russian Orthodox Church's relations with the state from the Petrine synodal period to the millennium celebration in 1988
+Russia,5,78,"which investigates Islamic institutions and Muslim populations within the Russian Empire and Soviet Union, particularly in Central Asia and the Caucasus"
+Russia,5,79,"which analyzes the historiography of the Russian Revolution, from Soviet Marxist interpretations to revisionist and post-revisionist Western scholarship"
+Russia,5,80,"which examines the use of primary sources such as birch bark letters, chronicles, and police reports to reconstruct medieval and early modern Russian history"
+Russia,5,81,which studies the role of archives opened after 1991 in transforming scholarly understanding of Stalinism and Soviet repression
+Russia,5,82,which explores oral history methodologies for capturing everyday life and memory under late socialism and post-Soviet transition
+Russia,5,83,"which investigates the political uses of history in Putin's Russia, including the commemoration of Victory Day and the reinterpretation of the Soviet past"
+Russia,5,84,"which analyzes the economic history of serfdom, including debates on its profitability and its role in hindering industrial development"
+Russia,5,85,"which examines the history of Russian colonization in Alaska and the Pacific, and the sale of Alaska to the United States"
+Russia,5,86,"which studies the development of the Soviet welfare state, including healthcare, pensions, and housing policies"
+Russia,5,87,"which explores the history of sports and physical culture in the USSR, from the Spartakiad to Olympic boycotts and doping scandals"
+Russia,5,88,"which investigates the history of the Soviet atomic bomb project, the role of espionage, and the creation of nuclear cities"
+Russia,5,89,"which analyzes transportation and communication networks, including the expansion of railroads, canals, and the Soviet-era BAM project"
+Russia,5,90,"which examines the history of Russia's ports and maritime ambitions, from the quest for warm-water ports to Arctic exploration"
+Russia,5,91,"which studies the role of the KGB and its predecessor organizations in domestic surveillance, foreign intelligence, and repression"
+Russia,5,92,which explores the history of psychiatric abuse and the incarceration of political dissidents in special psychiatric hospitals
+Russia,5,93,"which investigates the economics of deficit and distribution under late socialism, including the culture of blat and informal exchange"
+Russia,5,94,"which analyzes the impact of the Second World War on demographic collapse, post-war gender imbalance, and the cult of the veteran"
+Russia,5,95,which examines the history of childhood and the family from the patriarchal peasant household to Soviet communal upbringing experiments
+Russia,5,96,which studies the phenomenon of Russian emigration (White émigrés and later waves) and their cultural and political activities abroad
+Russia,5,97,"which explores the history of Russian philosophy, from Chaadayev and Herzen to Berdyaev and the fate of thought under Soviet censorship"
+Russia,5,98,"which investigates the development of Soviet atomic energy for civilian purposes, including the Obninsk plant and icebreaker Lenin"
+Russia,5,99,which analyzes the continuity and change in imperial governance from the Muscovite prikaz system to the ministries of the Russian Empire and Soviet commissariats
+Africa,6,0,which traces the origins of early hominins in the Great Rift Valley and the archaeological evidence for human evolution
+Africa,6,1,which analyzes the rock art of the Tassili n'Ajjer and its insights into the Sahara's green period before desertification
+Africa,6,2,which investigates the spread of ironworking technology across sub-Saharan Africa and its role in the Bantu migrations
+Africa,6,3,"which examines the kingdom of Kush and its complex relationship with pharaonic Egypt, including the 25th Dynasty's rule"
+Africa,6,4,which explores the urban planning and stelae fields of the Aksumite Empire as markers of early Christian state formation in the Horn
+Africa,6,5,which studies the trans-Saharan gold-salt trade as the economic foundation of the medieval Ghana Empire
+Africa,6,6,which evaluates the role of Sundiata Keita in founding the Mali Empire and the oral epic tradition that immortalized his reign
+Africa,6,7,which reassesses Mansa Musa's pilgrimage to Mecca and its impact on Mediterranean and Islamic world economies
+Africa,6,8,which investigates the intellectual legacy of the University of Timbuktu and its manuscript libraries within Songhai scholarship
+Africa,6,9,which analyzes the political structure of the Kanem-Bornu Empire and its durable Sayfawa dynasty across a millennium
+Africa,6,10,which examines Great Zimbabwe's dry-stone architecture as evidence of complex state formation and long-distance trade in southern Africa
+Africa,6,11,"which surveys the Swahili city-states as cosmopolitan hubs of Indian Ocean exchange, blending African, Arab, and Persian influences"
+Africa,6,12,which critiques the use of Portuguese chronicles to reconstruct the history of the Kongo Kingdom's conversion to Christianity
+Africa,6,13,which investigates Queen Nzinga's diplomatic and military resistance to Portuguese encroachment in 17th-century Ndongo and Matamba
+Africa,6,14,which examines the Benin Bronzes as royal historical documentation and the ethical debates surrounding their restitution
+Africa,6,15,which studies the Oyo Empire's cavalry-based military expansion and its reliance on the Atlantic slave trade for firearms
+Africa,6,16,"which explores the Hausa city-states' role in trans-Saharan and later transatlantic networks, including the Sokoto Caliphate's 19th-century jihad"
+Africa,6,17,which analyzes the Asante Empire's political centralization and the symbolic power of the Golden Stool in resistance to British rule
+Africa,6,18,which evaluates the causes and consequences of the Zulu state's rise under Shaka and the Mfecane debates in southern African historiography
+Africa,6,19,which examines the Ethiopian Empire's successful resistance to Italian colonization at the Battle of Adwa in 1896
+Africa,6,20,which investigates the Atlantic slave trade's demographic and social impact on West and Central African societies through quantitative and oral history
+Africa,6,21,"which analyzes the abolitionist movement's intersection with African agency, including the founding of Sierra Leone and Liberia as resettlement colonies"
+Africa,6,22,which studies the 19th-century jihads of Usman dan Fodio and their reshaping of Islamic practice and statecraft in the Sokoto Caliphate
+Africa,6,23,"which explores the Great Trek and the resulting conflicts between Boer settlers and African polities, including the rise of the Basotho under Moshoeshoe I"
+Africa,6,24,which examines the Berlin Conference of 1884–85 and the cartographic partitioning of Africa without African representation
+Africa,6,25,which analyzes the Herero and Nama genocide under German colonial rule in South West Africa and its historiographic framing as a precedent to the Holocaust
+Africa,6,26,which studies the Maji Maji Rebellion as a pan-ethnic uprising against German colonial labor extraction in Tanganyika
+Africa,6,27,which investigates the role of Christian missionaries in both undermining African cultural autonomy and creating literate elites that fostered nationalism
+Africa,6,28,"which examines the political philosophy and activism of Pan-Africanists like W.E.B. Du Bois, Marcus Garvey, and Kwame Nkrumah in the diaspora and on the continent"
+Africa,6,29,which analyzes the impact of World War II on African colonial subjects and the acceleration of decolonization movements afterward
+Africa,6,30,which explores Kwame Nkrumah's vision of Pan-African socialism and Ghana's role as the first sub-Saharan African country to gain independence in 1957
+Africa,6,31,which studies the Algerian War of Independence as a protracted anti-colonial struggle and its influence on Third Worldism and revolutionary theory
+Africa,6,32,which evaluates the Congo Crisis from Patrice Lumumba's assassination to Mobutu's long dictatorship as a case study in Cold War proxy intervention
+Africa,6,33,which examines the Mau Mau Uprising in Kenya and the British counterinsurgency's long-term social and psychological legacies
+Africa,6,34,which analyzes the Biafran War as a secessionist conflict rooted in colonial-era ethnic politics and post-independence resource control in Nigeria
+Africa,6,35,which investigates apartheid's ideological origins in segregationist South African policies and its evolution into a legalized racial state after 1948
+Africa,6,36,"which evaluates the role of international sanctions, internal resistance movements, and the African National Congress in ending apartheid"
+Africa,6,37,which examines Nelson Mandela's leadership in the transition to democratic South Africa and the Truth and Reconciliation Commission's model of restorative justice
+Africa,6,38,"which analyzes the Rwandan genocide of 1994 within the historical contexts of colonial racialization, Hutu Power ideology, and post-colonial state fragility"
+Africa,6,39,which studies the role of child soldiers and resource predation in the Sierra Leone Civil War as symptomatic of post-Cold War African conflicts
+Africa,6,40,which explores the emergence and regional impact of the African Union as a successor to the Organization of African Unity in peacekeeping and integration
+Africa,6,41,which employs comparative historical linguistics to reconstruct Bantu expansion paths and their interactions with Khoisan and Cushitic communities
+Africa,6,42,which applies archaeological survey methods to delineate the extent and intensity of pre-colonial iron production in the Bassar region of Togo
+Africa,6,43,which uses dendrochronology and sediment core analysis to reconstruct climate variability and its linkage to the collapse of medieval Sahelian empires
+Africa,6,44,"which critically analyzes the ""Hamitic hypothesis"" in colonial historiography and its enduring misinterpretations of African pastoralist societies"
+Africa,6,45,which examines Cheikh Anta Diop's thesis of ancient Egyptian influence on West African cultures and the multidisciplinary debates it generated
+Africa,6,46,which investigates the role of women traders and market networks in the economic history of the Igbo and Yoruba societies of West Africa
+Africa,6,47,which studies the gendered division of labor in pre-colonial agriculture and how colonial cash-crop schemes reshaped domestic economies
+Africa,6,48,"which analyzes the history of Islamic scholarship and Sufi brotherhoods in shaping social resistance, such as the Muridiyya in Senegal and the Mahdiyya in Sudan"
+Africa,6,49,which examines the history of malaria control and colonial public health campaigns in East Africa as tools of both humanitarianism and labor discipline
+Africa,6,50,which explores the rinderpest epizootic of the 1890s as a biological shock that decimated African pastoral livelihoods and facilitated colonial conquest
+Africa,6,51,"which investigates the technological innovation of pre-colonial African metallurgy, including carbon steel production in the Haya kingdom of Tanzania"
+Africa,6,52,"which analyzes the political ecology of famine in Ethiopia, linking Haile Selassie's land policies, the 1973–74 famine, and the revolution that followed"
+Africa,6,53,which studies the role of African porters and askari soldiers as intermediaries and resistors in early colonial expeditions and state-building
+Africa,6,54,which uses oral tradition and sung histories to reconstruct royal genealogies and political legitimacy in the interlacustrine kingdoms of East Africa
+Africa,6,55,"which examines the Madagascar Merina Kingdom's statecraft, including the creation of a written Malagasy language via the Latin alphabet and conversion to Christianity"
+Africa,6,56,"which investigates the African diaspora in the Ottoman Empire, focusing on enslaved and free Africans in Istanbul, Izmir, and the Arab provinces"
+Africa,6,57,which analyzes the Liberian settler-colonial dynamic and the historical tensions between Americo-Liberian elites and indigenous ethnic groups
+Africa,6,58,which evaluates the legacy of forced cotton cultivation in colonial Mozambique and its relation to early nationalist movements led by Eduardo Mondlane
+Africa,6,59,"which studies the use of cinema and state media in constructing post-independence national identities, focusing on the films of Ousmane Sembène"
+Africa,6,60,"which examines the history of the Sahrawi Arab Democratic Republic, the Western Sahara conflict, and the role of the International Court of Justice"
+Africa,6,61,"which analyzes the persistence of pre-colonial diplomatic practices, such as the exchange of envoys and tribute, into the early colonial treaty era"
+Africa,6,62,"which investigates the history of diamond mining in Sierra Leone, Angola, and the DRC and its link to financing civil wars via ""conflict diamonds"
+Africa,6,63,"which explores African contributions to botanical knowledge and global food systems through the transfer of crops like sorghum, coffee, and yams"
+Africa,6,64,which examines the transformation of African urban spaces from pre-colonial centers like Old Oyo to colonial dual cities like Nairobi and post-colonial megacities
+Africa,6,65,"which studies the history of African photography, from studio portraits in Bamako to photojournalism documenting apartheid and independence"
+Africa,6,66,which analyzes the development of Ethiopian scribal culture and manuscript illumination as a continuous indigenous Christian textual tradition
+Africa,6,67,which examines the role of the Zanzibar slave market as the terminus of East African slave routes and its eventual abolition under British pressure
+Africa,6,68,which investigates the Dogon people's astronomical knowledge and the anthropological debates over its origins and authenticity
+Africa,6,69,"which evaluates the historiography of the ""Scramble for Africa,"" contrasting metropolitan economic vs. peripheral local crisis interpretations"
+Africa,6,70,"which analyzes the impact of structural adjustment programs in the 1980s on African universities, historical research funding, and brain drain"
+Africa,6,71,which uses historical geographic information systems (HGIS) to map the changing boundaries of pre-colonial African polities and trade routes
+Africa,6,72,"which examines the intellectual history of négritude and its expressions in Senghor, Césaire, and their critiques by later African philosophers"
+Africa,6,73,which investigates the environmental history of the Sahara's desiccation and how it drove population movements into the Nile Valley and Sahel
+Africa,6,74,which studies the Kongo cosmogram as a key to interpreting the continuity of Central African religious thought in Afro-Atlantic diaspora practices
+Africa,6,75,"which analyzes the history of African peacemaking and conflict resolution, including indigenous mechanisms like the Gacaca courts in Rwanda"
+Africa,6,76,"which evaluates the role of the Cold War in fueling proxy conflicts in Angola and the Horn, examining the biographies of Jonas Savimbi and Mengistu Haile Mariam"
+Africa,6,77,which examines the history of African Pentecostalism and charismatic Christianity as post-colonial movements transforming public life and politics
+Africa,6,78,"which studies the origins and impact of the HIV/AIDS epidemic in Africa, addressing social history, state responses, and activist networks"
+Africa,6,79,which investigates the maritime history of the Swahili coast using underwater archaeology of shipwrecks and coral-stone architecture
+Africa,6,80,"which analyzes the role of griots and jeliw as living archives and their transformation in modern nation-states like Mali, Guinea, and Senegal"
+Africa,6,81,"which examines the labor history of railway construction in colonial Africa, including the Uganda Railway and Congo-Océan line, and worker resistance"
+Africa,6,82,"which studies the preservation of rock-hewn churches in Lalibela, Ethiopia, as ongoing sacred heritage and sites of pilgrimage"
+Africa,6,83,which evaluates the interplay of Islam and nationalism in the independence movements of Algeria and Sudan with divergent post-colonial outcomes
+Africa,6,84,which analyzes the land dispossession and racial capitalism of the British South Africa Company under Cecil Rhodes in Zimbabwe and Zambia
+Africa,6,85,which investigates the historical epidemiology and societal responses to sleeping sickness (trypanosomiasis) in central Africa's colonial occupation
+Africa,6,86,"which examines the contributions of African women leaders, from Queen Amina of Zazzau to Funmilayo Ransome-Kuti, in political activism and state-building"
+Africa,6,87,"which studies the Indian diaspora in East Africa, from indentured laborers on the Uganda Railway to the expulsion under Idi Amin"
+Africa,6,88,which analyzes the intellectual property and cultural heritage issues surrounding the digitization and repatriation of African archival collections
+Africa,6,89,which uses historical demography to reassess the population decline in the Congo Free State under Leopold II's rubber regime and its contested numbers
+Africa,6,90,"which examines the role of sports, particularly football, in African anti-colonial nationalism and post-independence nation-building, from Algeria's FLN team to the 2010 World Cup"
+Africa,6,91,which investigates the formation and evolution of African francophone literature and its role in critiquing neocolonialism
+Africa,6,92,which analyzes the history of the Berber/Amazigh identity movements in North Africa and their cultural and political resurgence since the late 20th century
+Africa,6,93,which studies the ancient port city of Adulis and its role connecting the Aksumite Empire to Red Sea and Indian Ocean trade networks
+Africa,6,94,which evaluates the archaeological evidence for social complexity in the Nok culture and its terracotta figurine tradition
+Africa,6,95,"which examines the history of Tuareg confederations, their trans-Saharan caravan logistics, and their contemporary struggles for autonomy in Mali and Niger"
+Africa,6,96,"which analyzes the forced removals and destruction of multi-ethnic neighborhoods in apartheid-era South Africa, such as District Six in Cape Town"
+Africa,6,97,"which investigates the concept of ""African Renaissance"" as articulated by Thabo Mbeki and its historical antecedents and contradictions"
+Africa,6,98,which examines the political philosophy and activism of Pan-Africanists like W.
+Africa,6,99,"which evaluates the historiography of the ""Scramble for Africa,"" contrasting metropolitan economic vs."
+Ancient Civilizations,7,0,which examines the transition from nomadic hunter-gatherer societies to sedentary agricultural communities during the Neolithic Revolution
+Ancient Civilizations,7,1,which analyzes the development of cuneiform writing in Sumer and its role in economic record-keeping
+Ancient Civilizations,7,2,which investigates the construction techniques and religious significance of the Egyptian pyramids at Giza
+Ancient Civilizations,7,3,which explores the legal and social structure codified in Hammurabi's Code in Old Babylonian Mesopotamia
+Ancient Civilizations,7,4,which studies the urban planning and advanced drainage systems of the Indus Valley city of Mohenjo-Daro
+Ancient Civilizations,7,5,which traces the origins and expansion of the Akkadian Empire under Sargon the Great
+Ancient Civilizations,7,6,which evaluates the role of the Nile River’s flood cycle in shaping ancient Egyptian agricultural practices and calendar systems
+Ancient Civilizations,7,7,which interprets the hieroglyphic inscriptions and funerary texts within the Valley of the Kings tombs
+Ancient Civilizations,7,8,which assesses the Bronze Age collapse and its impact on Mediterranean civilizations around 1200 BCE
+Ancient Civilizations,7,9,which examines the Minoan palace complex at Knossos as evidence of centralized administration and maritime trade
+Ancient Civilizations,7,10,which analyzes the Shang dynasty oracle bone inscriptions as the earliest known form of Chinese writing
+Ancient Civilizations,7,11,which reconstructs the religious reforms of Pharaoh Akhenaten and the establishment of Atenism
+Ancient Civilizations,7,12,which compares the military strategies and geopolitical impact of the Assyrian Empire under Tiglath-Pileser III
+Ancient Civilizations,7,13,which investigates the trade networks connecting the Harappan civilization with Mesopotamia via the Persian Gulf
+Ancient Civilizations,7,14,which explores the social stratification and bureaucracy of the New Kingdom of Egypt through tomb paintings and papyri
+Ancient Civilizations,7,15,which scrutinizes the evolution of Athenian democracy from the reforms of Solon to the age of Pericles
+Ancient Civilizations,7,16,which deciphers the Linear B tablets to understand Mycenaean palatial economy and administration
+Ancient Civilizations,7,17,which maps the Phoenician maritime trade routes and the spread of their alphabetic script across the Mediterranean
+Ancient Civilizations,7,18,which examines the religious cosmology and ziggurat architecture of Mesopotamian city-states like Ur and Uruk
+Ancient Civilizations,7,19,which interprets the Popol Vuh as a source for understanding Maya creation myths and political legitimacy
+Ancient Civilizations,7,20,which evaluates the agricultural terracing and water management systems of the Inca Empire
+Ancient Civilizations,7,21,which traces the development of Roman law from the Twelve Tables to the Justinian Code
+Ancient Civilizations,7,22,which analyzes the role of the oracle at Delphi in shaping Greek colonization and interstate relations
+Ancient Civilizations,7,23,"which reconstructs the Neo-Babylonian Empire’s urban renewal under Nebuchadnezzar II, including the Ishtar Gate"
+Ancient Civilizations,7,24,which examines the chariot technology and its diffusion across the ancient Near East during the second millennium BCE
+Ancient Civilizations,7,25,which investigates the burial practices and ancestor worship at the early Chinese site of Anyang
+Ancient Civilizations,7,26,which compares the economic roles of temples in Sumerian and Egyptian redistributive economies
+Ancient Civilizations,7,27,which studies the iconography of Moche pottery to interpret ritual sacrifice and social hierarchy in pre-Columbian Peru
+Ancient Civilizations,7,28,which analyzes the causes and consequences of the Persian Wars through Herodotus’ Histories
+Ancient Civilizations,7,29,which explores the philosophical contributions of Confucius in the context of Zhou dynasty political fragmentation
+Ancient Civilizations,7,30,which interprets the Nubian kingdom of Kush’s rule over Egypt during the 25th Dynasty and its cultural synthesis
+Ancient Civilizations,7,31,which examines the use of propaganda in the reliefs and annals of Neo-Assyrian palaces
+Ancient Civilizations,7,32,which evaluates the environmental factors contributing to the decline of the Indus Valley civilization
+Ancient Civilizations,7,33,which traces the diffusion of iron smelting technology from Anatolia across the ancient world
+Ancient Civilizations,7,34,which deciphers the role of the Ziggurat of Ur as both a religious and administrative center in the Ur III period
+Ancient Civilizations,7,35,which assesses the impact of Alexander the Great’s conquests on the cultural syncretism of the Hellenistic period
+Ancient Civilizations,7,36,which explores the role of women in ancient Egyptian society through legal documents and medical papyri
+Ancient Civilizations,7,37,which analyzes the construction and astronomical alignment of Stonehenge within its Neolithic landscape
+Ancient Civilizations,7,38,which investigates the hydraulic engineering of the Hanging Gardens of Babylon and their historical veracity
+Ancient Civilizations,7,39,which examines the institution of slavery in classical Athens and its economic underpinnings
+Ancient Civilizations,7,40,which studies the Minoan eruption of Thera and its potential role in the decline of Minoan civilization
+Ancient Civilizations,7,41,which interprets the Olmec colossal heads as representations of rulers and their ideological functions
+Ancient Civilizations,7,42,which compares the city-state model of ancient Greece with the territorial empires of the Near East
+Ancient Civilizations,7,43,which analyzes the Royal Road and administrative reforms of Darius I in the Achaemenid Empire
+Ancient Civilizations,7,44,which reconstructs daily life in a Roman insula using archaeological evidence from Pompeii and Herculaneum
+Ancient Civilizations,7,45,which investigates the development of Sanskrit and the oral transmission of the Vedas in ancient India
+Ancient Civilizations,7,46,which examines the role of the Egyptian pharaoh as a divine intermediary in state rituals
+Ancient Civilizations,7,47,which evaluates the influence of Zoroastrianism on Achaemenid imperial ideology and later religious traditions
+Ancient Civilizations,7,48,which traces the Silk Road precursors in the Han dynasty’s interactions with Central Asia
+Ancient Civilizations,7,49,which analyzes the Carthaginian mercantile empire and its conflict with Rome in the Punic Wars
+Ancient Civilizations,7,50,which explores the funerary architecture and shaft tombs of the Zapotec at Monte Albán
+Ancient Civilizations,7,51,"which studies the astronomical observatories of the Maya, such as at Chichen Itza, and their calendrical precision"
+Ancient Civilizations,7,52,which interprets the Sumerian King List as a political document legitimizing dynastic continuity
+Ancient Civilizations,7,53,which examines the dietary practices and food distribution systems in ancient Mesopotamian ration lists
+Ancient Civilizations,7,54,which investigates the defensive fortifications and gate complexes of Hittite Hattusa
+Ancient Civilizations,7,55,which compares the concept of maat in Egyptian ethics with Greek notions of justice
+Ancient Civilizations,7,56,which analyzes the role of the Delian League in transforming Athens into an imperial power
+Ancient Civilizations,7,57,which reconstructs the maritime technology and navigation methods of the Polynesian expansion
+Ancient Civilizations,7,58,which studies the impact of volcanic eruptions on the Moche civilization through ice core and sediment analysis
+Ancient Civilizations,7,59,which examines the cultural significance of the ballgame in Mesoamerican societies like the Aztec and Maya
+Ancient Civilizations,7,60,which evaluates the economic impact of Roman aqueducts on urban growth and public health
+Ancient Civilizations,7,61,which traces the evolution of the Latin alphabet from its Etruscan and Greek origins
+Ancient Civilizations,7,62,which interprets the Kojiki as a mythological-political text for the legitimation of the Yamato state in ancient Japan
+Ancient Civilizations,7,63,which analyzes the impact of the Sea Peoples on the eastern Mediterranean during the Late Bronze Age
+Ancient Civilizations,7,64,which explores the development of coinage in Lydia and its revolutionary effect on ancient economies
+Ancient Civilizations,7,65,which investigates the role of the Egyptian Book of the Dead in guiding the deceased through the afterlife
+Ancient Civilizations,7,66,which examines the archaeological evidence for human sacrifice in Shang dynasty royal burials
+Ancient Civilizations,7,67,which studies the relationship between the Hittite kingdom and the Mycenaean Greeks via the Ahhiyawa problem
+Ancient Civilizations,7,68,which reconstructs the ancient urban layout of Babylon based on cuneiform maps and excavations
+Ancient Civilizations,7,69,which analyzes the philosophical rationalism of early Greek thinkers like Thales and Anaximander
+Ancient Civilizations,7,70,which explores the spread of Buddhism during the Mauryan Empire under Ashoka
+Ancient Civilizations,7,71,which examines the libation rituals and sacred groves in ancient Celtic religious practice
+Ancient Civilizations,7,72,"which evaluates the influence of Sumerian literature, such as the Epic of Gilgamesh, on later Near Eastern epics"
+Ancient Civilizations,7,73,which investigates the genetic and cultural legacy of the Canaanites through ancient DNA studies
+Ancient Civilizations,7,74,which analyzes the socioeconomic effects of the Roman grain dole and its political manipulation
+Ancient Civilizations,7,75,which interprets the Nazca Lines as ritual pathways or astronomical markers in pre-Columbian Peru
+Ancient Civilizations,7,76,which compares the uses of mathematics in Babylonian astronomy and Egyptian architectural planning
+Ancient Civilizations,7,77,which studies the role of the Forum in Roman civic life and political communication
+Ancient Civilizations,7,78,which examines the territorial expansion of the Neo-Assyrian empire and its administrative techniques
+Ancient Civilizations,7,79,which traces the development of the Tamil Sangam literature and its depiction of early South Indian kingdoms
+Ancient Civilizations,7,80,which explores the cultural diffusion of Hellenistic art into Gandhara and its Buddhist iconography
+Ancient Civilizations,7,81,which investigates the water management and raised field agriculture of the Tiwanaku civilization in the Andes
+Ancient Civilizations,7,82,which analyzes the Spartan agoge system and its impact on military and social order
+Ancient Civilizations,7,83,which deciphers the economic documents of the Ugaritic merchants and their trade with Egypt and Cyprus
+Ancient Civilizations,7,84,which examines the role of the druids in late Iron Age Gallic societies from Roman ethnographic sources
+Ancient Civilizations,7,85,"which explores the cosmological symbolism in the layout of the Forbidden City’s predecessor, the Qin Xianyang palace"
+Ancient Civilizations,7,86,which studies the development of monotheism in ancient Israel and its historical context within Canaanite religion
+Ancient Civilizations,7,87,which reconstructs the maritime empire of Srivijaya in Southeast Asia through Chinese and Indian textual evidence
+Ancient Civilizations,7,88,which analyzes the use of khipu (quipu) for record-keeping and state administration in the Inca Empire
+Ancient Civilizations,7,89,which evaluates the climatological evidence for drought contributing to the collapse of the Akkadian Empire
+Ancient Civilizations,7,90,"which interprets the symbolic art of the Scythians, focusing on animal style goldwork and its cultural meaning"
+Ancient Civilizations,7,91,which traces the evolution of the Roman legion from the manipular system to the Marian reforms
+Ancient Civilizations,7,92,which investigates the medicinal knowledge and surgical techniques described in the Edwin Smith Papyrus
+Ancient Civilizations,7,93,which compares the city-state concepts of the Sumerian lugal and the Greek basileus in early political formations
+Ancient Civilizations,7,94,which studies the island societies of the Cyclades during the Early Bronze Age and their unique marble figurine art
+Ancient Civilizations,7,95,which analyzes the impact of the Theban hegemony on the decline of Spartan power after the Battle of Leuctra
+Ancient Civilizations,7,96,which examines the religious syncretism of Serapis in Ptolemaic Egypt as a tool of political unification
+Ancient Civilizations,7,97,which represents a fine-grained characteristic (98) within the Ancient Civilizations category.
+Ancient Civilizations,7,98,which represents a fine-grained characteristic (99) within the Ancient Civilizations category.
+Ancient Civilizations,7,99,which represents a fine-grained characteristic (100) within the Ancient Civilizations category.
+Middle East,8,0,which traces the emergence of urban centers and temple economies in early Sumerian city-states.
+Middle East,8,1,which examines the Code of Hammurabi as a source for understanding Old Babylonian social hierarchies and justice.
+Middle East,8,2,which analyzes the diplomatic strategies of the Amarna Letters between Egyptian pharaohs and Near Eastern vassals in the Late Bronze Age.
+Middle East,8,3,which investigates the collapse of the Bronze Age and the ensuing regional transitions in the Levant and Anatolia.
+Middle East,8,4,which explores the formation and imperial administration of the Neo-Assyrian Empire under Tiglath-Pileser III.
+Middle East,8,5,which reassesses the Babylonian captivity and its impact on the development of Jewish diasporic identity.
+Middle East,8,6,which charts the rise of the Achaemenid Persian Empire and its policy of religious tolerance under Cyrus the Great.
+Middle East,8,7,which scrutinizes the influence of Zoroastrian dualism on early Persian political ideology and imperial symbolism.
+Middle East,8,8,which details the administrative innovations and satrapal organization of Darius I’s reign.
+Middle East,8,9,which reconstructs the trade networks and maritime routes of Phoenician city-states in the Mediterranean and Red Sea.
+Middle East,8,10,"which interprets the Hellenization of the Middle East after Alexander’s conquests, focusing on the Seleucid Empire’s urban foundations."
+Middle East,8,11,which evaluates the Maccabean revolt and the rededication of the Second Temple as a turning point in Jewish resistance to Seleucid rule.
+Middle East,8,12,which studies the Nabataean kingdom’s water management systems and their role in the caravan trade at Petra.
+Middle East,8,13,which traces the political and religious transformation of the Arabian Peninsula before the rise of Islam through archaeological and literary evidence.
+Middle East,8,14,which examines the life of the Prophet Muhammad within the context of late antique Meccan society and tribal politics.
+Middle East,8,15,which analyzes the compilation and canonization of the Quran under the early caliphs using textual-critical methods.
+Middle East,8,16,which reconstructs the fiscal and administrative structures of the Rashidun Caliphate during the Islamic conquests.
+Middle East,8,17,which explores the sectarian split between Sunni and Shia Islam through the events of the First Fitna and the Battle of Karbala.
+Middle East,8,18,"which evaluates the Umayyad Caliphate’s architectural patronage, including the Dome of the Rock and the Great Mosque of Damascus."
+Middle East,8,19,which interprets the Abbasid Revolution as a social and regional movement that transformed the political center of the Islamic world.
+Middle East,8,20,which investigates the Graeco-Arabic translation movement in Baghdad’s House of Wisdom and its transmission of classical knowledge.
+Middle East,8,21,which maps the judicial evolution of Islamic law and the development of the four Sunni madhhabs during the Abbasid era.
+Middle East,8,22,which traces the rise of the Fatimid Caliphate in North Africa and its unique Isma’ili theological framework.
+Middle East,8,23,which examines the Crusader states through the lens of cross-cultural encounters and Frankish adaptation to Levantine societies.
+Middle East,8,24,which reassesses Saladin’s unification of Syria and Egypt and the military campaign that led to the reconquest of Jerusalem in 1187.
+Middle East,8,25,which analyzes the Mongol sack of Baghdad in 1258 and its long-term consequences for Islamic civilization’s intellectual infrastructure.
+Middle East,8,26,which reconstructs the Mamluk institution of military slavery and its role in defeating the Mongols at Ayn Jalut.
+Middle East,8,27,which details the consolidation of the Ottoman state from a frontier beylik to a transcontinental empire through the devshirme system.
+Middle East,8,28,which interprets the Safavid adoption of Twelver Shiism as a tool for imperial legitimation in early modern Iran.
+Middle East,8,29,which evaluates the Tulip Period in the Ottoman Empire as a harbinger of Westernization in court culture and urban aesthetics.
+Middle East,8,30,which explores the impact of the printing press and early modern cartography on Ottoman and Iranian administrative knowledge.
+Middle East,8,31,which charts the Wahhabi movement’s alliance with the House of Saud and its foundational role in the first Saudi state.
+Middle East,8,32,which scrutinizes Napoleon’s Egyptian campaign as a catalyst for the Arab nahda (awakening) and modern perceptions of the Middle East.
+Middle East,8,33,"which examines Muhammad Ali’s state-building reforms in Egypt, including military modernization, land tenure, and industrialization."
+Middle East,8,34,which analyzes the Tanzimat reforms and the 1839 Gülhane Edict as attempts to reconfigure Ottoman citizenship and legal equality.
+Middle East,8,35,which traces the role of the Eastern Question in 19th-century European diplomacy and its impact on Ottoman territorial integrity.
+Middle East,8,36,which interprets the 1860 Mount Lebanon civil war and the subsequent Règlement Organique as a case of communal power-sharing.
+Middle East,8,37,which investigates the opening of the Suez Canal in 1869 and its transformation of global maritime trade and imperial rivalries.
+Middle East,8,38,"which maps the intellectual currents of the Arab nahda, including figures like Butrus al-Bustani, and the revival of Arabic letters."
+Middle East,8,39,which studies the Young Turk Revolution of 1908 and the Committee of Union and Progress’s constitutional experiment.
+Middle East,8,40,which examines the British mandate in Palestine and the Balfour Declaration’s role in shaping Zionist settlement and Arab responses.
+Middle East,8,41,which analyzes the 1916 Sykes-Picot Agreement as a turning point in the partition of Ottoman Arab provinces and legacy of colonial borders.
+Middle East,8,42,"which reconstructs the Armenian genocide through eyewitness accounts, diplomatic archives, and post-genocide memory studies."
+Middle East,8,43,which evaluates the Turkish War of Independence and Mustafa Kemal Atatürk’s abolition of the caliphate and secularization of the republic.
+Middle East,8,44,which details the Saudi conquest of the Hijaz and the establishment of the modern Kingdom of Saudi Arabia under Ibn Saud.
+Middle East,8,45,which explores the discovery of oil in the Persian Gulf and its role in the transformation of tribal economies into rentier states.
+Middle East,8,46,which interprets the 1948 Arab-Israeli War through competing national narratives and the Palestinian Nakba’s oral histories.
+Middle East,8,47,which investigates the Mossadegh government in Iran and the 1953 CIA-MI6 orchestrated coup as a Cold War intervention.
+Middle East,8,48,"which scrutinizes Nasser’s pan-Arabism, the Suez Crisis of 1956, and the nationalization of the canal as anti-imperial performativity."
+Middle East,8,49,which maps the short-lived United Arab Republic (1958-1961) as an experiment in Arab political union and its disintegration.
+Middle East,8,50,"which analyzes the June 1967 War’s military outcome and territorial consequences, including the occupation of the West Bank and Gaza."
+Middle East,8,51,which traces the rise of the Palestinian Liberation Organization and the evolution of fedayeen movements within global revolutionary networks.
+Middle East,8,52,which examines the Ba’athist seizure of power in Iraq and Syria and the ideological apparatus of Arab socialism.
+Middle East,8,53,which reconstructs the 1973 October War and the subsequent Camp David Accords as a paradigm shift in Egyptian-Israeli relations.
+Middle East,8,54,"which interprets the Lebanese Civil War (1975-1990) through its sectarian factions, external interventions, and fractured political economy."
+Middle East,8,55,"which details the Iranian Revolution of 1979, focusing on Ayatollah Khomeini’s doctrine of wilayat al-faqih and theocracy."
+Middle East,8,56,"which scrutinizes the Iran-Iraq War as a protracted trench conflict fueled by territorial disputes, revolutionary export, and great power proxy support."
+Middle East,8,57,which evaluates the 1982 Israeli invasion of Lebanon and the emergence of Hezbollah as a socio-military actor within Shia politics.
+Middle East,8,58,"which investigates the Kurdish struggle for autonomy, analyzing the Anfal campaign and the shifting geopolitics of Kurdish nationalism."
+Middle East,8,59,which maps the formation of the Gulf Cooperation Council as a regional security response to the Iran-Iraq War and collective monarchical survival.
+Middle East,8,60,"which analyzes the First Intifada as a grassroots civil uprising and its use of popular committees, strikes, and civic non-cooperation."
+Middle East,8,61,which explores the Oslo Accords process and the creation of the Palestinian Authority within the framework of interim self-government.
+Middle East,8,62,which studies the Yemeni unification in 1990 and the subsequent eruption of civil war through the lenses of tribal and regional rivalries.
+Middle East,8,63,which examines the Algerian Civil War of the 1990s as a conflict between an authoritarian state and Islamist insurgency.
+Middle East,8,64,which interprets Saddam Hussein’s invasion of Kuwait in 1990 and the ensuing Gulf War coalition’s military and legal justifications.
+Middle East,8,65,which details the no-fly zones and sanctions regime on Iraq and their humanitarian impact on Iraqi society throughout the 1990s.
+Middle East,8,66,"which traces the development of political Islamist movements such as the Muslim Brotherhood in Egypt, Jordan, and across the region."
+Middle East,8,67,"which scrutinizes the 2003 US-led invasion of Iraq, de-Baathification policies, and the resulting sectarian violence and state collapse."
+Middle East,8,68,which reconstructs the Cedar Revolution in Lebanon and the withdrawal of Syrian troops following the assassination of Rafic Hariri.
+Middle East,8,69,which analyses the Green Movement in Iran after the 2009 presidential election as a digital-age protest movement demanding political reform.
+Middle East,8,70,"which evaluates the Arab Spring uprisings of 2011, comparing trajectories in Tunisia, Egypt, Libya, Bahrain, Yemen, and Syria."
+Middle East,8,71,which investigates the Syrian civil war’s regionalization and the rise and territorial project of the Islamic State (ISIS).
+Middle East,8,72,which maps the Houthi movement’s consolidation in northern Yemen and the Saudi-led military intervention’s regional dimensions.
+Middle East,8,73,which interprets the 2015 Joint Comprehensive Plan of Action (Iran nuclear deal) as a case of multilateral diplomacy and its subsequent unraveling.
+Middle East,8,74,which explores the role of water scarcity and environmental history in shaping conflict and cooperation along the Tigris-Euphrates basin.
+Middle East,8,75,which applies archaeological survey methods to understand nomadic pastoralist land-use in the Negev and Arabian deserts.
+Middle East,8,76,which employs Ottoman court records (sicils) to reconstruct women’s economic agency and property rights in 18th-century Aleppo.
+Middle East,8,77,which digitizes and maps medieval Islamic geographic texts using historical GIS to trace pilgrimage routes and settlement patterns.
+Middle East,8,78,which utilizes oral history methodologies to document the lived experiences of the 1948 Palestinian exodus and dispossession.
+Middle East,8,79,which conducts diplomatic archival research on the 1920 San Remo Conference and the legal framing of mandates in Mesopotamia and Palestine.
+Middle East,8,80,which examines the material culture of Islamic ceramic production in Kashan and its reflection of trade networks and aesthetic consumption.
+Middle East,8,81,"which analyzes the historiography of Orientalism and its critique, from Edward Said to postcolonial readings of Middle Eastern archives."
+Middle East,8,82,which compares the modernization of military slavery institutions from the Ghaznavids to the Ottoman Janissary corps.
+Middle East,8,83,"which interprets the role of Sufi orders, such as the Naqshbandiyya, in forging transregional networks and political resistance in the 19th century."
+Middle East,8,84,which recovers the biographies and scholarly contributions of medieval Muslim women transmitters of hadith and their intellectual networks.
+Middle East,8,85,which uses numismatic evidence to reassess the economic policies of the Ilkhanate under Ghazan Khan’s reforms.
+Middle East,8,86,which employs satellite remote sensing to identify and protect heritage sites endangered by conflict and looting in Syria and Iraq.
+Middle East,8,87,which critically reads Persian and Arabic chronicles of the First Crusade to deconstruct Muslim literary responses to the Frankish invasion.
+Middle East,8,88,which analyzes the petroleum industry’s labor migration patterns and the formation of worker communities in mid-20th century Kuwait.
+Middle East,8,89,which examines the role of British intelligence and the Arab Bureau in shaping Hashemite policy and Arab Revolt strategy during World War I.
+Middle East,8,90,which studies the legal transformation of waqf (endowment) institutions in French colonial Algeria and their impact on religious infrastructure.
+Middle East,8,91,which traces the intellectual history of Arab nationalism through the works of Sati‘ al-Husri and Michel Aflaq.
+Middle East,8,92,which scrutinizes the demographic engineering and population exchanges between Greece and Turkey following the 1923 Treaty of Lausanne.
+Middle East,8,93,which investigates the cultural politics of cinema and radio broadcasting during Nasser’s Egypt and their role in pan-Arab propaganda.
+Middle East,8,94,which reassesses the economic integration and disintegration of the Ottoman Empire through the lens of 19th-century free-trade treaties.
+Middle East,8,95,which applies gender theory to the study of eunuchs and harem politics at the Topkapi Palace and broader Ottoman governance.
+Middle East,8,96,which examines the role of the Red Sea slave trade from the 19th to early 20th century through consular records and manumission petitions.
+Middle East,8,97,"which interrogates the memorialization of the Iran-Iraq War in contemporary Iranian public space, martyrdom iconography, and museum narratives."
+Middle East,8,98,which represents a fine-grained characteristic (99) within the Middle East category.
+Middle East,8,99,which represents a fine-grained characteristic (100) within the Middle East category.
+Historical Study & Educational Resources,9,0,which analyzes the political and social structures of Ancient Mesopotamia through cuneiform tablet translations and archaeological data.
+Historical Study & Educational Resources,9,1,which provides interactive timelines detailing the military campaigns of Alexander the Great across Persia and India.
+Historical Study & Educational Resources,9,2,which explores the daily life and urban planning of the Roman Empire through Pompeii’s archaeological remains and primary accounts.
+Historical Study & Educational Resources,9,3,which offers curricular guides for comparing the fall of the Western Roman Empire with other civilizational collapses.
+Historical Study & Educational Resources,9,4,which examines medieval feudalism using manorial records and charters to map land tenure and vassal obligations.
+Historical Study & Educational Resources,9,5,"which traces the spread of the Black Death across Eurasia with annotated maps, chronicles, and mortality statistics."
+Historical Study & Educational Resources,9,6,"which compiles primary source collections on the Byzantine Empire under Justinian I, including the Corpus Juris Civilis."
+Historical Study & Educational Resources,9,7,"which investigates the Crusades through both Latin and Arabic eyewitness accounts, highlighting interfaith perspectives."
+Historical Study & Educational Resources,9,8,which introduces methodologies for studying Chinese imperial dynasties through bureaucratic archives and oracle bones.
+Historical Study & Educational Resources,9,9,which analyzes the trans-Saharan trade networks using medieval Arabic geographers’ travelogues and archaeological findings.
+Historical Study & Educational Resources,9,10,which provides educational resources on the Mongol Empire’s unification under Genghis Khan and its administrative innovations.
+Historical Study & Educational Resources,9,11,which trains students in paleography through digitized manuscripts from European monasteries of the Carolingian Renaissance.
+Historical Study & Educational Resources,9,12,which contextualizes the Magna Carta’s legacy in constitutional history with annotated legal commentaries.
+Historical Study & Educational Resources,9,13,"which reconstructs the intellectual climate of the Italian Renaissance by pairing art, philosophy, and patronage letters."
+Historical Study & Educational Resources,9,14,which investigates the Aztec Empire’s tribute system using codices and Spanish colonial chronicles.
+Historical Study & Educational Resources,9,15,which explores the religious reforms of Martin Luther and the Protestant Reformation using 95 Theses facsimiles and sermons.
+Historical Study & Educational Resources,9,16,which models demographic change and colonization during the Age of Discovery with ship logs and missionary reports.
+Historical Study & Educational Resources,9,17,which tracks the global exchange of crops and diseases in the Columbian Exchange through biological and historical datasets.
+Historical Study & Educational Resources,9,18,which examines the Tokugawa shogunate’s isolation policies through Dutch East India Company correspondence and Japanese edicts.
+Historical Study & Educational Resources,9,19,"which deconstructs absolutism in France under Louis XIV using royal edicts, court memoirs, and Versailles building accounts."
+Historical Study & Educational Resources,9,20,"which offers case studies on the scientific revolution through the correspondence of Galileo, Kepler, and Newton."
+Historical Study & Educational Resources,9,21,which simulates the transatlantic slave trade’s volume and routes using ship registries and port records.
+Historical Study & Educational Resources,9,22,which illuminates the economic theories of mercantilism through British and Spanish colonial trade acts.
+Historical Study & Educational Resources,9,23,which analyzes the causes of the English Civil War through parliamentary debates and Puritan pamphlets.
+Historical Study & Educational Resources,9,24,which provides resources on the Ottoman Empire’s millet system for managing religious diversity through firman collections.
+Historical Study & Educational Resources,9,25,which investigates the Haitian Revolution using Toussaint Louverture’s writings and French military dispatches.
+Historical Study & Educational Resources,9,26,which teaches oral history methodologies through the testimonies of indigenous survivors of colonial expansion in the Americas.
+Historical Study & Educational Resources,9,27,which explores the Industrial Revolution’s social impact in Manchester using factory inspection reports and workers’ memoirs.
+Historical Study & Educational Resources,9,28,"which reconstructs 19th-century nationalist movements in Europe through political caricatures, manifestos, and folk song collections."
+Historical Study & Educational Resources,9,29,which analyzes the Meiji Restoration’s modernization policies using Japanese government documents and Western advisors’ letters.
+Historical Study & Educational Resources,9,30,which maps the expansion of the Russian Empire under Catherine the Great using administrative atlases and serf records.
+Historical Study & Educational Resources,9,31,"which interprets the ideology of Manifest Destiny through U.S. presidential speeches, newspaper editorials, and pioneer diaries."
+Historical Study & Educational Resources,9,32,"which applies gender history methods to women’s suffrage movements worldwide through petitions, photographs, and legislative debates."
+Historical Study & Educational Resources,9,33,"which examines the American Civil War’s turning points through soldiers’ letters, battle maps, and emancipation proclamations."
+Historical Study & Educational Resources,9,34,which evaluates Reconstruction-era historiography using Black lawmakers’ speeches and Freedmen’s Bureau records.
+Historical Study & Educational Resources,9,35,which uses cliometrics to quantify the economic effects of railway expansion in the 19th‑century United States.
+Historical Study & Educational Resources,9,36,"which scrutinizes the causes of World War I through diplomatic cables, alliance treaty texts, and newspaper mobilization coverage."
+Historical Study & Educational Resources,9,37,which analyzes the strategic significance of the Gallipoli Campaign through ANZAC memoirs and Ottoman operational orders.
+Historical Study & Educational Resources,9,38,which investigates the Russian Revolution’s dual power structure through Petrograd Soviet minutes and Provisional Government decrees.
+Historical Study & Educational Resources,9,39,which traces the Treaty of Versailles’s legacy using diplomatic negotiations minutes and German rebuttals.
+Historical Study & Educational Resources,9,40,which compiles sources on the evolution of the League of Nations’ mandate system through Covenant articles and commission reports.
+Historical Study & Educational Resources,9,41,"which explores cultural transformations during the Harlem Renaissance using jazz recordings, poetry, and sociological studies."
+Historical Study & Educational Resources,9,42,"which deconstructs the Great Depression’s global impact through commodity price charts, unemployment statistics, and New Deal legislation."
+Historical Study & Educational Resources,9,43,which interprets Stalinist industrialization and collectivization through Gulag archives and five-year plan reports.
+Historical Study & Educational Resources,9,44,"which examines the rise of fascism in Italy and Germany by analyzing propaganda films, party platforms, and electoral data."
+Historical Study & Educational Resources,9,45,"which provides comparative genocide studies resources focused on the Holocaust, using survivor testimonies and Nuremberg trial transcripts."
+Historical Study & Educational Resources,9,46,which traces Pacific War strategies through decoded Japanese naval communications and U.S. Marine Corps after‑action reports.
+Historical Study & Educational Resources,9,47,"which studies the atomic bomb decision through Manhattan Project documents, Truman’s diaries, and Hiroshima medical reports."
+Historical Study & Educational Resources,9,48,which analyzes decolonization in Africa using nationalist movement pamphlets and British Colonial Office records.
+Historical Study & Educational Resources,9,49,"which interprets the origins of the Cold War through the Long Telegram, the Truman Doctrine, and early CIA assessments."
+Historical Study & Educational Resources,9,50,which examines the Chinese Communist Revolution using Mao Zedong’s rectification speeches and land reform records.
+Historical Study & Educational Resources,9,51,"which maps the partition of India through Mountbatten papers, refugee testimonies, and cartographic boundary commissions."
+Historical Study & Educational Resources,9,52,"which investigates the Civil Rights Movement in the United States via SNCC field reports, Supreme Court briefs, and televised speeches."
+Historical Study & Educational Resources,9,53,"which reconstructs the Vietnam War’s domestic protest movements using activist newsletters, Pentagon Papers excerpts, and music."
+Historical Study & Educational Resources,9,54,"which analyzes the Cuban Missile Crisis through EXCOMM recordings, reconnaissance photographs, and Khrushchev‑Kennedy letters."
+Historical Study & Educational Resources,9,55,"which explores the ’68 Revolutions globally via student manifestos, police reports, and comparative political theory."
+Historical Study & Educational Resources,9,56,"which traces environmental history of the Dust Bowl using soil surveys, oral histories, and agricultural extension reports."
+Historical Study & Educational Resources,9,57,"which examines the Iranian Revolution’s ideological factions through Khomeini’s fatwas, Bazargan’s interviews, and U.S. embassy cables."
+Historical Study & Educational Resources,9,58,which deciphers apartheid South Africa’s legal framework through pass law documents and Trevor Huddleston’s missionary critiques.
+Historical Study & Educational Resources,9,59,which details the mechanisms of the Rwandan Genocide through International Criminal Tribunal testimonies and radio transcripts.
+Historical Study & Educational Resources,9,60,"which studies the rise of the European Union through the Schuman Declaration, Maastricht Treaty debates, and integration economics."
+Historical Study & Educational Resources,9,61,which applies digital humanities methods to visualize the trans‑Atlantic intellectual exchange during the Enlightenment via correspondence networks.
+Historical Study & Educational Resources,9,62,"which dissects propaganda posters from World War I and II, comparing visual rhetoric and emotional appeal across nations."
+Historical Study & Educational Resources,9,63,"which uses GIS technology to map ancient trade routes like the Silk Road, linking archaeological sites and commodity flows."
+Historical Study & Educational Resources,9,64,which trains students in prosopography by compiling biographical registers of medieval civic leaders.
+Historical Study & Educational Resources,9,65,which examines historiography on the Salem witch trials by contrasting Puritan court records with modern feminist analyses.
+Historical Study & Educational Resources,9,66,which provides a handbook for analyzing historical census data to track urbanization trends over centuries.
+Historical Study & Educational Resources,9,67,which contextualizes the U.S. Constitution’s drafting through Madison’s notes and Anti‑Federalist papers.
+Historical Study & Educational Resources,9,68,which reconstructs Aztec codices’ narrative techniques for teaching indigenous historical methods.
+Historical Study & Educational Resources,9,69,"which examines memory studies through World War I memorials, cemeteries, and commemoration ceremonies."
+Historical Study & Educational Resources,9,70,"which analyzes the history of pandemics beyond the Black Death, including the 1918 influenza and cholera outbreaks."
+Historical Study & Educational Resources,9,71,which investigates women’s roles in scientific breakthroughs using the biographies of Marie Curie and Rosalind Franklin.
+Historical Study & Educational Resources,9,72,which dissects the Treaty of Tordesillas’ impact on global colonial boundaries and indigenous sovereignty.
+Historical Study & Educational Resources,9,73,which utilizes numismatics to study economic propaganda in Roman imperial coinage.
+Historical Study & Educational Resources,9,74,"which researches the Atlantic Revolutions as a connected age through Haitian, American, and French revolutionary pamphlets."
+Historical Study & Educational Resources,9,75,which traces the development of international law from Grotius to the Geneva Conventions.
+Historical Study & Educational Resources,9,76,which examines Korean War armistice negotiations through UN and Chinese military conference transcripts.
+Historical Study & Educational Resources,9,77,"which explores the history of childhood through medieval toys, Victorian workhouse records, and advice manuals."
+Historical Study & Educational Resources,9,78,which applies postcolonial theory to travel narratives of Victorian explorers in Africa.
+Historical Study & Educational Resources,9,79,which compiles resources on indigenous resistance to Spanish colonization in the Andes through Taki Onqoy movement documents.
+Historical Study & Educational Resources,9,80,which maps the diffusion of Buddhism along the Silk Road using cave temple iconography and pilgrim diaries.
+Historical Study & Educational Resources,9,81,which analyzes the economic transformation of post‑WWII Japan through MITI policy papers and quality‑circle case studies.
+Historical Study & Educational Resources,9,82,which interprets the Peloponnesian War through Thucydides’ text and modern realist international relations theory.
+Historical Study & Educational Resources,9,83,which teaches quantitative history via statistical analysis of medieval English pipe rolls.
+Historical Study & Educational Resources,9,84,which investigates the role of the printing press in spreading Renaissance humanism with incunabula catalogs.
+Historical Study & Educational Resources,9,85,which examines the history of espionage through Elizabethan spy networks and Cold War double agent files.
+Historical Study & Educational Resources,9,86,which reconstructs the Irish Famine’s demographic catastrophe using Poor Law union records and shipping manifests.
+Historical Study & Educational Resources,9,87,which analyzes linguistic colonialism by tracing the imposition of French in West African educational systems.
+Historical Study & Educational Resources,9,88,which provides lesson plans on the Space Race using declassified NASA and Soviet space program memos.
+Historical Study & Educational Resources,9,89,which studies the history of disability through veterans’ pension files and eugenics movement pamphlets.
+Historical Study & Educational Resources,9,90,which discovers the lost libraries of Timbuktu through manuscript digitization projects and local scholarship.
+Historical Study & Educational Resources,9,91,which contextualizes the Taiping Rebellion as a millenarian movement using Hong Xiuquan’s religious proclamations.
+Historical Study & Educational Resources,9,92,which applies network analysis to map clandestine routes of the Underground Railroad.
+Historical Study & Educational Resources,9,93,which decolonizes the curriculum by integrating precolonial African kingdom sources like the Chronicles of the Swahili Coast.
+Historical Study & Educational Resources,9,94,"which explores the history of cartography through Ptolemy’s Geographia, portolan charts, and indigenous spatial knowledge."
+Historical Study & Educational Resources,9,95,which traces the evolution of international humanitarian law through the Lieber Code and Red Cross founding documents.
+Historical Study & Educational Resources,9,96,which investigates the cultural exchange of the Manila Galleon trade using Spanish inventories and Asian ceramics.
+Historical Study & Educational Resources,9,97,"which provides comparative revolution studies, contrasting the English, French, Russian, and Cuban revolutions."
+Historical Study & Educational Resources,9,98,which teaches microhistory through the detailed reconstruction of a single medieval village using inquisitorial records.
+Historical Study & Educational Resources,9,99,which equips educators with frameworks for analyzing contested monuments in public history and memory studies.
+Australia & Oceania,10,0,"which traces the initial settlement of Sahul by anatomically modern humans around 65,000 years ago."
+Australia & Oceania,10,1,which examines the Austronesian expansion and the peopling of the Pacific islands.
+Australia & Oceania,10,2,which analyzes the role of Lapita pottery in the establishment of early Pacific trade networks.
+Australia & Oceania,10,3,which covers the development of complex chiefdoms in pre-contact Hawai‘i.
+Australia & Oceania,10,4,which investigates the environmental impacts of Polynesian settlement on endemic bird species in New Zealand.
+Australia & Oceania,10,5,which studies the societal structure of the Māori iwi and hapū prior to European arrival.
+Australia & Oceania,10,6,which details the history of Aboriginal Australian rock art traditions in the Kimberley region.
+Australia & Oceania,10,7,which explores the agricultural practices of the highland societies of Papua New Guinea before colonialism.
+Australia & Oceania,10,8,which focuses on the Tu‘i Tonga Empire’s maritime hegemony throughout central Polynesia.
+Australia & Oceania,10,9,which reconstructs traditional navigation techniques using star compasses on the open Pacific.
+Australia & Oceania,10,10,which examines the first recorded European landfall in Australia by Willem Janszoon in 1606.
+Australia & Oceania,10,11,which analyzes Abel Tasman’s 1642 voyage and its initial encounter with Māori in Golden Bay.
+Australia & Oceania,10,12,which covers Captain James Cook’s three Pacific voyages and the resulting collection of ethnographic knowledge.
+Australia & Oceania,10,13,which investigates the impact of the British penal colony at Botany Bay on the Eora people.
+Australia & Oceania,10,14,which traces the expansion of the Australian frontier and the subsequent frontier wars.
+Australia & Oceania,10,15,which focuses on the New Zealand Company’s systematic colonization scheme and its effects.
+Australia & Oceania,10,16,which examines the signing of the Treaty of Waitangi in 1840 and the divergent interpretations in English and Māori.
+Australia & Oceania,10,17,which analyzes the role of whaling ships in integrating Pacific island communities into global commerce.
+Australia & Oceania,10,18,which details the blackbirding trade and the recruitment of Melanesian laborers to Queensland.
+Australia & Oceania,10,19,which explores the demographic consequences of introduced diseases on indigenous populations across Oceania.
+Australia & Oceania,10,20,which studies the Australian gold rushes and their transformative effect on democracy and immigration.
+Australia & Oceania,10,21,which covers the rise of the pastoral industry and the squattocracy in 19th-century Australia.
+Australia & Oceania,10,22,which investigates the causes and aftermath of the Eureka Stockade of 1854.
+Australia & Oceania,10,23,which analyzes the career of John Pascoe Fawkner and the foundation of Melbourne.
+Australia & Oceania,10,24,which examines the role of the Polynesian leader King Kamehameha I in unifying the Hawaiian Islands.
+Australia & Oceania,10,25,which focuses on the New Zealand Land Wars and the Kingitanga movement’s resistance.
+Australia & Oceania,10,26,"which details the conversion of Pacific islands to Christianity, focusing on the Tahitian priest Pōmare II."
+Australia & Oceania,10,27,"which explores the history of the cargo cults in Melanesia, particularly the John Frum movement."
+Australia & Oceania,10,28,which traces the rise of the Australian Labor Party and the establishment of the White Australia policy.
+Australia & Oceania,10,29,which analyzes the federation of the Australian colonies in 1901 and the drafting of the constitution.
+Australia & Oceania,10,30,which covers the Gallipoli campaign and its role in forging the ANZAC legend.
+Australia & Oceania,10,31,"which examines New Zealand’s path to women’s suffrage in 1893, the first in the world."
+Australia & Oceania,10,32,which investigates the Mau movement in Samoa and the path to independence under New Zealand mandate.
+Australia & Oceania,10,33,which focuses on the phosphate mining industry on Nauru and Banaba and its environmental legacy.
+Australia & Oceania,10,34,"which details the forced removal of Aboriginal children, leading to the Stolen Generations."
+Australia & Oceania,10,35,which explores the Pacific way of decolonization and the formation of the Pacific Islands Forum.
+Australia & Oceania,10,36,"which traces the history of nuclear testing in the Pacific, including the Marshall Islands’ exposure to fallout."
+Australia & Oceania,10,37,which analyzes the 1970 Fijian independence negotiations and the tensions over Indo-Fijian political representation.
+Australia & Oceania,10,38,which examines the Australian government’s response to the 1975 Indonesian invasion of East Timor.
+Australia & Oceania,10,39,"which covers the history of the Bougainville conflict, from colonial copper mining to the civil war and peace process."
+Australia & Oceania,10,40,which investigates the New Zealand Rogernomics economic reforms and their social impact.
+Australia & Oceania,10,41,which studies the 1987 and 2000 coups in Fiji and their roots in ethnic divisions.
+Australia & Oceania,10,42,which analyzes Australia’s contribution to the Regional Resettlement Arrangement and the Pacific Solution.
+Australia & Oceania,10,43,which explores the growth of the Maori language revival movement and kōhanga reo.
+Australia & Oceania,10,44,which focuses on the history of the Aboriginal Tent Embassy in Canberra and its activist strategies.
+Australia & Oceania,10,45,which details the Mabo v Queensland (No 2) case and the legal recognition of native title.
+Australia & Oceania,10,46,which covers the history of rugby union as a diplomatic and cultural force in the Pacific islands.
+Australia & Oceania,10,47,which traces the role of the Sydney Mardi Gras in LGBTQ+ rights movements in the Pacific.
+Australia & Oceania,10,48,which examines the environmental history of the Murray-Darling Basin and water politics.
+Australia & Oceania,10,49,which investigates the long history of pearl diving in the Torres Strait and its socio-economic structure.
+Australia & Oceania,10,50,which uses a comparative settler colonial framework to analyze land dispossession in Australia and New Zealand.
+Australia & Oceania,10,51,which applies a subaltern studies approach to recover the voices of Pacific Islander indentured laborers.
+Australia & Oceania,10,52,which employs oral tradition and archaeology to reconstruct the migration from Hawaiki to Aotearoa.
+Australia & Oceania,10,53,which uses GIS mapping to illustrate the patterns of frontier violence in colonial Queensland.
+Australia & Oceania,10,54,which draws on women’s history to examine the role of female missionaries in the New Hebrides.
+Australia & Oceania,10,55,which conducts a microhistory of a single village in Samoa to understand the transition under German colonial rule.
+Australia & Oceania,10,56,which applies a quantitative economic history approach to model the depopulation of the Marquesas Islands.
+Australia & Oceania,10,57,which examines the historiography of the Antarctic expeditions from the perspective of the Pacific gateway.
+Australia & Oceania,10,58,which focuses on the impact of the Influenza pandemic of 1918–19 on Western Samoa.
+Australia & Oceania,10,59,which analyzes the conscription referendums in Australia during World War I as a social fracture.
+Australia & Oceania,10,60,"which traces the evolution of the Australian welfare state, from age pensions to the Harvester Judgement."
+Australia & Oceania,10,61,which details the history of Chinese immigration to Australia and the Lambing Flat riots.
+Australia & Oceania,10,62,which covers the development of the High Court of Australia as a constitutional guardian.
+Australia & Oceania,10,63,which explores the role of the Reserve Bank of New Zealand in the 1930s Depression recovery.
+Australia & Oceania,10,64,which studies the Pacific Islands Regiment in the Papua New Guinea theatres of World War II.
+Australia & Oceania,10,65,which investigates the Japanese occupation of Nauru and Guam and its long-term effects.
+Australia & Oceania,10,66,which chronicles the operation of the Australian Women’s Land Army during World War II.
+Australia & Oceania,10,67,which analyzes the strategic significance of the ANZUS Treaty and the US–New Zealand nuclear-free rift.
+Australia & Oceania,10,68,which examines the “Black War” in Tasmania and the removal of the last Palawa to Flinders Island.
+Australia & Oceania,10,69,which details the South Pacific Commission’s role in post-war development aid and technical assistance.
+Australia & Oceania,10,70,which traces the origins of the Polynesian Panther Party in New Zealand’s urban centers in the 1970s.
+Australia & Oceania,10,71,which studies the history of indentured Indian labour in Fiji and its implications for contemporary politics.
+Australia & Oceania,10,72,which analyzes the environmental historiography of the rabbit plagues in Australia and biological control.
+Australia & Oceania,10,73,which covers the history of the telegraph connection from Darwin to Java and Australia’s global integration.
+Australia & Oceania,10,74,which explores the role of kava ceremonies in Vanuatu’s political negotiations.
+Australia & Oceania,10,75,which details the construction of the Snowy Mountains Scheme and its migrant workforce.
+Australia & Oceania,10,76,which focuses on the history of the Pitcairn Island settlement by the Bounty mutineers and their Tahitian companions.
+Australia & Oceania,10,77,which examines the phenomenon of “suicide voyaging” and exile in early Polynesian oral epics.
+Australia & Oceania,10,78,which analyzes the land tenure reforms in the Cook Islands under New Zealand administration.
+Australia & Oceania,10,79,which covers the history of the University of the South Pacific as a regional institution.
+Australia & Oceania,10,80,which traces the development of the Kanak independence movement and the Matignon Accords in New Caledonia.
+Australia & Oceania,10,81,which investigates the role of Australian and New Zealand forces in the Malayan Emergency and Vietnam War.
+Australia & Oceania,10,82,which explores the history of Pacific Islander migration to New Zealand and the Dawn Raids of the 1970s.
+Australia & Oceania,10,83,which examines the colonial hunting and trading of sandalwood in the early Fiji and New Hebrides.
+Australia & Oceania,10,84,which details the 1967 Australian referendum that amended the constitution to count Aboriginal people.
+Australia & Oceania,10,85,which focuses on the New Zealand “Treaty of Waitangi claims and settlements” process since the 1990s.
+Australia & Oceania,10,86,which applies a gender history lens to the tapu restrictions in Māori society and their reinterpretation.
+Australia & Oceania,10,87,which studies the history of shark worship and martial cults in Kiribati before Christianization.
+Australia & Oceania,10,88,which analyzes the commercial sealing and whaling industry and its impact on southern Māori.
+Australia & Oceania,10,89,which traces the rise of the “Pacific diaspora” in Australia and its transnational remittance economies.
+Australia & Oceania,10,90,which investigates the slave trade from the Solomon Islands to Queensland’s cane fields in the 19th century.
+Australia & Oceania,10,91,which examines the history of the Australian Security Intelligence Organisation (ASIO) in the Cold War.
+Australia & Oceania,10,92,which covers the history of New Zealand’s nuclear-free legislation and the Rainbow Warrior bombing.
+Australia & Oceania,10,93,which studies the archaeological evidence for long-distance voyaging between Hawaii and Tahiti.
+Australia & Oceania,10,94,which focuses on the development of the Australian film industry and the New Wave of the 1970s.
+Australia & Oceania,10,95,which treats the history of botanical imperialism—the transplantation of breadfruit by the HMS Bounty.
+Australia & Oceania,10,96,which analyzes the missionary translation projects and the creation of written languages in the islands.
+Australia & Oceania,10,97,which details the history of the Torres Strait Islander seamen’s union and maritime labor.
+Australia & Oceania,10,98,which applies an environmental justice framework to the slow violence of rising sea levels in Tuvalu’s history.
+Australia & Oceania,10,99,which examines the historical methodology of “deep time” studies in indigenous Australian history integrating cosmological narratives with archaeology.
+Arctic & Antarctica,11,0,which traces the migration of the Paleo-Eskimo cultures across the Arctic Archipelago from 3000 BCE
+Arctic & Antarctica,11,1,which analyzes the Norse colonization of Greenland under Erik the Red in the late 10th century
+Arctic & Antarctica,11,2,which examines the history of the Dorset culture and its adaptation to the High Arctic environment
+Arctic & Antarctica,11,3,"which details the Thule people's expansion across the North American Arctic around 1000 CE and their ancestors, the modern Inuit"
+Arctic & Antarctica,11,4,which investigates the medieval Icelandic sagas as historical sources for early Norse exploration in Greenland and Vinland
+Arctic & Antarctica,11,5,which explores the first European sighting of Antarctica by Fabian Gottlieb von Bellingshausen in 1820
+Arctic & Antarctica,11,6,which recounts the dramatic race to the South Pole between Roald Amundsen and Robert Falcon Scott in 1911–1912
+Arctic & Antarctica,11,7,which studies the Heroic Age of Antarctic Exploration and its impact on imperial nationalisms
+Arctic & Antarctica,11,8,which focuses on Sir Ernest Shackleton’s Imperial Trans-Antarctic Expedition and the survival story of the *Endurance* crew
+Arctic & Antarctica,11,9,which reviews the lost Franklin Expedition of 1845 and the subsequent search missions in the Canadian Arctic
+Arctic & Antarctica,11,10,which interprets the archaeological discoveries of the Franklin ships *Erebus* and *Terror* in the 21st century
+Arctic & Antarctica,11,11,which evaluates the role of Inuit oral histories in locating Franklin expedition remains
+Arctic & Antarctica,11,12,which traces the history of European whaling in the Arctic from the 17th-century Dutch and English fleets
+Arctic & Antarctica,11,13,which examines the southern ocean sealing industry and the near-extinction of Antarctic fur seals in the 19th century
+Arctic & Antarctica,11,14,which details the economic history of bowhead whale hunting in the Bering Strait and its impact on Indigenous Yupik and Iñupiat communities
+Arctic & Antarctica,11,15,which chronicles the Hudson’s Bay Company’s fur trade expansion into the Canadian subarctic and its Indigenous alliances
+Arctic & Antarctica,11,16,which investigates the Russian-American Company’s role in the colonization of Alaska and the Aleutian Islands
+Arctic & Antarctica,11,17,which analyzes the sovereignty disputes over Svalbard and the subsequent Svalbard Treaty of 1920
+Arctic & Antarctica,11,18,which explores the sector principle in Arctic territorial claims and its application by Canada and the Soviet Union
+Arctic & Antarctica,11,19,which traces the history of Danish-Norwegian claims over Greenland and the International Court of Justice case in 1933
+Arctic & Antarctica,11,20,which details the diplomatic negotiations leading to the Antarctic Treaty of 1959 and the suspension of territorial claims
+Arctic & Antarctica,11,21,"which examines the Cold War militarization of the Arctic, including the DEW Line and BMEWS radar networks"
+Arctic & Antarctica,11,22,which analyzes the strategic importance of the GIUK gap and Soviet submarine activity under the Arctic ice pack
+Arctic & Antarctica,11,23,which recounts Operation Highjump and the U.S. Navy’s large-scale Antarctic expedition of 1946–1947
+Arctic & Antarctica,11,24,which studies the historical development of the Northern Sea Route and the Soviet icebreaker fleet
+Arctic & Antarctica,11,25,which investigates the forced relocation of Inuit families to the High Arctic by the Canadian government in the 1950s
+Arctic & Antarctica,11,26,which examines the history of Soviet forced labor camps (Gulag) in the Arctic Kolyma region and their economic role
+Arctic & Antarctica,11,27,which explores the wartime Arctic convoys to Murmansk and Archangel’sk during World War II
+Arctic & Antarctica,11,28,which details the German weather station operations in Greenland and Svalbard during World War II
+Arctic & Antarctica,11,29,which analyzes the “Weather War” in the North Atlantic and its significance for forecasting and intelligence
+Arctic & Antarctica,11,30,which studies the history of the Distant Early Warning Line as a technological and environmental intrusion
+Arctic & Antarctica,11,31,which traces the legal and political history of the Northwest Passage as an international strait versus Canadian internal waters
+Arctic & Antarctica,11,32,which examines the historic Inuit land use and occupancy studies that informed modern comprehensive land claims
+Arctic & Antarctica,11,33,which interprets the 1971 Alaska Native Claims Settlement Act and its effects on Arctic Indigenous economies
+Arctic & Antarctica,11,34,which details the establishment of the Inuit Circumpolar Council and its role in pan-Arctic Indigenous diplomacy
+Arctic & Antarctica,11,35,which investigates the history of Saami reindeer herding and the impact of nation-state borders on their seasonal migrations
+Arctic & Antarctica,11,36,which explores the Pomor trade from northern Russia to the Norwegian Arctic from the 12th to 18th centuries
+Arctic & Antarctica,11,37,which analyzes the martyrdom narratives of the Jesuit missionaries in 17th-century New France’s subarctic missions
+Arctic & Antarctica,11,38,which chronicles the first International Polar Year (1882–1883) and its legacy for coordinated scientific research
+Arctic & Antarctica,11,39,which evaluates the Second International Polar Year (1932–1933) and its contributions to Arctic meteorology and geomagnetism
+Arctic & Antarctica,11,40,which details the International Geophysical Year (1957–1958) as the catalyst for modern Antarctic scientific collaboration
+Arctic & Antarctica,11,41,which examines the construction and historical significance of McMurdo Station and Amundsen-Scott South Pole Station
+Arctic & Antarctica,11,42,which traces the evolution of British Antarctic Survey and its postwar role in territorial assertion through science
+Arctic & Antarctica,11,43,which analyzes the Argentine and Chilean use of “scientific colonization” and families in Antarctica to support sovereignty claims
+Arctic & Antarctica,11,44,which investigates the Antarctic ozone hole discovery in 1985 and its historical context within environmental diplomacy
+Arctic & Antarctica,11,45,"which recovers the history of women in early polar exploration, focusing on figures like Josephine Peary and Caroline Mikkelsen"
+Arctic & Antarctica,11,46,which explores the significance of the *Terra Nova* expedition’s scientific legacy beyond the race to the Pole
+Arctic & Antarctica,11,47,which reinterprets Robert Peary’s 1909 North Pole claim through a critical historiographical lens
+Arctic & Antarctica,11,48,which scrutinizes Frederick Cook’s disputed North Pole and Mount McKinley claims and the ensuing public controversy
+Arctic & Antarctica,11,49,which documents the history of Arctic photography and film in framing popular perceptions of the polar sublime
+Arctic & Antarctica,11,50,which examines the literary romanticism of the Arctic in Mary Shelley’s *Frankenstein* and its historical context
+Arctic & Antarctica,11,51,which traces the history of ice core science and its role in reconstructing past climate from Vostok and GISP2 records
+Arctic & Antarctica,11,52,which investigates the 1899–1900 Italian Arctic expedition led by Luigi Amedeo and its survival ordeal
+Arctic & Antarctica,11,53,which analyzes the history of Antarctic meteorite recovery and its implications for understanding the solar system
+Arctic & Antarctica,11,54,which details the evolution of the Convention on the Conservation of Antarctic Marine Living Resources (CCAMLR)
+Arctic & Antarctica,11,55,"which examines the historical whaling station of Grytviken, South Georgia, and its role in the global whale oil economy"
+Arctic & Antarctica,11,56,which studies the impacts of 20th-century commercial whaling on Southern Ocean ecosystems from a historical perspective
+Arctic & Antarctica,11,57,which traces the history of Antarctic tourism from the first commercial flights in the 1950s to the present
+Arctic & Antarctica,11,58,which explores the archaeological preservation of Scott’s and Shackleton’s historic huts on Ross Island
+Arctic & Antarctica,11,59,which investigates the history of polar air navigation and the development of the Arctic Circle air routes during the Cold War
+Arctic & Antarctica,11,60,which analyses the “graveyard of empires” narrative in polar history: the fate of Sir John Franklin’s 1845 expedition
+Arctic & Antarctica,11,61,"which studies the diplomacy of the Arctic Council’s precursor, the Arctic Environmental Protection Strategy (1991)"
+Arctic & Antarctica,11,62,which examines the historical role of indigenous women in Arctic whaling and sewing crews (ugaasiut)
+Arctic & Antarctica,11,63,"which interprets early modern cartographic depictions of a southern continent, *Terra Australis Incognita*, before its discovery"
+Arctic & Antarctica,11,64,which details the Bering Strait migration theories and the populating of the Americas as a theme in Arctic prehistory
+Arctic & Antarctica,11,65,which investigates the history of Arctic dinosaur discoveries and their contribution to paleobiogeography
+Arctic & Antarctica,11,66,which critically evaluates the concept of “ecological imperialism” in the introduction of reindeer to Alaska and Canada
+Arctic & Antarctica,11,67,which traces the history of the Soviet North Pole drifting ice stations from SP-1 to SP-40
+Arctic & Antarctica,11,68,which analyzes the 1958 voyage of USS *Nautilus* under the North Pole and its propaganda value during the Cold War
+Arctic & Antarctica,11,69,which explores the history of oil and gas development in the Alaskan North Slope from Prudhoe Bay onward
+Arctic & Antarctica,11,70,which details the 1989 *Exxon Valdez* oil spill in Prince William Sound and its lasting historical consequences
+Arctic & Antarctica,11,71,which examines the history of the Hudson’s Bay Company’s meteorological network and its value for historical climatology
+Arctic & Antarctica,11,72,which traces the cultural history of the narwhal tusk as a “unicorn horn” in medieval European collecting and trade
+Arctic & Antarctica,11,73,which interprets the Greenlandic shamanic traditions and their suppression by Danish colonial missionaries
+Arctic & Antarctica,11,74,which studies the history of the Alaska Boundary Dispute between Canada and the United States (1903)
+Arctic & Antarctica,11,75,which analyzes the Russian sale of Alaska to the United States in 1867 and its domestic and international contexts
+Arctic & Antarctica,11,76,which explores the French Antarctic expeditions of Dumont d’Urville and the naming of Adélie Land
+Arctic & Antarctica,11,77,which details the mapping of the Antarctic Peninsula by the Swedish South Polar Expedition (1901–1903) under Otto Nordenskjöld
+Arctic & Antarctica,11,78,which examines the 19th-century search for the lost “Open Polar Sea” and its hold on geographic imagination
+Arctic & Antarctica,11,79,"which chronicles the role of airships in polar exploration, including the *Norge* and *Italia* dirigible expeditions"
+Arctic & Antarctica,11,80,which analyzes the disaster of the *Italia* airship in 1928 and the international rescue operation it prompted
+Arctic & Antarctica,11,81,which explores the history of Inuit-led eco-tourism in the Arctic and its economic and cultural impact
+Arctic & Antarctica,11,82,which examines the historical significance of the High Arctic Small Tool tradition in circumpolar archaeology
+Arctic & Antarctica,11,83,which studies the forced assimilation policies in the Scandinavian North through the lens of Saami boarding schools
+Arctic & Antarctica,11,84,which traces the history of Antarctic governance’s “demilitarization” principle and its enforcement challenges
+Arctic & Antarctica,11,85,which investigates the role of the Arctic in Cold War signals intelligence and submarine communication systems (Project Sanguine)
+Arctic & Antarctica,11,86,which details the 1924 British Graham Land Expedition and its use of aircraft in Antarctic surveying
+Arctic & Antarctica,11,87,which interprets the history of Arctic char and cod fisheries and their role in Norse Greenland’s collapse
+Arctic & Antarctica,11,88,which explores the climate crisis debates within the International Whaling Commission’s moratorium historical context
+Arctic & Antarctica,11,89,which analyzes the role of 19th-century naval surgeons as naturalists in polar expeditions
+Arctic & Antarctica,11,90,which documents the history of the South Orkney Islands’ sparse habitation and meteorological stations
+Arctic & Antarctica,11,91,which re-examines the disappearance of the 1847 Franklin expedition through lead isotope forensic studies
+Arctic & Antarctica,11,92,which studies the role of the Society of the Friends of Arctic History in preserving expedition correspondence
+Arctic & Antarctica,11,93,which explores the history of the Indigenous-managed “Arctic National Wildlife Refuge” and the Gwich’in subsistence rights debates
+Arctic & Antarctica,11,94,which investigates the Thule Air Base relocation in Greenland and the forced displacement of Inughuit communities in 1953
+Arctic & Antarctica,11,95,which analyzes the historical significance of the Northern Sea Route’s opening as a consequence of modern climate change
+Arctic & Antarctica,11,96,which traces the legacy of polar exploration in children’s literature and imperial propaganda from the 19th century onward
+Arctic & Antarctica,11,97,which examines the historiography of Robert Bylot and William Baffin’s 1616 voyage and the charting of Baffin Bay
+Arctic & Antarctica,11,98,which details the history of sealing disputes in the Bering Sea and the 1893 Paris Tribunal of Arbitration
+Arctic & Antarctica,11,99,which recounts Operation Highjump and the U.

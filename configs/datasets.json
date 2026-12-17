@@ -1,0 +1,113 @@
+{
+  "cora": {
+    "threshold": 0.7,
+    "k": 3,
+    "batch_size": 8,
+    "anti_attack_iters": 10,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100
+  },
+  "citeseer": {
+    "threshold": 0.7,
+    "k": 3,
+    "batch_size": 16,
+    "anti_attack_iters": 10,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100
+  },
+  "wikics": {
+    "walk_steps": 64,
+    "restart": 0.5,
+    "batch_size": 512,
+    "anti_attack_iters": 1,
+    "sampler": "rw",
+    "threshold": 0.7,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100
+  },
+  "history": {
+    "walk_steps": 32,
+    "restart": 0.5,
+    "batch_size": 128,
+    "anti_attack_iters": 1,
+    "sampler": "rw",
+    "threshold": 0.7,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100
+  },
+  "children": {
+    "walk_steps": 256,
+    "restart": 0.5,
+    "batch_size": 128,
+    "anti_attack_iters": 1,
+    "sampler": "rw",
+    "threshold": 0.7,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100
+  },
+  "texas": {
+    "walk_steps": 512,
+    "restart": 0.5,
+    "batch_size": 256,
+    "anti_attack_iters": 6,
+    "sampler": "rw",
+    "threshold": 0.6,
+    "drop_edge_ratio": 0.1,
+    "add_edge_ratio": 0.1,
+    "fine_grain_num": 100,
+    "clean_only": true
+  },
+  "cornell": {
+    "walk_steps": 32,
+    "restart": 0.5,
+    "batch_size": 256,
+    "anti_attack_iters": 5,
+    "sampler": "rw",
+    "threshold": 0.7,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.0,
+    "fine_grain_num": 100,
+    "clean_only": true
+  },
+  "washington": {
+    "walk_steps": 512,
+    "restart": 0.5,
+    "batch_size": 256,
+    "anti_attack_iters": 9,
+    "sampler": "rw",
+    "threshold": 0.7,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100,
+    "clean_only": true
+  },
+  "wisconsin": {
+    "walk_steps": 512,
+    "restart": 0.5,
+    "batch_size": 256,
+    "anti_attack_iters": 9,
+    "sampler": "rw",
+    "threshold": 0.7,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100,
+    "clean_only": true
+  },
+  "actor": {
+    "walk_steps": 256,
+    "restart": 0.5,
+    "batch_size": 384,
+    "anti_attack_iters": 5,
+    "sampler": "rw",
+    "threshold": 0.6,
+    "drop_edge_ratio": 0.3,
+    "add_edge_ratio": 0.3,
+    "fine_grain_num": 100,
+    "clean_only": true
+  }
+}

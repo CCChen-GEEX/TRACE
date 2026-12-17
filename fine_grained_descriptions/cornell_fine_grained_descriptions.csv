@@ -1,0 +1,501 @@
+class_name,class_index,description_index,fine_grained_description
+Course,0,0,"which is the home page for CS414, Operating Systems, Spring 1996, containing lecture notes, assignments, and TA office hours."
+Course,0,1,"which presents the syllabus and course schedule for CS415, Compilers, Fall 1997, with handouts and prelim information."
+Course,0,2,"which serves as the main page for CS432, Introduction to Database Systems, offering problem sets, programming assignments, and TA contact details."
+Course,0,3,"which outlines the semester plan for CS211, Computers and Programming, Summer 1998, with links to lecture slides and recitation schedules."
+Course,0,4,"which features assignments, prelim solutions, and grading policies for CS514, Fundamental Algorithms, from Spring 1995."
+Course,0,5,"which aggregates all handouts and reading materials for CS619, Programming Languages and Logics, taught in Fall 1996 at Cornell."
+Course,0,6,"which provides the course overview, TA list, and office hour times for MATH 425, Numerical Analysis, offered by the Center for Applied Mathematics in Spring 1994."
+Course,0,7,"which hosts the fall 1997 instance of CS482, Introduction to Artificial Intelligence, with weekly homework, exam dates, and discussion section assignments."
+Course,0,8,"which details the semester schedule, project deliverables, and TAs for CS572, Neural Networks, from Spring 1998."
+Course,0,9,"which is the official course home page for CS211, Object-Oriented Programming and Data Structures, containing lecture notes, handouts, and a prelim review sheet."
+Course,0,10,"which contains the handouts, assignments, and old prelims for CS485, Information Retrieval and Data Mining, taught in Fall 1998."
+Course,0,11,"which serves as the web resource for CS479, Digital Systems Design, listing lab assignments, TA contact, and final project guidelines."
+Course,0,12,"which describes the syllabus and grading for CS521, Complexity Theory, from Spring 1997, with problem sets and office hours."
+Course,0,13,"which is the homepage for CS430, Computer Architecture, Spring 1995, posting lecture summaries, homework, and prelim dates."
+Course,0,14,"which offers course materials for CS113, Introduction to Computer Science with Java, including weekly assignments and a TA schedule."
+Course,0,15,"which contains the assignment handouts and solution sets for CS417, Computability and Formal Languages, Fall 1994."
+Course,0,16,"which provides the course schedule and lecture notes for CS475, Computational Geometry, taught in Spring 1996 at Upson Hall."
+Course,0,17,"which posts the syllabus and TA responsibilities for CS541, Artificial Intelligence Foundations, Fall 1997."
+Course,0,18,"which is the home page for CS462, Database Management Internals, containing handouts, programming projects, and TA office hours in Rhodes Hall."
+Course,0,19,"which lists weekly topics, reading assignments, and prelim dates for CS627, Cryptography, Spring 1998."
+Course,0,20,"which hosts the assignments and handouts for CS311, Data Structures and Functional Programming, from Spring 1997."
+Course,0,21,"which presents the course calendar and project milestones for CS467, Computer Graphics, Fall 1996."
+Course,0,22,"which is the info page for CS510, Software Engineering, offering lecture slides, team assignment handouts, and TA consulting hours."
+Course,0,23,"which provides the exam schedule and review problems for CS422, Theory of Computing, Spring 1994."
+Course,0,24,"which features the TA-generated problem sets and solutions for CS413, Analysis of Algorithms, Fall 1995."
+Course,0,25,"which is the central hub for CS445, Internet Technology, containing course policies, handouts, and semester project specs."
+Course,0,26,"which outlines the reading list and homework assignments for CS632, Machine Learning, Spring 1999."
+Course,0,27,"which shows the TA list, assignment deadlines, and prelim locations for CS371, Principles of Programming Languages, Fall 1995."
+Course,0,28,"which is the course homepage for CS388, Natural Language Processing, listing lecture notes and office hours for TAs."
+Course,0,29,"which details the semester's lab sessions and handouts for CS212, Data Structures and Object-Oriented Design, Spring 1996."
+Course,0,30,"which presents the prelim schedule and study guides for CS551, Concurrent Systems, Fall 1997."
+Course,0,31,"which aggregates homework assignments, solution keys, and exam archives for CS417, Theory of Computation, Spring 1996."
+Course,0,32,"which offers the syllabus, TA office hours, and project handouts for CS485, Semantic Web and Intelligent Agents, Fall 1998."
+Course,0,33,"which is the home page for CS439, Introduction to Computer Networks, posting lecture notes, handouts, and assignment due dates."
+Course,0,34,"which provides the course outline, assignment descriptions, and TA contact for CS592, Advanced Database Applications, Spring 1997."
+Course,0,35,"which lists all handouts, lecture slides, and prelim review sessions for CS415, Compilers, Spring 1998."
+Course,0,36,"which contains the problem sets, programming assignments, and TA office hour schedule for CS482, Artificial Intelligence II, Fall 1996."
+Course,0,37,"which is the semester page for CS514, Algorithms and Data Structures, offering old prelims, solution sets, and recitation notes."
+Course,0,38,"which details the TA roster and grading rubrics for CS211, Computer Programming and Software Engineering, Spring 1997."
+Course,0,39,"which features the course calendar, exam dates, and homework handouts for CS432, Database Systems Practicum, Fall 1998."
+Course,0,40,"which serves as the assignment distribution page for CS475, Computational Biology, containing programming tasks and TA help hours."
+Course,0,41,"which is the main information page for CS619, Functional Programming Languages, listing lecture notes, problem sets, and prelim dates."
+Course,0,42,"which posts the syllabus and TA responsibilities for CS543, Operating System Design, Spring 1995."
+Course,0,43,"which includes handouts, reading lists, and assignment due dates for CS487, Software Engineering Project, Fall 1997."
+Course,0,44,"which provides the course policies and semester schedule for CS351, Introduction to Digital Logic, Spring 1996."
+Course,0,45,"which is the home page for CS574, Computer Vision, containing project handouts, lecture summaries, and TAs."
+Course,0,46,"which hosts the assignment files and prelim solutions for CS330, Computer Organization, Fall 1994."
+Course,0,47,"which presents the TA assignments and weekly lab problems for CS113, Introductory Programming in MATLAB, Spring 1995."
+Course,0,48,"which aggregates all lecture notes and handout PDFs for CS472, Optimization Methods, from the Center for Applied Mathematics."
+Course,0,49,"which details the semester's recitation sections and office hour locations for CS211, Spring 1998."
+Course,0,50,"which posts the assignment descriptions and due dates for CS684, VLSI Design, Fall 1996."
+Course,0,51,"which is the official course page for CS232, File Organizations and Databases, listing handouts, prelims, and TAs."
+Course,0,52,"which contains the problem sets, reading assignments, and exam schedule for CS483, Computer Networks II, Spring 1999."
+Course,0,53,"which features the complete set of handouts and lecture notes for CS461, Advanced Operating Systems, Fall 1995."
+Course,0,54,"which maps out the weekly lectures, homework assignments, and project checkpoints for CS671, Numerical Linear Algebra."
+Course,0,55,"which provides the TAs' office hours and contact information as well as homework solutions for CS314, Discrete Structures, Spring 1996."
+Course,0,56,"which is the home page for CS577, Natural Language Engineering, containing course materials, project descriptions, and prelim info."
+Course,0,57,"which distributes the programming assignments and grading criteria for CS322, Introduction to Scientific Computing, Fall 1997."
+Course,0,58,"which lists the lecture topics, assignment handouts, and exam dates for CS245, Principles of Software Development, Spring 1994."
+Course,0,59,"which archives old prelims and exam solution sets for CS414, taught in previous semesters, alongside the current syllabus."
+Course,0,60,"which shows the semester schedule and TA consulting schedule for CS531, Graph Theory and Applications, Fall 1998."
+Course,0,61,"which is the assignment and handout repository for CS467, Computer Graphics and Visualization, Spring 1997."
+Course,0,62,"which outlines the course objectives, required texts, and assignment weighting for CS427, Computer Simulation, Spring 1996."
+Course,0,63,"which provides the homework assignments, TA roster, and office hour locations for CS681, Distributed Systems, Fall 1997."
+Course,0,64,"which details the weekly labs and handouts for CS116, Introduction to Scientific Programming in Python, Summer 1998."
+Course,0,65,"which contains the lecture notes, prelim review materials, and TA email addresses for CS412, Intelligent Systems, Fall 1996."
+Course,0,66,"which serves as the course home page for CS532, Information Theory, posting problem sets and reading schedule."
+Course,0,67,"which lists all assignment due dates and TA-led review sessions for CS415, Compiler Construction, Fall 1995."
+Course,0,68,"which offers the syllabus and semester calendar for CS433, Advanced Database Systems, Spring 1998."
+Course,0,69,"which hosts the project specifications and handouts for CS475, Computational Physics, from the Center for Applied Mathematics."
+Course,0,70,"which provides the TA office hour schedule and homework assignments for CS572, Machine Learning and Pattern Recognition, Fall 1999."
+Course,0,71,"which is the central page for CS213, Applied Systems Programming, containing lab manuals, handouts, and prelim dates."
+Course,0,72,"which outlines assignment descriptions and late policies for CS619, Software Verification, Spring 1997."
+Course,0,73,"which presents the exam schedule and sample prelims for CS411, Programming Language Implementation, Fall 1996."
+Course,0,74,"which houses the problem set PDFs, solution keys, and TA contact for CS481, Computer Security, Spring 1998."
+Course,0,75,"which is the homepage for CS488, Introduction to Computer Animation, providing assignment handouts and TA consulting times."
+Course,0,76,"which details the reading list, assignment due dates, and lecture notes for CS619, Logic Programming, Fall 1997."
+Course,0,77,"which contains the course policies, handouts, and TAs for CS442, Database Management Implementation, Spring 1995."
+Course,0,78,"which serves as the assignment distribution point for CS671, Numerical Analysis II, with handouts and solution guides."
+Course,0,79,"which features the semester schedule, TA names, and homework assignments for CS468, Computational Geometry II, Fall 1998."
+Course,0,80,"which is the home page for CS212, Data Structures and Software Design, listing lecture notes, problem sets, and exam dates."
+Course,0,81,"which provides the TA-led recitation schedule and handout collection for CS317, Introduction to Theory of Computation, Spring 1996."
+Course,0,82,"which contains the project milestones, grading rubrics, and office hours for CS562, Operating Systems Design Project, Fall 1997."
+Course,0,83,"which posts the assignment handouts and TA office hours for CS325, Algorithms and Data Structures for Engineers, Spring 1995."
+Course,0,84,"which details the semester's lecture topics, reading assignments, and prelim review sessions for CS402, Computer Vision, Fall 1996."
+Course,0,85,"which is the official page for CS374, Computational Models, containing handouts, lecture notes, and sample exams."
+Course,0,86,"which has the TA schedule and homework solutions for CS480, Introduction to Robotics, Spring 1998."
+Course,0,87,"which lists all handouts and recitation problems for CS371, Principle of Compiler Design, Fall 1997."
+Course,0,88,"which provides the course syllabus and semester calendar for CS455, Parallel Computing, Spring 1996."
+Course,0,89,"which hosts the problem sets, programming assignments, and TA office hours for CS632, Advanced Machine Learning, Fall 1998."
+Course,0,90,"which is the home page for CS141, Introduction to Computing and Programming, featuring lecture notes, lab handouts, and TA contact."
+Course,0,91,"which contains the assignment handouts, exam schedules, and grading policies for CS432, Database System Implementation, Spring 1997."
+Course,0,92,"which provides the lecture summaries, homework problem sets, and TA office hours for CS437, Computer Networks, Fall 1995."
+Course,0,93,"which details the semester's project specifications and handouts for CS562, Advanced Operating Systems, Spring 1998."
+Course,0,94,"which features the course overview and weekly assignment schedule for CS311, Functional Programming, Fall 1996."
+Course,0,95,"which lists the TAs and their office hours as well as handouts for CS410, Advanced Computer Architecture, Spring 1994."
+Course,0,96,"which is the main page for CS476, Introduction to Computer Music, containing assignment descriptions, syllabus, and prelim dates."
+Course,0,97,"which aggregates all recitation notes and TA contact for CS212, Object-Oriented Programming and Data Structures, Fall 1995."
+Course,0,98,"which posts the exam dates, problem sets, and TA office hours for CS575, Computer Vision and Image Processing, Spring 1998."
+Course,0,99,"which is the semester home page for CS475, Computational Geometry, offering handouts, lecture notes, and the TA grading scheme."
+Project,1,0,"which serves as the home page for the Horus distributed systems project at Cornell University, presenting its research goals and software release archives"
+Project,1,1,"which offers a searchable collection of technical reports from the Cornell Computer Science department, including abstracts and downloadable PostScript files"
+Project,1,2,which describes the Design Research Institute’s computational design projects and provides access to demo programs and technical memoranda
+Project,1,3,"which functions as the Networked Computer Science Technical Reports Library (NCSTRL) node at Cornell, with unified search across multiple university report archives"
+Project,1,4,"which introduces the PRIMA project on parallel irregular memory architectures, explaining its hardware simulation tools and release notes"
+Project,1,5,"which presents the public file area of the Cornell Program Analysis Group, containing static analysis tool prototypes and user manuals"
+Project,1,6,"which outlines the Karma distributed shared memory system research, with links to published papers, software distributions, and performance data"
+Project,1,7,"which documents the Vortex compiler infrastructure project, providing a browsable source tree and archived snapshots"
+Project,1,8,"which acts as a portal for the Cornell Digital Libraries research initiative, listing project participants, working notes, and prototype retrieval demos"
+Project,1,9,"which hosts an archive of Modula-3 related software developed at Cornell, including compilers, libraries, and installation guides"
+Project,1,10,"which details the Ensemble communication protocol suite, its experimental results, and the anonymous FTP area for source code"
+Project,1,11,"which showcases the Isis high-availability toolkit project, explaining group membership services and offering downloadable reference implementations"
+Project,1,12,"which serves as the front page for the Spinglass multimedia document server project, featuring a search interface for stored video summaries"
+Project,1,13,"which describes the Computer Graphics Laboratory's computer-generated imagery archive, with sample renderings and publicly available scene files"
+Project,1,14,"which provides a Web interface to the Cornell Theory Center’s parallel applications repository, listing benchmarks and user guides"
+Project,1,15,"which introduces the Distributed Computing Environment (DCE) research group’s testbed status page, including logs, configuration files, and software patches"
+Project,1,16,"which presents the Cornell Object-Based Systems Laboratory, detailing ongoing projects on persistent object stores and available prototype downloads"
+Project,1,17,"which acts as the home page for the DYNAMO dynamic compilation project, with research documents, alpha release binaries, and an interactive demonstration"
+Project,1,18,"which houses the technical report archive of the Center for Applied Mathematics, offering keyword search and full-text PDF retrieval of CAM reports"
+Project,1,19,which defines the goals of the Secure Systems Research Group and provides access to their cryptographic software artifacts and protocol simulators
+Project,1,20,"which details the Netstation thin-client computing project, including remote display protocol specifications and public client source packages"
+Project,1,21,"which offers a browsable directory of public data files from the Cornell Database Group, with sample query interfaces and benchmark results"
+Project,1,22,"which presents the Software Engineering Group’s formal methods tools, along with manuals, case studies, and an online bug-tracking resource"
+Project,1,23,"which is the home page for the Intelligent Information Access project, describing its text-mining algorithms and providing a searchable document collection"
+Project,1,24,"which maintains an archive of the Cornell Program Synthesizer project’s releases, with user guides and executable demos for syntax-directed editing"
+Project,1,25,"which outlines the parallelizing compiler research of the CAPSULE group, with link to their benchmark suite and automatically generated parallel code samples"
+Project,1,26,"which serves as the front end for the CU-SeeMe desktop videoconferencing software project, centered at Cornell, with version history and download instructions"
+Project,1,27,"which describes the Web server performance analysis laboratory, sharing trace data sets and measurement tools for research replication"
+Project,1,28,"which introduces the Digital Library for Computer Science (DALICA) project, enabling cross-collection search of CS conference papers and theses"
+Project,1,29,"which acts as the home page for the Robot Learning Lab’s autonomous vehicle project, presenting sensor logs, image archives, and control software"
+Project,1,30,"which catalogs the publicly available technical reports from Upson Hall labs, organized by date and research area, with full-text search"
+Project,1,31,"which details the Center for Applied Mathematics’ computational finance project, including stochastic model code and PostScript tutorials"
+Project,1,32,which provides access to the simulation models and output data of the Cornell Network Research Group’s packet scheduling experiments
+Project,1,33,"which presents the Human-Computer Interaction Group’s interactive sketch recognition system, with a downloadable demo and sample sketch files"
+Project,1,34,"which stores the archived software distributions of the FLEX microkernel project, including boot images and developer documentation"
+Project,1,35,"which documents the SHRIMP scalable shared-memory multiprocessor project, offering hardware diagrams, simulator code, and benchmark traces"
+Project,1,36,"which is the electronic home of the Cornell Chip-scale Atomic Clock project, storing technical reports and circuit layout files for reviewer access"
+Project,1,37,"which acts as a resource page for the Trust Management in Open Systems project, offering policy language parsers and security test suites"
+Project,1,38,"which presents a search engine interface to the Cornell CS technical report series, allowing boolean queries on author, title, and abstract fields"
+Project,1,39,"which introduces the Computational Biology project’s phylogenetic tree inference software, with example data sets and a web-based execution form"
+Project,1,40,"which details the architecture and implementation of the ANTS active networks toolkit, with source code and experimental node logs"
+Project,1,41,"which provides the public FTP archive for the Distributed Robotics Laboratory, containing controller code and telemetry logs from test runs"
+Project,1,42,"which serves as the project page for the Oribt/Java adaptive middleware effort, listing architectural documents and protocol trace player applets"
+Project,1,43,which outlines the research goals of the High-performance Transaction Systems project and links to benchmark harness software downloads
+Project,1,44,"which hosts a collection of technical memoranda from the Program of Computer Graphics, covering radiosity algorithms and scene file formats"
+Project,1,45,"which describes the Cornell Wearable Computing Project’s prototype devices, including schematics and annotated audio-video logs from user studies"
+Project,1,46,"which acts as a searchable inventory of research project demo videos archived on the department’s media server, with RealPlayer streaming links"
+Project,1,47,which details the GRAIL graphical input language project’s historical background and provides downloadable reconstruction software
+Project,1,48,"which presents a user-configurable interface to the Institutional Repository of Formal Methods Reports at Cornell, with citation export utilities"
+Project,1,49,"which is the home page for the Workflow Management Research Group, sharing process definition samples, enactment engine code, and trace logs"
+Project,1,50,"which offers the self-extracting archives of the Ithaca theorem prover system, along with example proofs and a web-based proof checker"
+Project,1,51,"which provides access to the project reports and CAD tool chain of the Cornell VLSI Architecture group, based in Frank H. T. Rhodes Hall"
+Project,1,52,"which describes the parallel disk array storage project in Upson Hall, publishing trace files, simulator code, and performance analysis tools"
+Project,1,53,"which archives the source code and test suites for the Crew parallel programming language, developed at Cornell in the mid-1990s"
+Project,1,54,"which details the Netlib-style numerical software collection maintained by the Center for Applied Mathematics, searchable by problem class"
+Project,1,55,"which introduces the Campus-scale Wireless Network Testbed project, offering signal strength maps, configuration files, and mobility traces"
+Project,1,56,"which acts as a technical report delivery service for the Advanced Computing Research Institute, with a forms-based document ordering system"
+Project,1,57,"which documents the specification and verification toolset of the Nuprl project, with online tutorials and executable version archives"
+Project,1,58,"which maintains the project web of the Optical Interconnect Architecture group, containing link budgets, simulation code, and poster files"
+Project,1,59,which shares the public data sets and software of the Statistical Natural Language Processing group’s coreference resolution project
+Project,1,60,"which provides a searchable archive of AI project tech reports from the Cornell CS department, with hand-crafted taxonomy navigation"
+Project,1,61,"which presents the home page for the Scenario-based Design Project, explaining methodology and linking to design rationales and tool screenshots"
+Project,1,62,"which details the Object Linking and Embedding (OLE) interoperability research, offering protocol reverse-engineering documents and test COM servers"
+Project,1,63,"which acts as the entry point for the Computational Science and Engineering project library, listing interdisciplinary research briefs and MATLAB files"
+Project,1,64,"which houses the demonstration applets of the Algorithm Animation project, allowing viewers to step through sorting and graph algorithms"
+Project,1,65,which presents the Cooperative File System project’s namespace server logs and client cache simulation data for research validation
+Project,1,66,"which archives the publications and prototype code of the Software Synthesis group, including the ESSENCE specification language compiler"
+Project,1,67,"which describes the experimental setup and results of the Active Disks project, with trace replay tools and processing element emulators"
+Project,1,68,"which is the main page for the Exokernel library operating system project, offering an anonymous FTP directory with source releases"
+Project,1,69,"which details the research on declarative networking, providing the P2 network protocol’s logic specification and a downloadable interpreter"
+Project,1,70,"which presents the search interface for the Interactive Multimedia Group’s annotated image database, with content-based retrieval experiments"
+Project,1,71,which acts as a jump station to all public project software repositories hosted on the CS department’s ftp.cs.cornell.edu server
+Project,1,72,which offers the technical manual and RTL descriptions of the RT-Thread processor project from the Computer Systems Laboratory
+Project,1,73,which provides access to the distributed debugging and monitoring tools developed for the hurricane-scale cluster project in Rhodes Hall
+Project,1,74,"which outlines the theoretical models and simulation software of the Market-based Resource Allocation project, with sample configuration files"
+Project,1,75,which serves as the collection point for the Mesh-based Routing project’s simulation code and large topology trace files
+Project,1,76,"which details the 3D UI toolkit project’s VRML export facility, with sample worlds and an interactive building navigation demo"
+Project,1,77,which introduces the automated reasoner project’s knowledge base and provides a web form to submit conjectures for remote proving
+Project,1,78,"which maintains the downloadable technical reports from the RoboCup simulation team at Cornell, including player binaries and game logs"
+Project,1,79,which presents an archive of public data and scripts from the Power-Aware Computing project’s battery-life measurement campaigns
+Project,1,80,"which documents the Adaptive Web Caching research project, sharing log anonymization tools and replacement policy benchmarks"
+Project,1,81,"which acts as the online presence of the Metacomputing Directory Service project, listing software components and resource discovery protocols"
+Project,1,82,which summarizes the fault-tolerance middleware project and offers source bundles of the FT-CORBA implementation
+Project,1,83,"which serves the public release area of the Field Programmable Gate Array development board support package, with bitfiles and design docs"
+Project,1,84,"which details the educational technology project’s algorithm visualization suite, including interactive problem animation and student test logs"
+Project,1,85,"which presents a searchable repository of project report abstracts from the Institute for Computational Sustainability, with full-text links"
+Project,1,86,which stores the instrumented operating system builds and performance counters collected by the Operating System Tracing project
+Project,1,87,"which provides the home page for the campus network flow analysis project, allowing access to anonymized NetFlow samples and analysis scripts"
+Project,1,88,which describes the Multi-Resolution Modeling project’s progressive mesh viewer and the downloadable geometric model archives
+Project,1,89,which acts as a descriptive hub for the Distributed Proofreading project’s optical character recognition error-correction interface demo
+Project,1,90,"which shares the test collections and relevance judgments from the Text Retrieval project, enabling reproducible IR research"
+Project,1,91,which introduces the Reconfigurable Computing project’s hardware-compiler tool chain with downloadable binaries and example benchmarks
+Project,1,92,"which documents the Cornell Fragmenter distributed database project, providing schema definition files and fragmentation algorithm source"
+Project,1,93,"which houses the project page for the Virtual Laboratory distributed simulation environment, with experiment scenario files and trajectory output"
+Project,1,94,"which offers the InterLib technical report delivery service, automatically generating BibTeX citations for all indexed Cornell CS reports"
+Project,1,95,"which presents the online project notebook of the Ulysses mobile computing environment, containing design decisions, code snapshots, and user feedback"
+Project,1,96,"which provides a way to browse and search the Cornell CS systems project archive, organized by funded grant and including final report PDFs"
+Project,1,97,"which details the Spatiotemporal Database project’s moving-object query demo, with sample trajectories and the ST-QL manual"
+Project,1,98,"which acts as the central reference for the Real-Time Mach project, linking to kernel build instructions, performance data, and developer mailing list archives"
+Project,1,99,which concludes with a large collection of public domain benchmark problems and solution files contributed by the Center for Applied Mathematics numerical projects
+Faculty,2,0,"which presents the curriculum vitae and publication list of a computer science professor in Upson Hall, Cornell University"
+Faculty,2,1,which outlines the research interests and current projects of a Cornell Department of Computer Science faculty member
+Faculty,2,2,"which provides contact details, office number, and phone for a professor in the Center for Applied Mathematics, Cornell University"
+Faculty,2,3,"which features the home page of a Cornell computer science professor, including a recent photo and teaching schedule"
+Faculty,2,4,which lists the graduate advisees and postdoctoral researchers working with a Computer Science Department faculty member
+Faculty,2,5,which describes the research group led by a Cornell University professor specializing in artificial intelligence
+Faculty,2,6,which contains the professional biography and academic appointments of a senior professor in the Department of Computer Science
+Faculty,2,7,which is the personal academic home page for a Cornell faculty member with links to publications and talks
+Faculty,2,8,which details the teaching materials and course design philosophy of a Cornell University computer science instructor
+Faculty,2,9,which offers a downloadable PostScript version of a professor’s complete curriculum vitae from the late 1990s
+Faculty,2,10,which serves as the official directory entry and research profile for a Cornell University associate professor in Upson Hall
+Faculty,2,11,which showcases the funded research projects and technical reports authored by a Cornell Department of Computer Science professor
+Faculty,2,12,which summarizes ongoing work in computational biology by a faculty researcher at Cornell’s computer science department
+Faculty,2,13,"which includes the mailing address, Ithaca NY 14853, and fax number of a professor in Rhodes Hall"
+Faculty,2,14,which provides hyperlinks to selected SIGGRAPH publications by a computer graphics professor at Cornell University
+Faculty,2,15,which outlines the research interests in distributed systems and networking of a Cornell CS faculty member
+Faculty,2,16,which is the homepage for a Cornell University professor giving office hours and a brief biography
+Faculty,2,17,which lists the published papers and invited talks of a professor in Cornell’s Center for Applied Mathematics
+Faculty,2,18,"which combines teaching resources, research descriptions, and a CV for a faculty member in the Department of Computer Science"
+Faculty,2,19,which announces the formation of a new research laboratory under a Cornell professor with a list of member profiles
+Faculty,2,20,which catalogues the publications and technical reports of a programming languages researcher at Cornell University
+Faculty,2,21,"which provides a faculty directory–style entry with a photo, phone number, and mailstop for a Upson Hall professor"
+Faculty,2,22,which describes the undergraduate courses taught by a professor and points to sample syllabi from 1997
+Faculty,2,23,which highlights the awards and honors received by a full professor in Cornell’s Department of Computer Science
+Faculty,2,24,which details the research methodology and recent results in parallel computing from a Cornell faculty member
+Faculty,2,25,"which is the comprehensive curriculum vitae page for an associate professor, including grant history and service roles"
+Faculty,2,26,which organizes the publications of a Cornell computer vision professor by year and by type of venue
+Faculty,2,27,"which shares the research interests, upcoming talks, and publication downloads for a computer theory faculty member"
+Faculty,2,28,which explains the multidisciplinary research approach of a Cornell professor working between CS and applied mathematics
+Faculty,2,29,which provides a hyperlinked list of graduate student homepages supervised by one Cornell computer science professor
+Faculty,2,30,"which contains the office hours schedule, email address, and room number for a Cornell University faculty member in Upson Hall"
+Faculty,2,31,which describes the research contributions in human-computer interaction of a Cornell computer science professor
+Faculty,2,32,which is the professional home page of a Cornell University professor focusing on robotics and autonomous systems
+Faculty,2,33,which lists the current and former Ph.D. advisees along with their thesis titles for a Cornell CS faculty member
+Faculty,2,34,which presents a categorized list of research papers in artificial intelligence by a Cornell University professor
+Faculty,2,35,which features the curriculum vitae and research statement of a computing faculty candidate at Cornell University
+Faculty,2,36,which outlines the joint research projects between a Cornell CS professor and the Center for Applied Mathematics
+Faculty,2,37,which is the archived personal page of a Cornell professor containing a 1996 publication list and teaching philosophy
+Faculty,2,38,which describes the research interests in database systems and a link to a downloadable CV for a Cornell faculty member
+Faculty,2,39,which provides the biographical sketch and departmental affiliation of a Cornell University computer science lecturer
+Faculty,2,40,which is the web-based publication repository and citation index for a professor in the Department of Computer Science
+Faculty,2,41,"which connects to research descriptions, personal background, and contact details for a Cornell professor in Upson Hall"
+Faculty,2,42,"which gives the professional address, phone, and email for an assistant professor in computer science at Cornell University"
+Faculty,2,43,which presents the teaching assignments and research lab directorship of a Cornell University computing professor
+Faculty,2,44,"which is the faculty profile page listing publications, grants, and editorial board memberships for a Cornell CS researcher"
+Faculty,2,45,which outlines the computational science research conducted by a Cornell University professor using Rhodes Hall lab space
+Faculty,2,46,which includes a scanned image of the professor’s business card and a short description of his research area
+Faculty,2,47,which highlights the key results and papers from a theoretical computer science professor at Cornell University
+Faculty,2,48,"which directs visitors to the research group page, CV, and recent talk abstracts of a Cornell computer science professor"
+Faculty,2,49,"which is a minimalist 1990s homepage for a Cornell professor containing email, phone, and a link to publications"
+Faculty,2,50,which offers a detailed list of research interests including natural language processing and machine learning for a Cornell faculty member
+Faculty,2,51,which presents the curriculum vitae and list of advisees of a Cornell Department of Computer Science full professor
+Faculty,2,52,which is the research profile page for a Cornell University professor working on security and cryptography
+Faculty,2,53,which combines teaching resources for a computer architecture course with the professor’s biography and research links
+Faculty,2,54,which lists the professional service roles and conference committee work of a Cornell CS faculty member
+Faculty,2,55,which features a photograph and a statement of research interests for a professor in Cornell’s computer science department
+Faculty,2,56,"which is the personal web page of a Cornell professor giving links to course pages, papers, and a cv.txt file"
+Faculty,2,57,which describes the work of a Cornell University faculty researcher in computational linguistics and its applications
+Faculty,2,58,which provides the Ithaca campus mailing address and a map to the office of a computer science professor at Cornell
+Faculty,2,59,"which is the entry point for a professor’s CV, research summary, and graduate student openings at Cornell University"
+Faculty,2,60,which outlines the current research projects and recent publications of a Cornell professor in software engineering
+Faculty,2,61,which is the home page for a Cornell computer science instructor that provides a downloadable curriculum vitae in ASCII
+Faculty,2,62,"which offers a biography, research interests, and contact information for a Cornell associate professor in Upson Hall"
+Faculty,2,63,which details the on-going theoretical research and lists the co-authors of a Cornell University computer science professor
+Faculty,2,64,which contains links to citation databases and a personal publication list for a Cornell faculty member in computing
+Faculty,2,65,which is the directory page for a professor at the Center for Applied Mathematics with office in Rhodes Hall
+Faculty,2,66,which aggregates all the teaching evaluations and course materials from a popular Cornell CS professor in the 1990s
+Faculty,2,67,which presents the research focus on graph theory and algorithms of a Cornell University computer science faculty member
+Faculty,2,68,"which is a simple text-based homepage for a Cornell professor, listing office location, phone, and a short vita"
+Faculty,2,69,which serves as the primary online presence for a Cornell University professor offering research opportunities to graduate students
+Faculty,2,70,which catalogs the publications and technical reports of a faculty member in the Cornell Department of Computer Science
+Faculty,2,71,which provides a link to the full curriculum vitae and lists research interests in scientific computing at Cornell
+Faculty,2,72,which outlines the research and teaching activities of a professor at Cornell University’s computer science department
+Faculty,2,73,which gives the professional vita and a list of recent invited talks for a Cornell University assistant professor
+Faculty,2,74,which is the faculty information page for a Cornell professor focusing on computer networks and multimedia systems
+Faculty,2,75,"which lists the group members, including Ph.D. students and research staff, for a Cornell computing professor"
+Faculty,2,76,which contains a downloadable PDF of the curriculum vitae and a link to the professor’s research funding sources
+Faculty,2,77,which describes the research areas and long-term goals of a Cornell University computer science faculty member in Upson Hall
+Faculty,2,78,which features a short academic biography and a chronological list of publications for a Cornell professor
+Faculty,2,79,which is the web front-end for accessing a professor’s technical reports and thesis documents at Cornell
+Faculty,2,80,which details the interdisciplinary research linking computer science and cognitive studies by a Cornell faculty member
+Faculty,2,81,"which provides the complete curriculum vitae, including teaching experience, for a Cornell Department of Computer Science lecturer"
+Faculty,2,82,which is the research and contact page for a professor in the Cornell computer science department working on compilers
+Faculty,2,83,"which lists the professional affiliations, office address in Ithaca, and publication links for a Cornell associate professor"
+Faculty,2,84,which describes the research in algorithms for computational biology from a Cornell CS professor’s perspective
+Faculty,2,85,"which outlines the current courses, office hours, and a link to a long-form CV for a Cornell University faculty member"
+Faculty,2,86,which hosts the online curriculum vitae and research statement for a mid-career professor in computer science at Cornell
+Faculty,2,87,which shows the research trajectory through project descriptions and paper abstracts of a Cornell University professor
+Faculty,2,88,"which is the personal academic site of a Cornell professor providing a vita, teaching portfolio, and publication download links"
+Faculty,2,89,which presents the research interests in computer graphics and an invitation to contact for graduate studies at Cornell
+Faculty,2,90,"which contains the office phone number, email alias, and a plain-text version of the curriculum vitae for a Cornell professor"
+Faculty,2,91,which highlights the computer systems research and industrial collaborations of a faculty member at Cornell University
+Faculty,2,92,"which serves as a scholarly profile for a Cornell professor, including a detailed list of journal and conference publications"
+Faculty,2,93,which describes the research philosophy and lists recent DBLP-indexed articles of a Cornell CS academic
+Faculty,2,94,which is the official faculty page for a professor in Upson Hall showing a 1998 curriculum vitae and publication record
+Faculty,2,95,which offers a narrative of research achievements and a comprehensive publication list for a Cornell University professor
+Faculty,2,96,which provides an illustrated tour of research projects and a link to the professor’s full academic CV at Cornell
+Faculty,2,97,"which is the home page of a Cornell computer science professor that aggregates research, teaching, and contact information"
+Faculty,2,98,"which features a professor’s curriculum vitae in hypertext format with sections for education, appointments, and publications"
+Faculty,2,99,which describes the theoretical and applied research interests of a Cornell computer science faculty member in Rhodes Hall
+Student,3,0,"which provides a Ph.D. student's personal homepage in the Department of Computer Science, listing the thesis advisor, research on distributed object systems, and contact information in Upson Hall"
+Student,3,1,"which is a graduate student's academic page at the Center for Applied Mathematics, featuring a curriculum vitae, research interests in numerical analysis, and a link to a PostScript resume"
+Student,3,2,"which contains a Cornell computer science Ph.D. candidate's home page with advisor details, a dissertation abstract on machine learning for natural language, and Ithaca, NY 14853 mailing address"
+Student,3,3,"which presents a doctoral student's personal web page, including thesis title, advisor's name, education background, and downloadable curriculum vitae in HTML and .ps formats"
+Student,3,4,"which is the home page of a Cornell Ph.D. student in computer science, describing research on computational geometry, listing advisor and committee members, and providing office phone and email"
+Student,3,5,"which serves as a personal academic homepage for a graduate student in the Department of Computer Science, with advisor information, research on parallel rendering, and a link to a detailed resume"
+Student,3,6,"which features a Ph.D. student's webpage at Cornell's Center for Applied Mathematics, highlighting a thesis on fluid dynamics simulation, advisor, and a bibliography of publications"
+Student,3,7,"which offers the personal home page of a computer science graduate student, including a photograph, research interests in computer architecture, advisor name, and downloadable PostScript resume"
+Student,3,8,"which displays a Cornell graduate student's personal page with thesis advisor, research on programming language semantics, a list of refereed publications, and contact details at Upson Hall"
+Student,3,9,"which provides an academic home page for a Ph.D. student in the Department of Computer Science, containing advisor, thesis proposal on robotics, and a link to a compressed resume"
+Student,3,10,"which is a Cornell doctoral candidate's personal homepage, detailing research on computer vision, the advisor's profile, a biography, and an HTML resume with education history"
+Student,3,11,"which contains the web presence of a Ph.D. student in computer science, with information on the advisor, research on distributed algorithms, and a downloadable curriculum vitae"
+Student,3,12,"which presents the personal homepage of a graduate student at the Center for Applied Mathematics, including thesis advisor, research on wavelets, and contact address at Frank H. T. Rhodes Hall"
+Student,3,13,"which is a Cornell Ph.D. student's home page featuring advisor and thesis committee, research summary on human-computer interaction, and a link to a PostScript version of the resume"
+Student,3,14,"which offers a personal academic webpage for a Department of Computer Science graduate, listing advisor, ongoing dissertation work in databases, and a downloadable vitae"
+Student,3,15,"which contains a Ph.D. student's personal page with a description of research in computational learning theory, advisor information, and a resume available in multiple formats"
+Student,3,16,"which is the personal home page of a Cornell computer science graduate student; includes advisor, thesis topic on software verification, and contact phone and email at Upson Hall"
+Student,3,17,"which provides a graduate student's personal webpage at the Center for Applied Mathematics, highlighting research on optimization, advisor name, and a link to a PostScript CV"
+Student,3,18,"which displays the academic page of a Cornell doctoral student in computing, featuring advisor, thesis title on operating system design, and downloadable resume with publications"
+Student,3,19,"which is the personal homepage of a Ph.D. student in the Department of Computer Science, with advisor details, research overview on artificial intelligence, and a compressed postscript resume"
+Student,3,20,"which contains a Cornell graduate student's home page, presenting research interests in scientific computing, thesis advisor, and a curriculum vitae with previous degrees"
+Student,3,21,"which provides a personal academic homepage for a Ph.D. candidate, listing advisor Prof. J. Smith, dissertation work on computer graphics, and resume at http://..."
+Student,3,22,"which is a computer science graduate student's personal web page, featuring advisor and committee, research on wireless networks, and a downloadable HTML resume with contact info"
+Student,3,23,"which presents the home page of a Ph.D. student at Cornell's Department of Computer Science, including advisor, thesis abstract on compiler optimization, and a link to a gzipped postscript resume"
+Student,3,24,"which offers a personal webpage for a Center for Applied Mathematics Ph.D. student, with research on Monte Carlo methods, advisor information, and an online curriculum vitae"
+Student,3,25,"which is a Cornell Ph.D. student's personal academic page, listing advisor, research interests in computer security, publications, and a mailing address at 4130 Upson Hall, Ithaca NY"
+Student,3,26,"which features a graduate student's personal homepage with thesis advisor, dissertation title on data mining, a short biography, and a downloadable PostScript resume"
+Student,3,27,"which contains the personal home page of a doctoral candidate in computer science, with advisor details, research on computer networks, and an HTML vitae including education"
+Student,3,28,"which displays a Cornell graduate student's personal page, including a photograph, advisor, thesis work on parallel computing, and contact information at Rhodes Hall"
+Student,3,29,"which provides the personal academic website of a Ph.D. student in the Department of Computer Science, featuring research on natural language processing, advisor, and a resume"
+Student,3,30,"which is a graduate student's homepage at Cornell, containing advisor information, thesis research on programming languages, and a link to a PostScript curriculum vitae"
+Student,3,31,"which presents a Ph.D. student's personal web page with advisor, dissertation topic on computer vision and robotics, and a downloadable resume with complete publication list"
+Student,3,32,"which offers a personal academic page for a Cornell doctoral student, with research interests in machine learning, thesis advisor details, and resume in HTML and PostScript"
+Student,3,33,"which contains the personal homepage of a Department of Computer Science graduate, featuring thesis advisor, research on distributed systems, and a downloadable curriculum vitae"
+Student,3,34,"which is a Cornell Ph.D. candidate's personal web space, including advisor name, research summary on computational biology, and contact email and Upson Hall office"
+Student,3,35,"which provides a graduate student's personal homepage at the Center for Applied Mathematics, listing advisor, thesis on finite element methods, and a link to a full resume"
+Student,3,36,"which displays a computer science graduate student's personal page, with a photo, advisor, research on operating systems, and a postscript resume download"
+Student,3,37,"which is the personal home page of a Cornell Ph.D. student in computer science, featuring advisor, thesis topic on databases theory, and a curriculum vitae with references"
+Student,3,38,"which presents a personal academic website for a graduate student, detailing advisor, research on artificial intelligence planning, and a resume in compressed PostScript format"
+Student,3,39,"which contains the personal page of a Ph.D. candidate, listing thesis advisor, research interests in computer architecture and VLSI, and downloadable HTML resume"
+Student,3,40,"which offers a Cornell graduate student's homepage, including advisor and committee details, dissertation research on human-robot interaction, and contact at Rhodes Hall"
+Student,3,41,"which is a personal web page for a Department of Computer Science Ph.D. student, with advisor name, research on computer graphics rendering, and a PostScript vitae"
+Student,3,42,"which features a graduate student's personal academic page at Cornell, highlighting advisor, thesis on numerical linear algebra, and a downloadable resume with teaching experience"
+Student,3,43,"which provides the personal homepage of a Ph.D. student in the Center for Applied Mathematics, with research on partial differential equations, advisor, and an HTML resume"
+Student,3,44,"which contains a Cornell doctoral student's personal web page, including advisor, thesis abstract on software engineering, and a link to a full curriculum vitae"
+Student,3,45,"which presents the home page of a computer science Ph.D. candidate, listing advisor Prof. A. Johnson, dissertation research on network protocols, and downloadable resume"
+Student,3,46,"which is a graduate student's personal page at the Department of Computer Science, with advisor information, research on computer vision and image processing, and a vitae"
+Student,3,47,"which offers a personal academic homepage for a Cornell Ph.D. student, with thesis advisor, research on reinforcement learning, and a resume in multiple formats including .dvi"
+Student,3,48,"which displays the personal home page of a graduate student in computer science, including a photo, advisor, research on distributed databases, and contact Upson Hall"
+Student,3,49,"which contains a Ph.D. student's personal web presence, featuring advisor, dissertation topic on compilers, and a downloadable PostScript resume with publications"
+Student,3,50,"which is a Cornell graduate student's academic page, highlighting thesis advisor, research on computational physics, and an HTML curriculum vitae with education"
+Student,3,51,"which provides a personal homepage for a doctoral candidate in computing, with advisor, research on human factors in security, and a link to a compressed resume"
+Student,3,52,"which presents a graduate student's personal web page at the Center for Applied Mathematics, including advisor, thesis on optimization algorithms, and contact at Rhodes Hall"
+Student,3,53,"which is the personal home page of a Department of Computer Science Ph.D. student, featuring research on programming language design, advisor, and downloadable resume"
+Student,3,54,"which contains a Cornell Ph.D. candidate's personal site, with advisor information, dissertation research on mobile computing, and a PostScript curriculum vitae"
+Student,3,55,"which offers a personal academic page for a graduate student, listing advisor Prof. R. Davis, research on speech recognition, and a resume with complete publication list"
+Student,3,56,"which displays a Ph.D. student's homepage, featuring advisor, thesis on algorithms and data structures, and a downloadable HTML resume with personal interests"
+Student,3,57,"which is a computer science graduate student's personal webpage, containing advisor, research on embedded systems, and a link to a compressed PostScript vitae"
+Student,3,58,"which provides the personal academic website of a Cornell doctoral student, with advisor details, dissertation work on computational neuroscience, and contact information"
+Student,3,59,"which contains the home page of a Ph.D. candidate in the Department of Computer Science, listing advisor, research on information retrieval, and a downloadable curriculum vitae"
+Student,3,60,"which presents a personal homepage for a graduate student at the Center for Applied Mathematics, with advisor, thesis on fluid dynamics, and a resume in PDF (circa 1999)"
+Student,3,61,"which is a Cornell Ph.D. student's personal page, featuring advisor name, research on machine learning for vision, and a downloadable PostScript resume with teaching experience"
+Student,3,62,"which offers a graduate student's personal academic page, with thesis advisor, research on parallel operating systems, and an HTML vitae at Upson Hall"
+Student,3,63,"which contains a personal web page for a Department of Computer Science doctoral student, listing advisor, dissertation topic on computer animation, and downloadable resume"
+Student,3,64,"which is the personal home page of a Cornell graduate student in computer science, including advisor, research on wireless sensor networks, and contact email and phone"
+Student,3,65,"which displays a Ph.D. student's academic homepage, with advisor details, thesis on numerical weather prediction, and a link to a full curriculum vitae in PostScript"
+Student,3,66,"which provides a personal page for a Cornell doctoral candidate, featuring research on artificial neural networks, advisor, and a downloadable resume with references"
+Student,3,67,"which contains a graduate student's personal homepage at the Center for Applied Mathematics, listing advisor, thesis on computational electromagnetics, and curriculum vitae"
+Student,3,68,"which presents the personal web page of a computer science Ph.D. student, including advisor, research on database query optimization, and a resume in HTML and gzipped ps"
+Student,3,69,"which is a Cornell Ph.D. candidate's personal site, containing advisor, research on computational linguistics, and a downloadable PostScript vitae with publications"
+Student,3,70,"which offers a personal academic homepage for a graduate student, with advisor name, thesis topic on high-performance computing, and a link to a resume in .pdf"
+Student,3,71,"which features a Department of Computer Science graduate student's personal page, listing advisor, research on user interface design, and contact at 515 Rhodes Hall"
+Student,3,72,"which contains a Ph.D. student's personal webpage, highlighting advisor, thesis on error-correcting codes, and a downloadable curriculum vitae with education and awards"
+Student,3,73,"which is the personal home page of a Cornell doctoral student in computing, with advisor details, research on robot navigation, and a compressed PostScript resume"
+Student,3,74,"which provides a graduate student's personal academic site at the Center for Applied Mathematics, with advisor, research on inverse problems, and an HTML vitae"
+Student,3,75,"which presents a Ph.D. student's personal homepage, including a photo, advisor, thesis on distributed artificial intelligence, and downloadable resume with office phone"
+Student,3,76,"which displays a computer science graduate student's personal page, featuring advisor, research on virtual reality, and a PostScript curriculum vitae with teaching experience"
+Student,3,77,"which contains the personal web space of a Cornell Ph.D. candidate, with advisor, dissertation on memory management, and a link to a downloadable .ps resume"
+Student,3,78,"which offers a personal academic page for a graduate student in the Department of Computer Science, listing advisor, research on computer vision for medical imaging, and resume"
+Student,3,79,"which is a Ph.D. student's home page at Cornell, with advisor information, thesis abstract on machine translation, and a downloadable curriculum vitae in HTML"
+Student,3,80,"which provides a personal homepage for a doctoral candidate, featuring advisor, research on computational mechanics, and an online resume with references at Rhodes Hall"
+Student,3,81,"which presents the personal web page of a graduate student at the Center for Applied Mathematics, including advisor, thesis on stochastic processes, and a downloadable CV"
+Student,3,82,"which contains a Cornell Ph.D. student's personal academic page, with advisor, research on real-time systems, and a link to a PostScript resume with complete bibliography"
+Student,3,83,"which offers a graduate student's personal homepage, listing thesis advisor, research on computer-supported cooperative work, and a downloadable HTML vitae"
+Student,3,84,"which displays the personal page of a Department of Computer Science doctoral student, featuring advisor, dissertation on software testing, and contact at Upson Hall 4105"
+Student,3,85,"which is a personal academic website for a Cornell Ph.D. candidate, with advisor name, research on evolutionary computation, and a downloadable resume in gzipped PostScript"
+Student,3,86,"which provides a Ph.D. student's personal webpage, highlighting advisor, thesis on network security protocols, and a compressed resume with education and work history"
+Student,3,87,"which contains a graduate student's personal home page at the Center for Applied Mathematics, with advisor, research on multigrid methods, and a PostScript vitae"
+Student,3,88,"which presents the personal academic page of a computer science Ph.D. student, including advisor, research on natural language generation, and downloadable resume"
+Student,3,89,"which is a Cornell graduate student's personal web page, featuring advisor, thesis on operating system kernels, and an HTML curriculum vitae with previous degrees"
+Student,3,90,"which offers a personal homepage for a doctoral candidate in the Department of Computer Science, with advisor, research on human-robot collaboration, and a .ps resume"
+Student,3,91,"which displays a Ph.D. student's personal site, listing advisor, dissertation on software performance analysis, and a downloadable PostScript resume with teaching experience"
+Student,3,92,"which contains a personal academic page for a Cornell graduate, with advisor Prof. K. Lee, research on digital signal processing, and a resume in HTML and text"
+Student,3,93,"which provides the home page of a Ph.D. candidate at the Center for Applied Mathematics, featuring advisor, thesis on computational acoustics, and downloadable curriculum vitae"
+Student,3,94,"which is a computer science graduate student's personal homepage, including advisor, research on fault-tolerant computing, and contact at 348 Upson Hall, Ithaca"
+Student,3,95,"which presents a personal web page for a Cornell doctoral student, with advisor, research on computational finance, and a download link for the PostScript resume"
+Student,3,96,"which offers a graduate student's academic homepage, listing advisor, thesis on augmented reality systems, and a compressed PostScript vitae with full publication history"
+Student,3,97,"which contains a Ph.D. student's personal page, featuring advisor details, research on semantic networks, and a downloadable HTML resume with education history"
+Student,3,98,"which is the personal homepage of a Department of Computer Science graduate student, with advisor, thesis on wearable computing, and contact information at Rhodes Hall"
+Student,3,99,which provides a Ph.
+Staff,4,0,which is the administrative support page for the Department of Computer Science with staff contact information and office locations in Upson Hall
+Staff,4,1,which lists the operations staff responsible for the Cornell Computer Science undergraduate program coordination and academic advising
+Staff,4,2,which provides contact details for the Center for Applied Mathematics administrative staff and office hours in Frank H. T. Rhodes Hall
+Staff,4,3,"which is the home page of the CS department's computing facilities manager, including system support responsibilities and office phone numbers"
+Staff,4,4,"which contains the departmental business office staff directory, financial services contacts, and grant administration support roles"
+Staff,4,5,which outlines the technical support staff roles for the Cornell Theory Center help desk and user services
+Staff,4,6,which describes the graduate field assistant responsibilities and contact information for the Computer Science M.S./Ph.D. program
+Staff,4,7,which serves as the Cornell Computer Science department's reception and front office service page with main phone and fax numbers
+Staff,4,8,which lists the administrative coordinator and program assistant staff for the Professional Master's in Computer Science program
+Staff,4,9,"which provides the research support staff listing for the Computer Systems Laboratory, including lab manager and administrative aide"
+Staff,4,10,which is the staff information page for the Cornell Information Technologies campus networking services team
+Staff,4,11,which details the department payroll and human resources staff contacts for the Faculty of Computing and Information Science
+Staff,4,12,which gives office location and duties of the undergraduate administrative assistant for CS course enrollment support
+Staff,4,13,"which shows the administrative staff supporting the Artificial Intelligence research group, including grant coordinator and travel assistant"
+Staff,4,14,which contains the departmental seminar series coordinator's page with scheduling responsibilities and email contact
+Staff,4,15,which is the technical reports service support page listing staff members who handle CS technical report distribution and archiving
+Staff,4,16,which documents the administrative staff roles for the Cornell Database Research Group office operations
+Staff,4,17,which lists the computing lab manager and student consultant coordinator for the Department of Computer Science undergraduate labs
+Staff,4,18,which gives the building operations and facilities support staff contacts for Upson Hall and Rhodes Hall administrative offices
+Staff,4,19,"which is the graduate admissions processing staff page for the Cornell computer science field, with application support contacts"
+Staff,4,20,which outlines the department chair's administrative assistant responsibilities and contact information
+Staff,4,21,which provides the staff listing for the Cornell Computer Science external relations and alumni affairs office
+Staff,4,22,which lists the program coordinator and events staff for the CS colloquium and distinguished lecture series
+Staff,4,23,"which is the administrative services page for the Computer Science M.Eng. program, including the program assistant's phone and office"
+Staff,4,24,which details the departmental purchasing and expense reimbursement support staff roles and procedures
+Staff,4,25,which gives the staff contacts for the Center for Applied Mathematics's graduate student payroll and fellowship processing
+Staff,4,26,"which is the home page of the CS undergraduate office administrator, with walk-in hours and student petition processing information"
+Staff,4,27,which lists the scientific computing support staff for the Cornell Nanoscale Facility computing cluster operations
+Staff,4,28,which shows the administrative assistant and word processing specialist supporting the technical writing and documentation group
+Staff,4,29,which provides the staff directory for the Cornell CS research administration and industry contract coordination office
+Staff,4,30,which describes the computing account management support team and their office location in the Upson Hall machine room
+Staff,4,31,which is the departmental webmaster and digital communications staff page for the CS department home page maintenance
+Staff,4,32,which lists the administrative coordinator for the Cornell Theory Center's industrial partnership program office
+Staff,4,33,which contains the staff contact list for the Cornell Computer Science library liaison and document delivery services
+Staff,4,34,which outlines the administrative support roles for the undergraduate research internship program coordination
+Staff,4,35,which gives the office manager and administrative support staff page for the Intelligent Information Systems Institute
+Staff,4,36,which documents the administrative staff responsible for Cornell CS course scheduling and classroom assignment coordination
+Staff,4,37,which is the home page of the graduate field administrative secretary with forms and thesis submission deadlines
+Staff,4,38,which lists the technical staff supporting the Computer Graphics and Visualization Lab equipment and software maintenance
+Staff,4,39,which provides contact information for the Cornell University Computer Policy and Planning staff office
+Staff,4,40,which details the administrative coordinator's duties for the Faculty Recruiting Committee in Computer Science
+Staff,4,41,which shows the staff liaison for the CS Undergraduate Computer Science Association and student organization support
+Staff,4,42,which gives the research group administrative assistant page for the Programming Languages and Logics group office
+Staff,4,43,which is the facility operations manager contact page for the Gates Hall computing research wing administrative office
+Staff,4,44,which lists the computer support technician positions and help request procedures for the CS department server room
+Staff,4,45,which provides the administrative staff directory for the Cornell Center for Advanced Computing education and training programs
+Staff,4,46,which describes the departmental mail and shipping coordinator's responsibilities and campus mailstop codes
+Staff,4,47,which is the staff support page for the Computer Science placement and career services office operations
+Staff,4,48,which gives the grants management and financial coordinator contact for the Cornell Computer Science sponsored research office
+Staff,4,49,which lists the administrative assistant staff for the Computer Science departmental colloquia committee and travel arrangements
+Staff,4,50,"which outlines the department's human resources coordinator responsibilities, including visa processing support for international staff"
+Staff,4,51,which provides the office location and duties of the computer repair and hardware support technician for Rhodes Hall labs
+Staff,4,52,which contains the administrative support staff listing for the CS undergraduate honors program coordination
+Staff,4,53,"which is the staff page for the Cornell Information Science data services unit, with database administrator contacts"
+Staff,4,54,which details the department's event planning and catering coordinator for CS receptions and prospective student visit days
+Staff,4,55,which lists the computer accounts and access control administrator for Cornell CS instructional computing resources
+Staff,4,56,which gives the administrative secretary contact for the Cornell Computer Science Faculty Council support
+Staff,4,57,which shows the operations staff for the department's video conferencing and distance learning classroom support
+Staff,4,58,which provides the graduate housing and student services staff contact for incoming CS graduate students
+Staff,4,59,which is the administrative coordinator page for the Undergraduate Research Opportunities program in computing fields
+Staff,4,60,which outlines the department receptionist and building access coordinator's hours for Carpenter Hall main office
+Staff,4,61,which lists the technical writing and proofreading support staff for faculty grant proposal preparation
+Staff,4,62,"which gives the administrative assistant for the CS systems and networking research group, handling correspondence and meeting scheduling"
+Staff,4,63,which is the office services and copy center staff page for Upson Hall department floor operations
+Staff,4,64,which provides the computing security incident response team staff contacts for Cornell University IT policy enforcement
+Staff,4,65,which details the administrative support roles for the Program in Computer Graphics professional development workshops
+Staff,4,66,which lists the staff member responsible for lab equipment inventory and supply ordering for the CS robotics lab
+Staff,4,67,which gives the administrative assistant and office coordinator page for the Cornell Center for Applied Math REU program
+Staff,4,68,which is the departmental finance assistant's home page with procurement card and reimbursement form instructions
+Staff,4,69,which outlines the staff support for the CS graduate student seminar series by the department events coordinator
+Staff,4,70,which provides the student computing consultant manager's page with shift scheduling and support desk location
+Staff,4,71,which lists the administrative secretary responsible for course evaluation distribution and collection in CS courses
+Staff,4,72,which gives the staff contact for the department's conference room and event space reservations in Upson Hall
+Staff,4,73,which describes the administrative support for international student services in the Computer Science graduate field office
+Staff,4,74,which is the office manager page for the Cornell Computer Science department's faculty meeting and governance support
+Staff,4,75,which details the department's records management and transcript processing staff responsibilities
+Staff,4,76,"which lists the administrative assistant for the CS theory of computation group, providing travel coordination and typing"
+Staff,4,77,which gives the staff contact for the Cornell CS alumni database and annual newsletter mailing operations
+Staff,4,78,which is the professional development coordinator's page for the Computing and Information Science career exploratory program
+Staff,4,79,which outlines the department parking and transportation coordinator for visitors and staff to Upson/Rhodes complex
+Staff,4,80,which provides the staff directory for the Center for Applied Math technical report editing and publication support unit
+Staff,4,81,which lists the administrative coordinator for the Cornell CS Industry Affiliates program annual meeting logistics
+Staff,4,82,which gives the office assistant for the departmental photocopy and printing services center location and hours
+Staff,4,83,which is the home page of the Cornell CS department's administrative generalist supporting multiple faculty PIs
+Staff,4,84,which details the administrative services provided by the Computer Science Field administrative staff for thesis defense scheduling
+Staff,4,85,which lists the staff members responsible for building access keycard distribution and lab safety compliance in Upson Hall
+Staff,4,86,which provides contact information for the department's faculty administrative support team handling travel reimbursement and purchase orders
+Staff,4,87,which outlines the operations coordinator role for the Cornell Computer Science departmental seminar video archiving service
+Staff,4,88,which gives the staff contact for the undergraduate CS peer advising office and tutoring program administration
+Staff,4,89,"which is the administrative assistant page for the Institute for Computational Sustainability, coordinating field researchers"
+Staff,4,90,which lists the departmental information systems and website content coordinator staff office
+Staff,4,91,which details the administrative staff for the CS external research collaboration agreement processing and NDAs
+Staff,4,92,which provides the staff listing for the Department of Computer Science's postdoctoral scholar appointment processing
+Staff,4,93,which gives the office location and responsibilities of the department's telecommunication services and fax maintenance staff
+Staff,4,94,which outlines the administrative coordinator's duties for the CS graduate student orientation and welcome events
+Staff,4,95,which is the staff page for the Cornell CS computing lab user account auditing and renewal support service
+Staff,4,96,which lists the administrative program assistant for the Center for Applied Math's summer mathematics institute faculty support
+Staff,4,97,which gives contact information for the department's faculty office supply inventory and nameplate ordering staff
+Staff,4,98,which provides the administrative support contact for the Computer Science Bowers CIS building services coordination
+Staff,4,99,which provides contact details for the Center for Applied Mathematics administrative staff and office hours in Frank H.

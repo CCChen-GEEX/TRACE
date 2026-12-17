@@ -1,0 +1,601 @@
+class_name,class_index,description_index,fine_grained_description
+Agents,0,0,which employ rule-based reasoning systems for autonomous decision-making in dynamic environments
+Agents,0,1,which utilize belief-desire-intention (BDI) architectures to model cognitive agency
+Agents,0,2,which implement reactive agent models using finite state machines for real-time response
+Agents,0,3,which leverage logical inference engines to derive actions from perceptual input
+Agents,0,4,"which are designed with layered architectures to separate perception, reasoning, and action"
+Agents,0,5,which communicate via KQML (Knowledge Query and Manipulation Language) for inter-agent messaging
+Agents,0,6,which use FIPA-compliant protocols for standardized agent interaction and negotiation
+Agents,0,7,which incorporate speech act theory to structure agent communication and dialogue
+Agents,0,8,which rely on predicate logic to represent knowledge and environmental states
+Agents,0,9,which employ production systems to map environmental conditions to behavioral responses
+Agents,0,10,which are implemented using object-oriented frameworks such as AgentBuilder or JACK
+Agents,0,11,which use blackboard architectures for shared knowledge coordination among multiple agents
+Agents,0,12,which apply constraint satisfaction algorithms to resolve goal conflicts in multi-agent systems
+Agents,0,13,which utilize commitment protocols to manage trust and obligation in agent societies
+Agents,0,14,which are evaluated based on computational complexity of their deliberation cycles
+Agents,0,15,which employ contract-net protocols for task allocation and distributed problem solving
+Agents,0,16,which use message-passing interfaces for coordination in distributed agent systems
+Agents,0,17,which implement voting or consensus mechanisms for collective decision-making
+Agents,0,18,which model social norms through deontic logic to regulate agent behavior
+Agents,0,19,which integrate planning algorithms such as STRIPS for goal-directed behavior
+Agents,0,20,which use situation calculus to formalize actions and their effects over time
+Agents,0,21,which are verified using model checking techniques for safety and liveness properties
+Agents,0,22,which apply graph-based data structures to represent agent knowledge and relationships
+Agents,0,23,which employ hash tables for efficient storage and retrieval of perceptual data
+Agents,0,24,which use priority queues to manage action execution based on urgency or importance
+Agents,0,25,which implement percept buffers to handle asynchronous sensor input streams
+Agents,0,26,which utilize publish-subscribe middleware for scalable agent communication
+Agents,0,27,which are deployed over CORBA-based infrastructures for platform interoperability
+Agents,0,28,which communicate through RMI (Remote Method Invocation) in Java-based agent systems
+Agents,0,29,which use TCP/IP sockets for low-level inter-agent message transmission
+Agents,0,30,which implement heartbeat protocols to detect agent failure in distributed networks
+Agents,0,31,which apply routing algorithms for message delivery in agent communication networks
+Agents,0,32,which use multicast groups to broadcast information efficiently to agent teams
+Agents,0,33,which incorporate user modeling techniques to personalize interactions in interface agents
+Agents,0,34,which employ direct manipulation paradigms in agent-mediated user interfaces
+Agents,0,35,which support natural language parsing for human-agent dialogue systems
+Agents,0,36,which use menu-driven interaction models for novice user accessibility
+Agents,0,37,which implement adaptive interfaces that learn from user behavior over time
+Agents,0,38,which apply cryptographic protocols to secure agent-to-agent communication channels
+Agents,0,39,which use public-key infrastructure (PKI) for agent authentication and message integrity
+Agents,0,40,which employ capability-based access control to restrict agent permissions
+Agents,0,41,which implement audit logging mechanisms to track agent actions for accountability
+Agents,0,42,which use role-based security models to define agent privileges in collaborative systems
+Agents,0,43,which store persistent agent state in relational databases using SQL interfaces
+Agents,0,44,which retrieve environmental knowledge using inverted index structures for fast lookup
+Agents,0,45,which apply vector space models for semantic similarity in agent knowledge bases
+Agents,0,46,which use SQL triggers to update agent beliefs based on database changes
+Agents,0,47,which implement declarative query languages for knowledge extraction from agent memory
+Agents,0,48,which are programmed using logic programming languages like Prolog for symbolic reasoning
+Agents,0,49,which utilize concurrent programming constructs such as threads for internal parallelism
+Agents,0,50,which are developed in agent-specific languages like AgentSpeak(L) or 3APL
+Agents,0,51,which employ message-oriented middleware to decouple sender and receiver agents
+Agents,0,52,which use reflective architectures to enable self-modification of agent behavior
+Agents,0,53,which apply garbage collection algorithms to manage memory in long-running agents
+Agents,0,54,which implement serialization protocols for agent migration across network nodes
+Agents,0,55,which use bytecode interpretation for platform-independent agent execution
+Agents,0,56,which apply heuristic search algorithms for efficient pathfinding in spatial environments
+Agents,0,57,which utilize A* or Dijkstra’s algorithm for navigation in grid-based worlds
+Agents,0,58,which implement minimax strategies for competitive agent interactions in games
+Agents,0,59,which use game-theoretic models such as Nash equilibrium for strategic reasoning
+Agents,0,60,which apply reinforcement learning with Q-tables for behavior optimization (pre-deep learning era)
+Agents,0,61,which employ eligibility traces to accelerate policy learning in stochastic environments
+Agents,0,62,which use Markov decision processes to model sequential decision-making under uncertainty
+Agents,0,63,which implement Bayesian networks for probabilistic belief updating from sensor data
+Agents,0,64,which apply Dempster-Shafer theory for reasoning under incomplete evidence
+Agents,0,65,which use certainty factors to represent degrees of belief in rule-based systems
+Agents,0,66,which employ fuzzy logic controllers to handle imprecise perceptual inputs
+Agents,0,67,which implement neural networks with backpropagation for pattern recognition in percepts
+Agents,0,68,which use Kohonen self-organizing maps for unsupervised percept clustering
+Agents,0,69,which apply genetic algorithms to evolve agent behaviors over simulated generations
+Agents,0,70,which utilize hill-climbing search for local optimization of agent utility functions
+Agents,0,71,which implement simulated annealing to escape local optima in solution spaces
+Agents,0,72,which use tabu search to avoid revisiting suboptimal agent configurations
+Agents,0,73,which employ case-based reasoning to adapt past solutions to new situations
+Agents,0,74,which apply nearest-neighbor algorithms for retrieving similar past experiences
+Agents,0,75,which use semantic networks to represent hierarchical knowledge structures
+Agents,0,76,which implement frames for structured knowledge representation and inheritance
+Agents,0,77,which utilize ontologies expressed in early semantic web languages like DAML+OIL
+Agents,0,78,which apply description logics for reasoning over structured agent knowledge
+Agents,0,79,which use taxonomic classification to organize agent perceptual categories
+Agents,0,80,which implement time-stamped event logs for debugging agent behavior sequences
+Agents,0,81,which employ finite automata to model agent interaction protocols
+Agents,0,82,which use Petri nets to verify concurrency and deadlock properties in agent teams
+Agents,0,83,which apply transaction models to ensure atomicity in multi-agent commitments
+Agents,0,84,which utilize two-phase commit protocols for coordinated agent actions
+Agents,0,85,which implement checkpointing mechanisms for agent state recovery after failures
+Agents,0,86,which use load-balancing algorithms to distribute agent tasks across compute nodes
+Agents,0,87,which apply fault-tolerance techniques such as replication for critical agent services
+Agents,0,88,which employ caching strategies to reduce percept processing latency
+Agents,0,89,which use compression algorithms to minimize bandwidth in agent message payloads
+Agents,0,90,which implement version control for agent knowledge base updates
+Agents,0,91,which apply data fusion techniques to integrate multi-sensor percept streams
+Agents,0,92,which use Kalman filters for noise reduction in continuous sensor data
+Agents,0,93,which employ edge detection algorithms in vision-based agent perception systems
+Agents,0,94,which implement token-passing schemes for mutual exclusion in shared resources
+Agents,0,95,which use Lamport timestamps to order events in distributed agent histories
+Agents,0,96,which apply leader election algorithms for dynamic coordination in agent groups
+Agents,0,97,which utilize mobile agent frameworks like Aglets or Concordia for code migration
+Agents,0,98,which implement sandboxing techniques to isolate untrusted mobile agents
+Agents,0,99,which use resource-bounded reasoning to operate under computational time constraints
+Machine Learning,1,0,which investigates the computational complexity of learning algorithms under the Probably Approximately Correct (PAC) learning framework
+Machine Learning,1,1,which designs decision tree induction algorithms using information-theoretic splitting criteria like ID3 and C4.5
+Machine Learning,1,2,which explores the use of Bayesian networks for probabilistic inference and parameter estimation from incomplete data
+Machine Learning,1,3,which develops k-nearest neighbors classifiers optimized for high-dimensional sparse data representations
+Machine Learning,1,4,which studies the convergence properties of the backpropagation algorithm in multi-layer perceptrons
+Machine Learning,1,5,which implements support vector machines using quadratic programming solvers for binary classification tasks
+Machine Learning,1,6,which constructs ensemble methods like bagging and boosting to reduce generalization error in weak learners
+Machine Learning,1,7,which analyzes the sample complexity required for consistent hypothesis selection in supervised learning
+Machine Learning,1,8,which designs efficient data structures for indexing and nearest neighbor search in metric spaces
+Machine Learning,1,9,which investigates the role of kernel functions in enabling nonlinear decision boundaries without explicit feature mapping
+Machine Learning,1,10,which develops rule-based learning systems that extract human-interpretable if-then rules from training data
+Machine Learning,1,11,which explores expectation-maximization algorithms for learning mixture models with latent variables
+Machine Learning,1,12,which implements genetic algorithms for feature selection and hyperparameter optimization in classifier design
+Machine Learning,1,13,which studies the trade-offs between model bias and variance in inductive learning systems
+Machine Learning,1,14,which designs neural network architectures with recurrent connections for sequential pattern recognition
+Machine Learning,1,15,which investigates the use of Markov decision processes for modeling sequential decision-making under uncertainty
+Machine Learning,1,16,which develops clustering algorithms like k-means and hierarchical agglomerative clustering for unsupervised learning
+Machine Learning,1,17,which explores the application of principal component analysis for dimensionality reduction in feature spaces
+Machine Learning,1,18,which implements memory-based reasoning systems that store training instances for on-demand classification
+Machine Learning,1,19,which studies the theoretical foundations of online learning algorithms that update incrementally with new data
+Machine Learning,1,20,which designs software architectures for modular machine learning systems with plug-in classifier components
+Machine Learning,1,21,which investigates the use of decision lists as an alternative to decision trees for interpretable classification
+Machine Learning,1,22,which develops incremental learning algorithms that maintain performance while minimizing retraining costs
+Machine Learning,1,23,which explores the integration of domain knowledge into learning algorithms through bias specification
+Machine Learning,1,24,which implements case-based reasoning systems that retrieve and adapt solutions from historical problem instances
+Machine Learning,1,25,which studies the impact of noise and outliers on the robustness of statistical learning algorithms
+Machine Learning,1,26,which designs lazy learning approaches that defer computation until classification time
+Machine Learning,1,27,which investigates the use of entropy-based measures for feature ranking and selection
+Machine Learning,1,28,which develops algorithms for learning from relational data using inductive logic programming
+Machine Learning,1,29,which explores the application of reinforcement learning in simulated environments with discrete state spaces
+Machine Learning,1,30,which implements radial basis function networks for function approximation and pattern classification
+Machine Learning,1,31,which studies the computational geometry aspects of nearest neighbor classification in Euclidean spaces
+Machine Learning,1,32,which designs hybrid systems that combine symbolic and subsymbolic representations for learning
+Machine Learning,1,33,which investigates the use of cross-validation techniques for model selection and performance estimation
+Machine Learning,1,34,which develops algorithms for learning monotonic functions in ordinal classification problems
+Machine Learning,1,35,which explores the application of self-organizing maps for topological feature mapping and visualization
+Machine Learning,1,36,which implements Bayesian classifiers that assume conditional independence of features (naive Bayes)
+Machine Learning,1,37,which studies the theoretical limits of learnability in the presence of adversarial label noise
+Machine Learning,1,38,which designs learning systems that incorporate user feedback through interactive labeling protocols
+Machine Learning,1,39,which investigates the use of voting schemes in ensemble methods to combine diverse base classifiers
+Machine Learning,1,40,which develops algorithms for learning from imbalanced datasets using cost-sensitive classification
+Machine Learning,1,41,which explores the application of hidden Markov models for sequence labeling and speech recognition
+Machine Learning,1,42,which implements linear discriminant analysis for supervised dimensionality reduction
+Machine Learning,1,43,which studies the role of regularization techniques like weight decay in preventing overfitting in neural networks
+Machine Learning,1,44,which designs learning algorithms that operate under memory and time constraints for embedded systems
+Machine Learning,1,45,which investigates the use of mutual information for feature subset selection in supervised learning
+Machine Learning,1,46,which develops algorithms for learning concept hierarchies from labeled examples
+Machine Learning,1,47,which explores the application of simulated annealing for global optimization in learning landscapes
+Machine Learning,1,48,which implements learning systems that handle missing values through probabilistic imputation
+Machine Learning,1,49,which studies the computational efficiency of kernel evaluations in support vector learning
+Machine Learning,1,50,which designs parallel implementations of machine learning algorithms for shared-memory architectures
+Machine Learning,1,51,which investigates the use of instance weighting in boosting algorithms like AdaBoost
+Machine Learning,1,52,which develops algorithms for learning from multi-instance data where labels are assigned to bags
+Machine Learning,1,53,which explores the application of rough set theory for attribute reduction and rule induction
+Machine Learning,1,54,which implements learning systems that detect concept drift in non-stationary data streams
+Machine Learning,1,55,which studies the use of graph-based representations for relational learning and clustering
+Machine Learning,1,56,which designs software frameworks that support reproducible machine learning experiments
+Machine Learning,1,57,which investigates the impact of feature scaling and normalization on distance-based classifiers
+Machine Learning,1,58,which develops algorithms for learning disjunctive concepts using version space representations
+Machine Learning,1,59,which explores the application of Hopfield networks for content-addressable memory and optimization
+Machine Learning,1,60,which implements learning systems that leverage unlabeled data through semi-supervised methods
+Machine Learning,1,61,which studies the theoretical relationship between margin maximization and generalization error
+Machine Learning,1,62,which designs learning algorithms that incorporate prior knowledge through Bayesian priors
+Machine Learning,1,63,which investigates the use of bootstrap sampling for variance reduction in ensemble methods
+Machine Learning,1,64,which develops algorithms for learning monotone Boolean functions from examples
+Machine Learning,1,65,which explores the application of competitive learning in neural network architectures
+Machine Learning,1,66,which implements learning systems that handle categorical and ordinal features through appropriate encodings
+Machine Learning,1,67,which studies the role of kernel width selection in radial basis function networks
+Machine Learning,1,68,which designs database indexing structures optimized for high-dimensional similarity search
+Machine Learning,1,69,which investigates the use of voting perceptrons for robust linear classification
+Machine Learning,1,70,which develops algorithms for learning decision boundaries in non-metric spaces
+Machine Learning,1,71,which explores the application of Kolmogorov complexity in model selection and minimum description length
+Machine Learning,1,72,which implements learning systems that provide confidence estimates for predictions
+Machine Learning,1,73,which studies the computational complexity of learning with membership and equivalence queries
+Machine Learning,1,74,which designs learning algorithms that minimize communication overhead in distributed settings
+Machine Learning,1,75,which investigates the use of Fisher’s linear discriminant for two-class separation
+Machine Learning,1,76,which develops algorithms for learning from noisy oracles with bounded error rates
+Machine Learning,1,77,which explores the application of Boltzmann machines for unsupervised feature learning
+Machine Learning,1,78,which implements learning systems that adapt to user preferences through implicit feedback
+Machine Learning,1,79,which studies the stability of learning algorithms under perturbations of the training set
+Machine Learning,1,80,which designs network protocols for collaborative learning across distributed data sources
+Machine Learning,1,81,which investigates the use of canonical correlation analysis for multi-view learning
+Machine Learning,1,82,which develops algorithms for learning sparse representations using L1 regularization heuristics
+Machine Learning,1,83,which explores the application of Dempster-Shafer theory for combining uncertain evidence in classification
+Machine Learning,1,84,which implements learning systems that support real-time updates in dynamic environments
+Machine Learning,1,85,which studies the role of inductive bias in determining hypothesis space coverage
+Machine Learning,1,86,which designs programming language constructs for declarative specification of learning tasks
+Machine Learning,1,87,which investigates the use of Voronoi diagrams in nearest neighbor classification boundaries
+Machine Learning,1,88,which develops algorithms for learning from partial equivalence queries in formal languages
+Machine Learning,1,89,which explores the application of Gaussian mixture models for density estimation and clustering
+Machine Learning,1,90,which implements learning systems that enforce monotonicity constraints in preference modeling
+Machine Learning,1,91,which studies the computational trade-offs between batch and incremental learning modes
+Machine Learning,1,92,which designs information retrieval systems that incorporate relevance feedback through learning
+Machine Learning,1,93,which investigates the use of spectral clustering for graph partitioning in unsupervised learning
+Machine Learning,1,94,which develops algorithms for learning under privacy constraints using data perturbation techniques
+Machine Learning,1,95,which explores the application of error-correcting output codes for multi-class classification
+Machine Learning,1,96,which implements learning systems that detect and reject out-of-distribution inputs
+Machine Learning,1,97,which studies the role of feature interaction detection in rule-based learning systems
+Machine Learning,1,98,which designs human-computer interaction protocols for active learning with expert annotators
+Machine Learning,1,99,which investigates the use of stochastic approximation methods for online parameter updates in learning systems
+Information Retrieval,2,0,which investigates the computational complexity of Boolean query evaluation in large document collections
+Information Retrieval,2,1,which designs inverted index structures optimized for disk-based retrieval systems
+Information Retrieval,2,2,which explores the use of vector space models for relevance ranking in text databases
+Information Retrieval,2,3,which analyzes the trade-offs between precision and recall in probabilistic retrieval frameworks
+Information Retrieval,2,4,which develops efficient algorithms for term weighting using tf-idf schemes
+Information Retrieval,2,5,which studies caching strategies for frequently accessed query results in web search engines
+Information Retrieval,2,6,which examines distributed architectures for scalable information retrieval across networked repositories
+Information Retrieval,2,7,which implements query expansion techniques using co-occurrence statistics from local corpora
+Information Retrieval,2,8,which evaluates the performance of signature files versus inverted files for document filtering
+Information Retrieval,2,9,which designs user interfaces for relevance feedback in interactive IR systems
+Information Retrieval,2,10,which investigates the role of stemming algorithms in improving retrieval effectiveness
+Information Retrieval,2,11,which develops parallel processing techniques for indexing large static document collections
+Information Retrieval,2,12,which explores the use of n-gram models for approximate string matching in retrieval
+Information Retrieval,2,13,which analyzes the impact of stopword removal on retrieval accuracy and index size
+Information Retrieval,2,14,which studies the integration of metadata fields into structured retrieval models
+Information Retrieval,2,15,which designs fault-tolerant architectures for distributed IR systems over LANs
+Information Retrieval,2,16,which implements compression techniques for inverted lists to reduce storage overhead
+Information Retrieval,2,17,which examines the efficiency of heap-based algorithms for top-k document retrieval
+Information Retrieval,2,18,which investigates the use of latent semantic indexing for overcoming vocabulary mismatch
+Information Retrieval,2,19,which develops protocols for federated search across heterogeneous digital libraries
+Information Retrieval,2,20,which explores the design of middleware for interoperability between IR systems
+Information Retrieval,2,21,which analyzes the scalability of peer-to-peer architectures for document sharing and retrieval
+Information Retrieval,2,22,which studies the impact of document length normalization in vector space retrieval
+Information Retrieval,2,23,which designs security models for access-controlled document retrieval in enterprise systems
+Information Retrieval,2,24,which implements query routing algorithms in distributed IR environments
+Information Retrieval,2,25,which examines the effectiveness of relevance judgment pooling in test collection construction
+Information Retrieval,2,26,which investigates the use of genetic algorithms for query optimization
+Information Retrieval,2,27,which develops object-oriented frameworks for modular IR system development
+Information Retrieval,2,28,which explores the application of finite automata for efficient regular expression querying
+Information Retrieval,2,29,which studies the performance of B-trees versus hash tables for term dictionary storage
+Information Retrieval,2,30,which designs adaptive user profiling mechanisms for personalized retrieval
+Information Retrieval,2,31,which implements collaborative filtering approaches integrated with content-based retrieval
+Information Retrieval,2,32,which examines the role of hyperlink structure in early web page ranking algorithms
+Information Retrieval,2,33,which investigates the use of statistical language models for query likelihood estimation
+Information Retrieval,2,34,which develops efficient merge algorithms for incremental index updates
+Information Retrieval,2,35,which explores the design of XML-aware retrieval systems for semi-structured data
+Information Retrieval,2,36,which studies the impact of document clustering on retrieval efficiency and effectiveness
+Information Retrieval,2,37,which designs secure communication protocols for transmitting sensitive query results
+Information Retrieval,2,38,which implements multi-threaded query processing in shared-memory IR servers
+Information Retrieval,2,39,which examines the trade-offs between static and dynamic pruning in retrieval algorithms
+Information Retrieval,2,40,which investigates the use of suffix arrays for full-text substring searching
+Information Retrieval,2,41,which develops ontology-based query interpretation for domain-specific retrieval
+Information Retrieval,2,42,which explores the integration of database query languages with IR ranking functions
+Information Retrieval,2,43,which studies the performance of disk scheduling algorithms tailored for IR workloads
+Information Retrieval,2,44,which designs user studies to evaluate interface designs for exploratory search tasks
+Information Retrieval,2,45,which implements distributed hash tables for scalable term-to-document mapping
+Information Retrieval,2,46,which examines the effectiveness of pseudo-relevance feedback using top-ranked documents
+Information Retrieval,2,47,which investigates the use of Markov chains for modeling user browsing behavior
+Information Retrieval,2,48,which develops software engineering patterns for reusable IR components
+Information Retrieval,2,49,which explores the application of constraint satisfaction techniques for complex query formulation
+Information Retrieval,2,50,which studies the impact of character encoding issues on cross-lingual retrieval
+Information Retrieval,2,51,which designs privacy-preserving query logging mechanisms in web search
+Information Retrieval,2,52,which implements hierarchical clustering algorithms for organizing retrieval results
+Information Retrieval,2,53,which examines the efficiency of bit-sliced signature files for Boolean query processing
+Information Retrieval,2,54,which investigates the use of decision trees for learning retrieval heuristics
+Information Retrieval,2,55,which develops caching policies based on query frequency and recency metrics
+Information Retrieval,2,56,which explores the role of thesauri in query reformulation for specialized domains
+Information Retrieval,2,57,which studies the performance of RAID configurations for large-scale IR index storage
+Information Retrieval,2,58,which designs session-based models for capturing evolving user information needs
+Information Retrieval,2,59,which implements content-based image retrieval using color and texture features
+Information Retrieval,2,60,which examines the integration of speech recognition outputs into text retrieval pipelines
+Information Retrieval,2,61,which investigates the use of Bayesian networks for modeling document relevance
+Information Retrieval,2,62,which develops load-balancing strategies for clusters of IR servers
+Information Retrieval,2,63,which explores the application of formal concept analysis to document indexing
+Information Retrieval,2,64,which studies the impact of duplicate document detection on retrieval metrics
+Information Retrieval,2,65,which designs audit trails for tracking access to retrieved sensitive documents
+Information Retrieval,2,66,which implements incremental crawling strategies for maintaining up-to-date indices
+Information Retrieval,2,67,which examines the effectiveness of zone weighting in structured document retrieval
+Information Retrieval,2,68,which investigates the use of simulated annealing for optimizing retrieval parameters
+Information Retrieval,2,69,which develops CORBA-based interfaces for distributed IR service integration
+Information Retrieval,2,70,which explores the design of mobile IR clients for low-bandwidth wireless networks
+Information Retrieval,2,71,which studies the trade-offs between index granularity and retrieval speed
+Information Retrieval,2,72,which designs authentication protocols for subscription-based document access
+Information Retrieval,2,73,which implements multi-lingual retrieval using dictionary-based translation approaches
+Information Retrieval,2,74,which examines the role of anchor text in early hyperlink-based ranking methods
+Information Retrieval,2,75,which investigates the use of neural networks with shallow architectures for relevance classification
+Information Retrieval,2,76,which develops memory-mapped file techniques for fast index traversal
+Information Retrieval,2,77,which explores the application of Petri nets for modeling IR system workflows
+Information Retrieval,2,78,which studies the impact of HTML tag semantics on document representation
+Information Retrieval,2,79,which designs query log anonymization techniques to protect user privacy
+Information Retrieval,2,80,which implements document summarization algorithms for result snippet generation
+Information Retrieval,2,81,which examines the efficiency of external sorting algorithms for large-scale index construction
+Information Retrieval,2,82,which investigates the use of Dempster-Shafer theory for evidence combination in retrieval
+Information Retrieval,2,83,which develops component-based software architectures for IR experimentation
+Information Retrieval,2,84,which explores the role of user demographics in adaptive retrieval personalization
+Information Retrieval,2,85,which studies the performance of TCP/IP tuning for IR system communication latency
+Information Retrieval,2,86,which designs encryption schemes for encrypted index searching in secure IR
+Information Retrieval,2,87,which implements rule-based systems for automatic query categorization
+Information Retrieval,2,88,which examines the effectiveness of citation-based ranking in academic document retrieval
+Information Retrieval,2,89,which investigates the use of finite mixture models for document clustering
+Information Retrieval,2,90,which develops Java-based frameworks for cross-platform IR application deployment
+Information Retrieval,2,91,which explores the integration of digital library metadata standards like Dublin Core
+Information Retrieval,2,92,which studies the impact of network latency on distributed query response times
+Information Retrieval,2,93,which designs access control lists for fine-grained document retrieval permissions
+Information Retrieval,2,94,which implements heuristic algorithms for optimal query plan selection in federated search
+Information Retrieval,2,95,which examines the role of term dependency models in phrase retrieval
+Information Retrieval,2,96,which investigates the use of wavelet transforms for efficient document feature extraction
+Information Retrieval,2,97,which develops middleware for translating between Z39.50 and proprietary IR protocols
+Information Retrieval,2,98,which explores the application of temporal logic for time-sensitive document retrieval
+Information Retrieval,2,99,which studies the trade-offs between recall-oriented and precision-oriented retrieval strategies in legal document systems
+Database,3,0,which investigates efficient join algorithms for relational databases under disk-based storage constraints
+Database,3,1,which explores B-tree variants optimized for concurrent transaction processing in multi-user environments
+Database,3,2,which develops cost-based query optimization heuristics using dynamic programming over relational algebra trees
+Database,3,3,which examines concurrency control protocols based on two-phase locking and timestamp ordering
+Database,3,4,which designs recovery mechanisms using write-ahead logging and checkpointing for crash resilience
+Database,3,5,which studies indexing structures like R-trees for spatial data retrieval in geographic information systems
+Database,3,6,which analyzes trade-offs between normalization and denormalization in relational schema design
+Database,3,7,which implements distributed database architectures using two-phase commit for transaction atomicity
+Database,3,8,which investigates buffer pool management strategies to minimize disk I/O during query execution
+Database,3,9,which explores semantic query optimization using integrity constraints and functional dependencies
+Database,3,10,which develops object-relational mapping techniques to bridge impedance mismatch in early OODBMS
+Database,3,11,which studies the complexity of evaluating recursive queries using fixpoint computation in Datalog
+Database,3,12,which designs replication protocols for high availability in client-server database systems
+Database,3,13,which examines query processing over horizontally partitioned data in shared-nothing architectures
+Database,3,14,which investigates statistical selectivity estimation for query plan generation using histograms
+Database,3,15,which explores data fragmentation and allocation strategies in distributed database design
+Database,3,16,which develops temporal database models supporting valid-time and transaction-time dimensions
+Database,3,17,which studies access control mechanisms using discretionary and mandatory security policies
+Database,3,18,which implements view maintenance algorithms for materialized views under frequent updates
+Database,3,19,which examines the impact of clustering file organizations on range query performance
+Database,3,20,which investigates extensible query processors supporting user-defined functions and types
+Database,3,21,which explores indexing techniques for high-dimensional data using grid files or linear quadtrees
+Database,3,22,which designs schema evolution frameworks supporting backward-compatible database migrations
+Database,3,23,which studies the complexity of XPath-like queries over semi-structured data models
+Database,3,24,which implements nested loop and sort-merge join algorithms with memory-constrained optimizations
+Database,3,25,which examines the use of bitmap indices for low-cardinality attribute filtering in data warehousing
+Database,3,26,which investigates federated database systems integrating heterogeneous data sources via wrappers
+Database,3,27,which explores transaction serialization graphs to detect and resolve deadlock conditions
+Database,3,28,which develops bulk loading algorithms for B+ trees to improve initial index construction speed
+Database,3,29,which studies the application of finite automata for regular-expression-based text retrieval
+Database,3,30,which implements optimistic concurrency control using validation phases before commit
+Database,3,31,which examines data compression techniques for reducing storage footprint in archival databases
+Database,3,32,which investigates the expressiveness of SQL-92 versus SQL-99 features in commercial systems
+Database,3,33,which explores semantic caching strategies at the middleware layer for repeated query results
+Database,3,34,which designs database benchmarks like TPC-D to evaluate decision support system performance
+Database,3,35,which studies the integration of full-text search capabilities within relational engines
+Database,3,36,which implements hash-based join methods optimized for equi-join predicates in memory
+Database,3,37,which examines the role of catalog metadata in query optimization and schema introspection
+Database,3,38,which investigates multidatabase transaction models using global serializability criteria
+Database,3,39,which explores the use of predicate locks to reduce false conflicts in fine-grained locking
+Database,3,40,which develops techniques for estimating result sizes of complex SQL queries with grouping
+Database,3,41,which studies database design methodologies incorporating entity-relationship modeling
+Database,3,42,which implements log-structured storage managers to improve write throughput on disk
+Database,3,43,which examines the performance implications of cursor stability versus repeatable read isolation
+Database,3,44,which investigates XML data models and query languages like Lorel prior to XQuery standardization
+Database,3,45,which explores data mining integration through SQL extensions for association rule discovery
+Database,3,46,which designs main-memory database systems leveraging RAM-resident data structures
+Database,3,47,which studies the complexity of evaluating aggregate queries with grouping and rollup
+Database,3,48,which implements external sorting algorithms for handling large result sets exceeding memory
+Database,3,49,which examines the use of inverted files for efficient keyword-based document retrieval
+Database,3,50,which investigates database tuning advisors using workload-driven physical design recommendations
+Database,3,51,which explores the semantics of null values and three-valued logic in SQL predicate evaluation
+Database,3,52,which develops techniques for incremental view maintenance using differential propagation
+Database,3,53,which studies the architecture of publish-subscribe systems integrated with database triggers
+Database,3,54,which implements parallel query execution plans across shared-memory multiprocessor systems
+Database,3,55,which examines storage layout optimizations using vertical partitioning for column access
+Database,3,56,which investigates the formal verification of transaction protocols using temporal logic
+Database,3,57,which explores the use of signature files for approximate matching in text databases
+Database,3,58,which designs secure query processing over encrypted data using cryptographic indexing
+Database,3,59,which studies the impact of disk arm scheduling on sequential versus random I/O patterns
+Database,3,60,which implements recursive query evaluation using magic sets transformation in deductive DBs
+Database,3,61,which examines the trade-offs of client-side versus server-side cursor implementations
+Database,3,62,which investigates schema integration techniques for interoperability in multidatabase systems
+Database,3,63,which explores the use of semantic networks for representing complex object relationships
+Database,3,64,which develops cost models for estimating disk seeks and rotational latency in I/O planning
+Database,3,65,which studies the application of functional dependency theory to schema decomposition
+Database,3,66,which implements data replication using primary-backup protocols with quorum consensus
+Database,3,67,which examines the design of database APIs conforming to ODBC and JDBC standards
+Database,3,68,which investigates the complexity of evaluating containment queries over object-oriented schemas
+Database,3,69,which explores the use of trie structures for efficient prefix-based string indexing
+Database,3,70,which designs active database systems supporting ECA (Event-Condition-Action) rules
+Database,3,71,which studies the impact of page size selection on buffer hit ratios in storage managers
+Database,3,72,which implements query rewriting techniques using materialized view substitution
+Database,3,73,which examines the role of statistics collection in adaptive query optimization frameworks
+Database,3,74,which investigates database recovery using fuzzy checkpoints to reduce restart time
+Database,3,75,which explores the use of quad trees for indexing two-dimensional point data efficiently
+Database,3,76,which develops techniques for detecting and compensating for lost updates in optimistic systems
+Database,3,77,which studies the architecture of mobile databases supporting disconnected operation modes
+Database,3,78,which implements join ordering algorithms using branch-and-bound search with pruning
+Database,3,79,which examines the expressiveness of tuple relational calculus versus domain relational calculus
+Database,3,80,which investigates the design of persistent programming languages with orthogonal persistence
+Database,3,81,which explores the use of clustering algorithms for automatic index selection in data warehouses
+Database,3,82,which designs secure audit logging mechanisms to track sensitive data access patterns
+Database,3,83,which studies the performance of nested transaction models in complex application workflows
+Database,3,84,which implements data placement strategies in RAID-based storage subsystems for databases
+Database,3,85,which examines the formal semantics of isolation levels as defined in the SQL-92 standard
+Database,3,86,which investigates database interoperability through CORBA-based object request brokers
+Database,3,87,which explores the use of suffix arrays for efficient substring search in genomic databases
+Database,3,88,which develops techniques for handling long-running transactions using sagas or compensation
+Database,3,89,which studies the integration of rule-based inference engines with relational query processors
+Database,3,90,which implements storage reclamation algorithms for garbage collection in object databases
+Database,3,91,which examines the trade-offs of row-store versus column-store layouts for analytical workloads
+Database,3,92,which investigates the use of lattice theory for modeling partial order in versioned databases
+Database,3,93,which explores query processing over compressed data without full decompression overhead
+Database,3,94,which designs database middleware supporting transparent failover in clustered environments
+Database,3,95,which studies the complexity of evaluating Boolean queries over inverted index structures
+Database,3,96,which implements fine-grained locking protocols using key-range locks in B+ trees
+Database,3,97,which examines the role of algebraic optimization rules in transforming relational expressions
+Database,3,98,which investigates the design of multimedia databases supporting time-based synchronization
+Database,3,99,which explores the use of Petri nets for modeling and analyzing workflow-driven database interactions
+Human Computer Interaction,4,0,which investigates the cognitive load imposed by graphical user interface metaphors in early desktop environments
+Human Computer Interaction,4,1,which analyzes the computational complexity of real-time gesture recognition algorithms using Hidden Markov Models
+Human Computer Interaction,4,2,which designs adaptive menu systems based on user behavior modeling through Bayesian inference
+Human Computer Interaction,4,3,which evaluates the efficiency of tree-based data structures for organizing hierarchical command structures in user interfaces
+Human Computer Interaction,4,4,which implements constraint-based layout managers for cross-platform GUI consistency in Java AWT
+Human Computer Interaction,4,5,which studies the latency thresholds in haptic feedback systems for teleoperation interfaces
+Human Computer Interaction,4,6,which develops finite-state automata models for user interaction sequences in web navigation
+Human Computer Interaction,4,7,which optimizes rendering pipelines for 3D user interfaces using view frustum culling techniques
+Human Computer Interaction,4,8,which applies information theory to measure the entropy of user input streams in command-line interfaces
+Human Computer Interaction,4,9,which constructs formal specifications for dialog systems using Z notation to verify interface consistency
+Human Computer Interaction,4,10,which examines the impact of network latency on real-time collaborative editing protocols like Operational Transformation
+Human Computer Interaction,4,11,which designs secure input validation mechanisms to prevent injection attacks in early web-based user interfaces
+Human Computer Interaction,4,12,which implements model-view-controller architectures for decoupling user interface logic from application data
+Human Computer Interaction,4,13,which evaluates the usability of speech recognition systems using context-free grammars for constrained vocabularies
+Human Computer Interaction,4,14,which develops spatial data structures like quadtrees for efficient object selection in 2D graphical editors
+Human Computer Interaction,4,15,which analyzes the algorithmic complexity of dynamic layout reflow in HTML 4.0 rendering engines
+Human Computer Interaction,4,16,which constructs user models based on Markov decision processes for personalized interface adaptation
+Human Computer Interaction,4,17,which implements double-buffering techniques to reduce flicker in Windows GDI-based applications
+Human Computer Interaction,4,18,which studies the trade-offs between vector and raster graphics in scalable user interface rendering
+Human Computer Interaction,4,19,which designs middleware architectures for integrating multimodal input devices in desktop environments
+Human Computer Interaction,4,20,which applies graph theory to model navigation paths in hypertext systems for usability optimization
+Human Computer Interaction,4,21,which evaluates the performance of event-driven programming models in GUI frameworks like Motif
+Human Computer Interaction,4,22,which develops collision detection algorithms for direct manipulation interfaces in 2D canvas applications
+Human Computer Interaction,4,23,which implements role-based access control mechanisms for collaborative interface sharing systems
+Human Computer Interaction,4,24,which analyzes the memory footprint of widget toolkits like GTK+ and Qt in resource-constrained environments
+Human Computer Interaction,4,25,which designs input filtering algorithms to normalize device-specific events into abstract interaction primitives
+Human Computer Interaction,4,26,which studies the computational overhead of transparency effects in early compositing window managers
+Human Computer Interaction,4,27,which constructs ontologies for representing user interface elements in semantic web applications
+Human Computer Interaction,4,28,which implements predictive caching strategies for prefetching remote interface assets over dial-up connections
+Human Computer Interaction,4,29,which evaluates the accuracy of stylus-based input recognition using dynamic time warping algorithms
+Human Computer Interaction,4,30,which develops distributed algorithms for maintaining consistency in shared whiteboard applications
+Human Computer Interaction,4,31,which applies clustering techniques to group similar user interface actions for macro automation
+Human Computer Interaction,4,32,which designs fault-tolerant architectures for mission-critical human-computer interaction systems
+Human Computer Interaction,4,33,which implements spatial indexing methods for efficient object selection in large-scale virtual environments
+Human Computer Interaction,4,34,which studies the impact of packet loss on voice-based user interfaces in VoIP-enabled applications
+Human Computer Interaction,4,35,which constructs formal grammars for describing valid sequences of user interface interactions
+Human Computer Interaction,4,36,which evaluates the scalability of CORBA-based middleware for distributed user interface components
+Human Computer Interaction,4,37,which develops heuristic algorithms for automatic interface layout generation based on constraint satisfaction
+Human Computer Interaction,4,38,which implements secure session management protocols for web-based user authentication interfaces
+Human Computer Interaction,4,39,which analyzes the computational geometry challenges in polygon-based selection regions for graphical editors
+Human Computer Interaction,4,40,which designs adaptive bitrate algorithms for streaming video tutorials in bandwidth-limited educational interfaces
+Human Computer Interaction,4,41,which studies the effectiveness of keyboard shortcut assignment using information-theoretic optimality measures
+Human Computer Interaction,4,42,which implements rule-based systems for generating context-sensitive help content in desktop applications
+Human Computer Interaction,4,43,which evaluates the latency of X11 protocol extensions for remote graphical user interface rendering
+Human Computer Interaction,4,44,which develops compression algorithms for transmitting user interface state changes over low-bandwidth networks
+Human Computer Interaction,4,45,which applies finite element methods to simulate realistic haptic responses in virtual manipulation tasks
+Human Computer Interaction,4,46,which constructs decision trees for predicting user intent based on partial input sequences
+Human Computer Interaction,4,47,which implements thread-safe event queues for handling concurrent user input in multi-threaded applications
+Human Computer Interaction,4,48,which studies the impact of screen resolution constraints on information density in early PDA interfaces
+Human Computer Interaction,4,49,which designs hash-based indexing schemes for rapid retrieval of user interface resource files
+Human Computer Interaction,4,50,which evaluates the computational cost of anti-aliasing algorithms in font rendering for readability enhancement
+Human Computer Interaction,4,51,which develops greedy algorithms for optimizing the placement of interface elements to minimize mouse travel distance
+Human Computer Interaction,4,52,which implements secure channel protocols for transmitting sensitive user input in financial applications
+Human Computer Interaction,4,53,which analyzes the complexity of undo-redo stack management in multi-document interface applications
+Human Computer Interaction,4,54,which constructs probabilistic models for estimating user attention based on eye-tracking data streams
+Human Computer Interaction,4,55,which designs pipelined architectures for processing multi-touch input from early digitizer tablets
+Human Computer Interaction,4,56,which implements spatial partitioning techniques for efficient collision detection in 3D manipulation interfaces
+Human Computer Interaction,4,57,which studies the bandwidth requirements of real-time screen sharing protocols for remote assistance systems
+Human Computer Interaction,4,58,which develops caching strategies for frequently accessed user interface components in Java applets
+Human Computer Interaction,4,59,which applies linear programming to optimize color contrast ratios for accessibility compliance
+Human Computer Interaction,4,60,which evaluates the performance of remote procedure calls in distributed user interface frameworks
+Human Computer Interaction,4,61,which implements token-based authentication mechanisms for single sign-on in enterprise portal interfaces
+Human Computer Interaction,4,62,which analyzes the algorithmic complexity of dynamic font scaling in multilingual user interfaces
+Human Computer Interaction,4,63,which constructs hidden semi-Markov models for recognizing complex user interaction patterns
+Human Computer Interaction,4,64,which designs memory-efficient data structures for storing user interface state histories
+Human Computer Interaction,4,65,which implements differential synchronization algorithms for collaborative document editing interfaces
+Human Computer Interaction,4,66,which studies the impact of TCP congestion control on interactive web application responsiveness
+Human Computer Interaction,4,67,which develops rule-based layout engines for rendering mathematical expressions in educational software
+Human Computer Interaction,4,68,which applies graph coloring algorithms to assign non-conflicting visual attributes in data visualization interfaces
+Human Computer Interaction,4,69,which evaluates the computational overhead of XML parsing in early XUL-based user interface definitions
+Human Computer Interaction,4,70,which implements spatial hashing techniques for rapid proximity queries in direct manipulation interfaces
+Human Computer Interaction,4,71,which designs secure logging mechanisms for auditing user interface interactions in compliance systems
+Human Computer Interaction,4,72,which analyzes the complexity of viewport management in tiled windowing systems
+Human Computer Interaction,4,73,which constructs Bayesian networks for inferring user goals from observed interaction sequences
+Human Computer Interaction,4,74,which implements double-dispatch patterns for handling polymorphic user interface events
+Human Computer Interaction,4,75,which studies the effectiveness of progressive disclosure techniques using decision tree models
+Human Computer Interaction,4,76,which develops spatial coherence algorithms for optimizing redraw operations in vector graphics interfaces
+Human Computer Interaction,4,77,which applies queuing theory to model user response times in multi-user interactive systems
+Human Computer Interaction,4,78,which evaluates the memory bandwidth requirements of texture mapping in 3D user interface widgets
+Human Computer Interaction,4,79,which implements secure random number generators for session token creation in web authentication flows
+Human Computer Interaction,4,80,which designs hierarchical clustering algorithms for organizing command palettes in complex software
+Human Computer Interaction,4,81,which analyzes the computational geometry of hit testing in curved interface elements
+Human Computer Interaction,4,82,which constructs Petri net models for verifying concurrency properties in multi-threaded GUI applications
+Human Computer Interaction,4,83,which implements spatial indexing for efficient object selection in large-scale CAD interfaces
+Human Computer Interaction,4,84,which studies the impact of DNS lookup latency on web interface loading performance
+Human Computer Interaction,4,85,which develops greedy approximation algorithms for minimizing interface element occlusion
+Human Computer Interaction,4,86,which applies information retrieval techniques to implement intelligent command search in application menus
+Human Computer Interaction,4,87,which evaluates the computational complexity of morphing animations in transitional user interface states
+Human Computer Interaction,4,88,which implements secure cookie management protocols for maintaining user session state across web pages
+Human Computer Interaction,4,89,which designs hash-consistent algorithms for distributing user interface components in clustered systems
+Human Computer Interaction,4,90,which analyzes the algorithmic efficiency of region-based clipping in 2D graphics rendering pipelines
+Human Computer Interaction,4,91,which constructs Markov random fields for modeling spatial dependencies in user interface layouts
+Human Computer Interaction,4,92,which implements spatial partitioning for optimizing ray casting in 3D selection interfaces
+Human Computer Interaction,4,93,which studies the bandwidth-delay product implications for streaming interactive media over ISDN lines
+Human Computer Interaction,4,94,which develops constraint propagation algorithms for maintaining geometric relationships in sketch-based interfaces
+Human Computer Interaction,4,95,which applies computational learning theory to model user adaptation to interface changes
+Human Computer Interaction,4,96,which evaluates the cryptographic overhead of SSL/TLS handshakes in secure web interface transactions
+Human Computer Interaction,4,97,which implements spatial data structures for efficient nearest-neighbor queries in gesture recognition systems
+Human Computer Interaction,4,98,which designs distributed consensus algorithms for synchronizing shared user interface states across networked workstations
+Human Computer Interaction,4,99,which analyzes the computational complexity of layout invalidation and repainting in event-driven GUI frameworks
+Artificial Intelligence,5,0,which investigates the computational complexity of heuristic search algorithms in constraint satisfaction problems
+Artificial Intelligence,5,1,which designs rule-based expert systems using symbolic logic and production rules
+Artificial Intelligence,5,2,which explores the use of Bayesian networks for probabilistic reasoning under uncertainty
+Artificial Intelligence,5,3,which develops planning algorithms based on STRIPS representations for automated task sequencing
+Artificial Intelligence,5,4,which implements case-based reasoning systems using memory-based learning architectures
+Artificial Intelligence,5,5,which studies the efficiency of alpha-beta pruning in game tree search for adversarial domains
+Artificial Intelligence,5,6,which constructs knowledge representation frameworks using semantic networks and frames
+Artificial Intelligence,5,7,which analyzes the scalability of forward-chaining inference engines in large rule bases
+Artificial Intelligence,5,8,which integrates finite-state automata with natural language parsers for syntactic analysis
+Artificial Intelligence,5,9,which applies decision tree induction algorithms like ID3 and C4.5 to classification tasks
+Artificial Intelligence,5,10,which engineers blackboard architectures for modular knowledge integration in diagnostic systems
+Artificial Intelligence,5,11,which optimizes A* search through admissible heuristic functions in pathfinding problems
+Artificial Intelligence,5,12,which models uncertain domains using Dempster-Shafer theory of evidence combination
+Artificial Intelligence,5,13,which designs genetic algorithms for combinatorial optimization in scheduling problems
+Artificial Intelligence,5,14,which implements neural network models using backpropagation in feedforward architectures
+Artificial Intelligence,5,15,which develops logic programming systems based on Prolog and resolution theorem proving
+Artificial Intelligence,5,16,which explores multi-agent systems using distributed belief propagation protocols
+Artificial Intelligence,5,17,which constructs fuzzy logic controllers for handling imprecise input in real-time systems
+Artificial Intelligence,5,18,which studies the convergence properties of reinforcement learning in Markov decision processes
+Artificial Intelligence,5,19,which applies clustering algorithms like k-means to unsupervised pattern discovery
+Artificial Intelligence,5,20,which designs ontology-based information retrieval systems using description logics
+Artificial Intelligence,5,21,which implements hidden Markov models for sequential data modeling in speech recognition
+Artificial Intelligence,5,22,which investigates the use of Petri nets for modeling concurrent AI reasoning processes
+Artificial Intelligence,5,23,which develops explanation facilities in expert systems using justification trees
+Artificial Intelligence,5,24,which optimizes memory usage in search algorithms through iterative deepening techniques
+Artificial Intelligence,5,25,which integrates temporal logic into planning systems for time-dependent action sequences
+Artificial Intelligence,5,26,which applies statistical language models based on n-gram frequencies for text prediction
+Artificial Intelligence,5,27,which constructs hybrid systems combining symbolic reasoning with subsymbolic neural processing
+Artificial Intelligence,5,28,which studies the trade-offs between completeness and tractability in knowledge compilation
+Artificial Intelligence,5,29,which implements means-ends analysis for hierarchical task decomposition in problem solving
+Artificial Intelligence,5,30,which designs truth-maintenance systems for managing belief revision in dynamic environments
+Artificial Intelligence,5,31,which explores analogical reasoning through structure-mapping engines for problem transfer
+Artificial Intelligence,5,32,which applies principal component analysis for dimensionality reduction in feature spaces
+Artificial Intelligence,5,33,which develops dialogue management systems using finite-state conversational protocols
+Artificial Intelligence,5,34,which implements model-based diagnosis using consistency-based reasoning techniques
+Artificial Intelligence,5,35,which studies the complexity of inference in propositional and first-order logic systems
+Artificial Intelligence,5,36,which constructs intelligent tutoring systems using overlay student models and curriculum graphs
+Artificial Intelligence,5,37,which integrates rule-based systems with database query languages for knowledge-intensive retrieval
+Artificial Intelligence,5,38,which applies simulated annealing to escape local optima in combinatorial search spaces
+Artificial Intelligence,5,39,which designs plan recognition algorithms using plan libraries and abductive inference
+Artificial Intelligence,5,40,which implements feature selection methods based on information gain for classifier optimization
+Artificial Intelligence,5,41,which explores the use of non-monotonic logics for default reasoning in open-world assumptions
+Artificial Intelligence,5,42,which develops vision systems using edge detection and Hough transforms for object recognition
+Artificial Intelligence,5,43,which applies support vector machines with kernel methods to binary classification tasks
+Artificial Intelligence,5,44,which constructs cognitive architectures like SOAR for general problem-solving capabilities
+Artificial Intelligence,5,45,which studies the role of working memory models in AI systems for temporary knowledge storage
+Artificial Intelligence,5,46,which implements cooperative distributed problem solving using contract-net protocols
+Artificial Intelligence,5,47,which designs natural language generation systems using systemic functional grammar frameworks
+Artificial Intelligence,5,48,which applies rough set theory to handle vagueness in decision table classification
+Artificial Intelligence,5,49,which investigates the use of influence diagrams for decision-theoretic planning under uncertainty
+Artificial Intelligence,5,50,which develops constraint propagation algorithms for efficient solving of temporal constraint networks
+Artificial Intelligence,5,51,which implements semantic parsing using chart parsers and grammar formalisms like CFGs
+Artificial Intelligence,5,52,which explores the design of anytime algorithms for resource-bounded reasoning scenarios
+Artificial Intelligence,5,53,which applies latent semantic indexing to document retrieval using singular value decomposition
+Artificial Intelligence,5,54,which constructs belief networks with conditional probability tables for diagnostic reasoning
+Artificial Intelligence,5,55,which studies the impact of knowledge acquisition bottlenecks in expert system development
+Artificial Intelligence,5,56,which implements nearest-neighbor classifiers with distance metrics for instance-based learning
+Artificial Intelligence,5,57,which designs multi-strategy learning systems that combine explanation-based and inductive methods
+Artificial Intelligence,5,58,which applies linear discriminant analysis to feature projection in pattern classification
+Artificial Intelligence,5,59,which investigates the use of qualitative reasoning for modeling physical systems without precise numbers
+Artificial Intelligence,5,60,which develops intelligent user interfaces using direct manipulation and adaptive help systems
+Artificial Intelligence,5,61,which implements data mining algorithms for association rule discovery in transactional databases
+Artificial Intelligence,5,62,which explores the use of metaknowledge to control reasoning strategies in complex problem solvers
+Artificial Intelligence,5,63,which applies stochastic context-free grammars to syntactic parsing of ambiguous sentences
+Artificial Intelligence,5,64,which constructs intelligent information agents using wrapper and mediator architectures
+Artificial Intelligence,5,65,which studies the computational properties of abduction as a form of explanatory inference
+Artificial Intelligence,5,66,which implements spatial reasoning systems using region connection calculus for geographic domains
+Artificial Intelligence,5,67,which designs AI planning systems that handle partially observable environments through belief states
+Artificial Intelligence,5,68,which applies expectation-maximization algorithms to parameter estimation in mixture models
+Artificial Intelligence,5,69,which investigates the use of logic programming with negation as failure for default reasoning
+Artificial Intelligence,5,70,which develops real-time rule engines with conflict resolution strategies like salience ordering
+Artificial Intelligence,5,71,which implements ontology alignment techniques using lexical and structural similarity metrics
+Artificial Intelligence,5,72,which explores the use of swarm intelligence inspired by ant colony optimization for routing problems
+Artificial Intelligence,5,73,which applies Gaussian mixture models to density estimation in continuous feature spaces
+Artificial Intelligence,5,74,which constructs cognitive models of human problem solving using production system architectures
+Artificial Intelligence,5,75,which studies the role of attention mechanisms in selective information processing for AI agents
+Artificial Intelligence,5,76,which implements intelligent document classification using vector space models and cosine similarity
+Artificial Intelligence,5,77,which designs goal-driven architectures for autonomous agents operating in dynamic environments
+Artificial Intelligence,5,78,which applies Dempster’s rule of combination to fuse evidence from multiple uncertain sources
+Artificial Intelligence,5,79,which investigates the use of temporal difference learning in value function approximation
+Artificial Intelligence,5,80,which develops semantic web reasoning systems using RDF and early OWL-like description logics
+Artificial Intelligence,5,81,which implements feature extraction pipelines using Gabor filters for texture analysis in vision
+Artificial Intelligence,5,82,which explores the use of teleo-reactive agents for robust reactive planning in uncertain worlds
+Artificial Intelligence,5,83,which applies linear programming to solve Markov decision processes with large state spaces
+Artificial Intelligence,5,84,which constructs intelligent query interfaces using query-by-example and relevance feedback
+Artificial Intelligence,5,85,which studies the integration of commonsense knowledge bases like CYC into reasoning systems
+Artificial Intelligence,5,86,which implements collaborative filtering algorithms based on user-item rating matrices
+Artificial Intelligence,5,87,which designs AI systems with reflective architectures capable of self-monitoring and adaptation
+Artificial Intelligence,5,88,which applies the EM algorithm to learn parameters of hidden Markov models from unlabeled data
+Artificial Intelligence,5,89,which investigates the use of qualitative spatial reasoning for robot navigation and mapping
+Artificial Intelligence,5,90,which develops knowledge-based configuration systems using component compatibility rules
+Artificial Intelligence,5,91,which implements intelligent caching strategies using access pattern prediction in web agents
+Artificial Intelligence,5,92,which explores the use of model checking techniques for verifying properties of AI agent protocols
+Artificial Intelligence,5,93,which applies linear regression models to function approximation in supervised learning tasks
+Artificial Intelligence,5,94,which constructs plan execution monitors using event calculus for detecting deviations
+Artificial Intelligence,5,95,which studies the role of epistemic logic in modeling knowledge and belief in multi-agent systems
+Artificial Intelligence,5,96,which implements intelligent form-filling agents using template matching and field extraction rules
+Artificial Intelligence,5,97,which designs AI compilers that translate high-level planning languages into executable code
+Artificial Intelligence,5,98,which applies k-nearest neighbor methods with distance weighting to improve classification accuracy
+Artificial Intelligence,5,99,which investigates the use of subsumption architectures for layered reactive behaviors in autonomous agents

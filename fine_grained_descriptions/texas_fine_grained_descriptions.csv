@@ -1,0 +1,501 @@
+class_name,class_index,description_index,fine_grained_description
+Course,0,0,which contains the syllabus and schedule for CS 354: Computer Graphics taught in Fall 1996
+Course,0,1,which lists homework assignments and due dates for CS 336: Analysis of Programs from Spring 1997
+Course,0,2,which provides the course description and prerequisites for CS 395T: Topics in Programming Languages
+Course,0,3,which posts lecture notes in PostScript format for CS 370: Artificial Intelligence
+Course,0,4,which displays the announcement for a room change in CS 341: Automata Theory for the first lecture
+Course,0,5,which outlines grading policies and exam dates for CS 386L: Programming Languages in Fall 1998
+Course,0,6,which archives handouts and reading assignments for CS 378: Software Engineering from a previous semester
+Course,0,7,which gives the office hours and contact information for the instructor of CS 372: Operating Systems
+Course,0,8,which distributes programming project specifications for CS 354: Computer Graphics in Spring 1996
+Course,0,9,which lists the discussion section times and TA names for CS 336 during the Fall 1995 term
+Course,0,10,which contains the final exam review sheet for CS 370: Artificial Intelligence
+Course,0,11,"which serves as the home page for CS 395T and PHL 391, a cross-listed seminar on logic"
+Course,0,12,which details the late homework policy for CS 381K: Advanced Algorithms
+Course,0,13,which provides an updated schedule of lectures for CS 371M: Mobile Computing in Spring 1999
+Course,0,14,which is the course information page for CS 386D: Database Systems offered in Taylor Hall Room 2.126
+Course,0,15,which includes a link to the course mailing list archives for CS 341: Automata Theory
+Course,0,16,which presents the teaching assistant schedule and office hours for CS 354 at TAY 2.124
+Course,0,17,which contains sample midterm exams from previous offerings of CS 336
+Course,0,18,which explains the term project requirements for CS 378: Software Engineering in Fall 1997
+Course,0,19,which lists required textbooks and supplementary reading for CS 372: Operating Systems
+Course,0,20,which announces a guest lecture for CS 395T on advanced type systems in November 1996
+Course,0,21,which shows the classroom location map and campus directions for CS 370 in Taylor Hall
+Course,0,22,which posts weekly homework solutions for CS 341: Automata Theory after the due date
+Course,0,23,which provides the unique numbers and cross-listings for CS 336 in the Spring 1998 semester
+Course,0,24,which is the syllabus page for a CS 395T seminar on object-oriented databases
+Course,0,25,which contains instructions for submitting programming assignments in CS 354
+Course,0,26,which lists the instructor's office number in Taylor Hall and telephone extension for CS 372
+Course,0,27,which gives the lecture notes for CS 386L on lambda calculus and denotational semantics
+Course,0,28,which outlines the prerequisite structure and required background for CS 395T: Compiler Construction
+Course,0,29,which is a web directory of handouts for CS 370 covering search and knowledge representation
+Course,0,30,which posts dates for two take-home exams in CS 381K during Spring 1997
+Course,0,31,which shows the final project demonstration schedule for CS 378 in Fall 1996
+Course,0,32,which details the collaboration policy for CS 336 homework sets
+Course,0,33,which contains the reading list for CS 341: Introduction to Theory of Computation
+Course,0,34,which provides a downloadable PostScript version of the CS 354 course syllabus
+Course,0,35,which lists the office hours of all three teaching assistants for CS 370 in TAY 2.130
+Course,0,36,which is the homepage for CS 395T: Neural Networks with lecture topics and references
+Course,0,37,which announces that the CS 372 midterm has been moved to a different date
+Course,0,38,which gives the handout on Turing machines for CS 341 taught by Professor Novak
+Course,0,39,which contains the first homework assignment on program analysis for CS 336
+Course,0,40,which details the semester project milestones for CS 378: Object-Oriented Design
+Course,0,41,which is a password-protected area for CS 354 course handouts requiring a UT EID
+Course,0,42,which lists the final exam time and location for CS 370 in accordance with the registrar’s schedule
+Course,0,43,which contains the CS 395T seminar schedule with paper presentation assignments for students
+Course,0,44,which provides a local copy of the textbook errata and additional notes for CS 381K
+Course,0,45,which gives the lab assignment descriptions and setup instructions for CS 372 projects
+Course,0,46,which lists the course staff and their email aliases for CS 336 in Fall 1995
+Course,0,47,which is a page with links to all CS 386L lecture slides in HTML and PDF formats
+Course,0,48,which posts the announcement of a canceled lecture for CS 341 due to instructor travel
+Course,0,49,which contains a detailed syllabus for CS 371M: Wireless Networking Concepts in Spring 1998
+Course,0,50,which links to the official university academic calendar as it applies to CS 354 deadlines
+Course,0,51,which specifies the penalty for late submission of programming assignments in CS 378
+Course,0,52,which contains the TA's office location in Taylor Hall room 3.128 for CS 370 help sessions
+Course,0,53,which provides a sample solution for the second programming project in CS 336
+Course,0,54,which lists recommended background readings for the CS 395T course on formal methods
+Course,0,55,"which is the main course page for CS 386D with links to slides, assignments, and project info"
+Course,0,56,which details the exam re-grade procedure for CS 372: Operating Systems
+Course,0,57,which contains a downloadable tarball of starter code for CS 354 project 2
+Course,0,58,which announces the formation of study groups for CS 341 and lists interested students
+Course,0,59,which gives the complete course schedule with chapter references for CS 370
+Course,0,60,which is the web page for CS 395T: Advanced Artificial Intelligence in Fall 1997
+Course,0,61,which lists the recitation section numbers and meeting places for CS 336
+Course,0,62,which provides a link to the department’s computing resources page for CS 372 students
+Course,0,63,which contains the instructor’s biography and research interests for CS 395T
+Course,0,64,which posts a correction to a problem in homework 3 for CS 354: Computer Graphics
+Course,0,65,which gives the grading breakdown for CS 386L including participation and mini-projects
+Course,0,66,which contains the electronic submission guidelines for CS 378 assignments
+Course,0,67,which is the archived page for CS 370 from Spring 1996 with old handouts and solutions
+Course,0,68,which details the use of the Lisp machine lab for CS 395T projects
+Course,0,69,which announces the review session before the final exam for CS 372 in TAY 2.108
+Course,0,70,which provides a map of Taylor Hall showing room numbering for CS 341 students
+Course,0,71,which lists the TA e-mail addresses and their responsibility for CS 336 discussion sections
+Course,0,72,which contains the hypertext syllabus with links to lecture summaries for CS 354
+Course,0,73,which gives a description of the course project for CS 370: implementing a theorem prover
+Course,0,74,which includes a FAQ page addressing common questions about CS 395T prerequisites
+Course,0,75,which details the honor code expectations specific to CS 378 programming assignments
+Course,0,76,which provides a list of past project topics for CS 381K to help in choosing a paper
+Course,0,77,which announces the availability of printed course packets at the Union for CS 341
+Course,0,78,which contains the mid-semester course evaluation feedback for CS 336 in Fall 1996
+Course,0,79,which links to the anonymous FTP site where CS 372 handouts are archived
+Course,0,80,which gives an overview of the CS 386L course and its relationship to the compiler project
+Course,0,81,which posts the weekly reading responses required for CS 395T seminar participants
+Course,0,82,which details the instruction schedule and lab assignments for CS 371M's wireless module
+Course,0,83,which contains the office hours calendar view for the entire CS 370 staff
+Course,0,84,which is a page where CS 354 students can sign up for oral presentation slots
+Course,0,85,which gives the final exam topics list and suggested review problems for CS 341
+Course,0,86,which provides the course introduction slides for the first day of CS 378
+Course,0,87,which announces a make-up lecture for CS 336 to cover missed material on pointers
+Course,0,88,which contains a downloadable guide to the Sun workstations in the Taylor Hall lab for CS 372
+Course,0,89,which lists the CS 395T course objectives and learning outcomes for graduate students
+Course,0,90,which specifies the required software and compilers for CS 386L programming tasks
+Course,0,91,which includes a form for CS 370 students to request accommodation for disabilities
+Course,0,92,which displays the semester project grading rubric for CS 354: Computer Graphics
+Course,0,93,which contains a notice that CS 341 final exam will be held in a different building
+Course,0,94,which links to the online discussion board for technical questions in CS 378
+Course,0,95,which gives the lecture notes set for CS 381K on approximation algorithms in Spring 1999
+Course,0,96,which shows a timeline of due dates for all CS 336 assignments in a single calendar
+Course,0,97,which contains the handout on context-free grammars for CS 341 with practice problems
+Course,0,98,which provides the login instructions for the course-specific Unix accounts in CS 372
+Course,0,99,which lists the student presentation schedule for CS 395T: Readings in Database Systems
+Project,1,0,"which outlines the UT Artificial Intelligence Laboratory's mission, faculty leads, graduate student members, and recent knowledge representation publications"
+Project,1,1,"which describes the Cilk parallel programming language project at UT Austin, including its runtime system design, software downloads, and technical reports"
+Project,1,2,"which presents the UT Database Research Group's homepage with research themes, member profiles, and a bibliography of data mining papers"
+Project,1,3,"which details the UT Computer Vision and Robotics Lab, listing affiliated faculty, current projects in image analysis, and robotics demos"
+Project,1,4,"which summarizes the Neural Networks and Machine Learning Group at UT Austin, featuring group members, research on connectionist models, and downloadable software"
+Project,1,5,"which serves as the project page for the UT Natural Language Processing Laboratory, with project descriptions, group members, and links to annotated corpora"
+Project,1,6,"which covers the UT High-Performance Computing Project, outlining parallel algorithm research, technical goals, and system prototypes"
+Project,1,7,"which describes the Formal Methods and Automated Reasoning Group at UT Austin, including logics tools, group member pages, and publication lists"
+Project,1,8,"which provides an overview of the UT Graphics and Visualization Lab, showing research in volume rendering, team members, and demo videos"
+Project,1,9,"which details the UT Algebraic and Symbolic Computation Group, listing faculty, graduate researchers, and symbolic algebra system documentation"
+Project,1,10,"which features the UT Programming Languages and Compilers Group with research on program analysis, member contact information, and technical report abstracts"
+Project,1,11,"which outlines the UT Operating Systems and Distributed Systems Project, presenting current OS prototypes, group members, and download links"
+Project,1,12,"which introduces the UT Robotics and Intelligent Machines Lab, describing research objectives, members, and robot control system pages"
+Project,1,13,"which documents the UT Computer Architecture Research Group, listing processor design projects, affiliated faculty, and technical report archives"
+Project,1,14,"which presents the UT Software Engineering Consortium homepage with cooperative project descriptions, industrial partners, and faculty directories"
+Project,1,15,"which describes the UT Human-Computer Interaction Lab, featuring usability study methods, group member profiles, and interactive demo software"
+Project,1,16,"which details the UT Knowledge Systems Group, highlighting semantic web research precursors, members, and publication references"
+Project,1,17,"which presents the UT Applied Logic and Automated Reasoning Project, providing inference engine software, research goals, and team pages"
+Project,1,18,"which serves as the info page for the UT Speech and Signal Processing Lab, outlining speech recognition systems, members, and technical notes"
+Project,1,19,"which covers the UT Data Mining and Knowledge Discovery Group, with project summaries, group member directories, and conference paper lists"
+Project,1,20,"which describes the UT Intelligent Agents Research Project, detailing multiagent simulation platforms, participants, and related theses"
+Project,1,21,"which outlines the UT Computational Linguistics Laboratory, featuring parsing software, affiliated faculty, and corpus resource links"
+Project,1,22,"which presents the UT Machine Learning and Optimization Group, highlighting learning algorithm implementations, membership, and reports"
+Project,1,23,"which describes the UT Distributed and Grid Computing Project, listing middleware system details, group members, and technical paper downloads"
+Project,1,24,"which details the UT Parallel and Distributed Systems Lab, showing group members, research on message passing, and software repository links"
+Project,1,25,"which covers the UT Scientific Computing and Numerical Analysis Group, presenting solver libraries, research directions, and publication citations"
+Project,1,26,"which features the UT Computer-Aided Design for VLSI Research Group with project descriptions, student thesis titles, and tool downloads"
+Project,1,27,"which outlines the UT Network and Protocol Research Lab, listing network simulation projects, member profiles, and technical memo archives"
+Project,1,28,"which describes the UT Bioinformatics and Computational Biology Project, offering gene analysis software, members, and publication listings"
+Project,1,29,"which introduces the UT Computer Security and Cryptography Group, showing encryption protocol research, group rosters, and reference papers"
+Project,1,30,"which presents the UT Real-Time Systems Lab, detailing scheduling theory projects, affiliated students, and technical document links"
+Project,1,31,"which describes the UT Multimedia and Internet Research Group, covering video streaming prototypes, member lists, and online demos"
+Project,1,32,"which serves as the homepage for the UT Cognitive Science and AI Project, with research themes, participant listings, and publication archives"
+Project,1,33,"which details the UT Reliability and Fault-Tolerant Computing Lab, presenting checkpointing software, research objectives, and group members"
+Project,1,34,"which covers the UT Autonomous Vehicle Project, showcasing robot navigation systems, student team pages, and video demonstrations"
+Project,1,35,"which outlines the UT Computer and Network Services Project, describing infrastructure monitoring software, development team, and system docs"
+Project,1,36,"which features the UT Software Testing and Verification Group with verification tool pages, member contacts, and experiment data sets"
+Project,1,37,"which describes the UT Machine Perception and Sensory Systems Lab, listing vision sensor projects, members, and conference papers"
+Project,1,38,"which presents the UT Pattern Recognition and Image Processing Group with research themes, software tools, and group member info"
+Project,1,39,"which details the UT Natural Computation and Evolutionary Systems Project, showcasing genetic algorithm software, team members, and bibliographies"
+Project,1,40,"which outlines the UT Embedded Systems Research Group, presenting hardware-software co-design projects, members, and technical records"
+Project,1,41,"which describes the UT Information Retrieval and Text Mining Lab, featuring search engine prototypes, student rosters, and recent publications"
+Project,1,42,"which covers the UT Data Engineering and Web Technologies Project, listing XML data management systems, project participants, and manuscript links"
+Project,1,43,"which introduces the UT Cognitive Robotics and Artificial Life Lab, describing simulation environments, member pages, and system downloads"
+Project,1,44,"which details the UT High-Assurance Languages and Systems Project, showing formal methods tools, faculty and student directories, and papers"
+Project,1,45,"which presents the UT Virtual Environments and Visualization Project, with immersive CAVE demos, group listing, and publication abstracts"
+Project,1,46,"which describes the UT Performance Evaluation and Modeling Lab, outlining benchmark suites, research team, and technical note indices"
+Project,1,47,"which outlines the UT Scientific Data Management Project, showing storage system architecture, project members, and demonstration screenshots"
+Project,1,48,"which covers the UT Automated Software Engineering Project, presenting code generation tools, team members, and repository access"
+Project,1,49,"which details the UT Computational Media and Design Group, featuring interactive narrative research, team pages, and demo videos"
+Project,1,50,"which presents the UT Semantic Computing and Knowledge Management Project, with ontology building environments, members, and papers"
+Project,1,51,"which describes the UT Large-Scale Network Simulation Lab, offering simulation software, group roster, and technical memo collection"
+Project,1,52,"which outlines the UT Parallel Programming Environments Project, featuring debugging tool downloads, participant info, and user guides"
+Project,1,53,"which introduces the UT Assistive Technologies Lab, detailing adaptive interface research, team members, and prototype descriptions"
+Project,1,54,"which details the UT Automated Planning and Scheduling Group, showing planner software, research associates, and publication lists"
+Project,1,55,"which serves as the UT Computer Graphics Geometry Group page, with mesh processing system demos, group members, and preprint archives"
+Project,1,56,"which describes the UT Digital Libraries Research Group, outlining metadata tools, project participants, and linked technical deliverables"
+Project,1,57,"which presents the UT High-Speed Networking Lab, listing optical network testbeds, team members, and research result summaries"
+Project,1,58,"which covers the UT Design Automation and Test Group, showing test generation software, affiliated students, and conference publication links"
+Project,1,59,"which outlines the UT Intelligent Tutoring and Learning Systems Project, with ITS software, member backgrounds, and evaluation reports"
+Project,1,60,"which details the UT Computational Perception and Action Lab, presenting sensorimotor learning systems, member directories, and demo archives"
+Project,1,61,"which describes the UT Reconfigurable Computing Research Project, featuring FPGA system designs, group members, and benchmark data"
+Project,1,62,"which features the UT Serverless and Distributed OS Project, outlining OS-kit downloads, development team, and documentation"
+Project,1,63,"which presents the UT Digital Forensics and Incident Response Group, showing analysis tools, participants, and case study papers"
+Project,1,64,"which details the UT Syntactic and Semantic Language Processing Project, with parser generators, researchers, and compiled output corpora"
+Project,1,65,"which outlines the UT Cooperative Robotics and Swarm Systems Lab, describing robot coordination software, member pages, and technical updates"
+Project,1,66,"which describes the UT Machine Reasoning and Knowledge Bases Project, featuring knowledge base browsers, group members, and thesis links"
+Project,1,67,"which covers the UT Physics-Based Animation and Simulation Group, listing cloth dynamics code, team member pages, and video clips"
+Project,1,68,"which introduces the UT Reactive Systems and Hybrid Automata Lab, showing verification toolchains, project roster, and paper collections"
+Project,1,69,"which details the UT Mobile and Pervasive Computing Project, presenting PDA prototypes, student profiles, and project documentation"
+Project,1,70,"which presents the UT Formal Specification and Synthesis Group, with model checker software, group members, and bibliographic references"
+Project,1,71,"which describes the UT Computer Music and Audio Processing Lab, outlining sonification projects, members, and sound demos"
+Project,1,72,"which outlines the UT Probabilistic Models and Graphical Models Project, listing inference engine libraries, team members, and research papers"
+Project,1,73,"which serves as the UT Eye and Body Tracking Research Lab page, with tracking system descriptions, member directories, and experiment logs"
+Project,1,74,"which covers the UT Information Visualization and Analytics Project, showing visualization tool snapshots, team members, and published articles"
+Project,1,75,"which details the UT Automated Deduction and Theorem Proving Lab, presenting prover system releases, participants, and proof logs"
+Project,1,76,"which describes the UT Trustworthy Systems and Verification Group, with program analysis frameworks, affiliated researchers, and reports"
+Project,1,77,"which presents the UT Context-Aware Computing Environment Project, describing sensor infrastructure, project personnel, and software archives"
+Project,1,78,"which details the UT Intelligent User Interfaces Project, featuring interface agent demos, member listing, and cognitive model papers"
+Project,1,79,"which outlines the UT Digital Signal Processing Systems Group, offering filter design tools, research staff, and technical report indices"
+Project,1,80,"which describes the UT Knowledge Discovery from Databases Project, showing KDD toolkits, team members, and publication harvests"
+Project,1,81,"which presents the UT Exascale Computing and Runtime Systems Project, detailing resource manager designs, group members, and benchmark results"
+Project,1,82,"which introduces the UT Genetic Programming and Evolutionary Design Lab, listing evolved circuit software, participants, and publications"
+Project,1,83,"which details the UT Intelligent Multi-Agent Systems Lab, with agent negotiation platforms, member affiliations, and tech memo pages"
+Project,1,84,"which covers the UT Active and Real-Time Database Project, showing transaction processing prototypes, team members, and documentation"
+Project,1,85,"which outlines the UT Transparent Computing and Handheld Systems Project, presenting OS porting details, students, and demonstration schedules"
+Project,1,86,"which describes the UT Computational Proteomics and Sequencing Group, featuring protein analysis tools, members, and genomic data links"
+Project,1,87,"which serves as the UT Tele-Immersion and Video Collaboration Project page, with streaming architecture descriptions, team members, and live demos"
+Project,1,88,"which details the UT Automated Software Configurator Project, listing configuration management software, development team, and user manuals"
+Project,1,89,"which presents the UT Autonomous Unmanned Aerial Systems Lab, showing flight control research, student profiles, and system diagrams"
+Project,1,90,"which describes the UT Reasoning with Uncertainty Group, featuring Bayesian network software, team members, and workshop proceedings"
+Project,1,91,"which outlines the UT Computer Systems for Big Data Project, with storage system designs, research associates, and performance evaluation datasets"
+Project,1,92,"which details the UT Multimodal Interface and Dialogue Systems Lab, presenting spoken dialogue managers, participants, and annotated logs"
+Project,1,93,"which presents the UT Software Performance Engineering Lab, with application profiling tools, group member list, and case study reports"
+Project,1,94,"which describes the UT Formal Design of Embedded Systems Group, featuring co-verification frameworks, project participants, and published specifications"
+Project,1,95,"which covers the UT Distributed Sensor Networks and IoT Project, showing node deployment algorithms, team members, and simulation screen captures"
+Project,1,96,"which introduces the UT Computational Cognitive Modeling Lab, describing cognitive architectures, group pages, and model execution traces"
+Project,1,97,which represents a fine-grained characteristic (98) within the Project category.
+Project,1,98,which represents a fine-grained characteristic (99) within the Project category.
+Project,1,99,which represents a fine-grained characteristic (100) within the Project category.
+Faculty,2,0,which lists the research interests and selected publications of a UT Austin computer science professor
+Faculty,2,1,which provides the curriculum vitae and professional background of a faculty member in the Department of Computer Sciences
+Faculty,2,2,"which contains the office location in Taylor Hall, phone number, and email address for a UT CS faculty member"
+Faculty,2,3,which describes the research projects and grant funding of a professor at The University of Texas at Austin
+Faculty,2,4,"which highlights the honors, awards, and fellowships received by a computer sciences researcher at UT Austin"
+Faculty,2,5,which outlines the graduate advising activities and current Ph.D. students of a UT Austin CS faculty member
+Faculty,2,6,which presents a faculty member's teaching philosophy and list of courses taught in the Department of Computer Sciences
+Faculty,2,7,which is the personal homepage of a senior professor in the UT Austin computer sciences department featuring a biography and photo
+Faculty,2,8,"which catalogs the journal articles, conference papers, and technical reports authored by a UT Austin CS researcher"
+Faculty,2,9,"which details the research group led by a UT Austin CS professor, including lab personnel and facilities"
+Faculty,2,10,which provides a visiting scholar's contact details and research collaboration interests at UT Austin Department of Computer Sciences
+Faculty,2,11,which contains the academic profile of an assistant professor in the UT CS department with links to recent publications
+Faculty,2,12,which features a downloadable PostScript version of a faculty member's curriculum vitae from the late 1990s
+Faculty,2,13,which includes the research interests in parallel computing and distributed systems of a UT Austin CS professor stationed in Taylor Hall
+Faculty,2,14,which describes a professor's involvement in editorial boards and conference program committees in computer science
+Faculty,2,15,which lists the undergraduate and graduate courses taught by a UT CS lecturer in the spring and fall semesters
+Faculty,2,16,"which provides the mailing address: Department of Computer Sciences, Taylor Hall, The University of Texas at Austin, Austin, TX 78712 for a faculty member"
+Faculty,2,17,which showcases the research portfolio and ongoing investigations in artificial intelligence of a UT Austin CS professor
+Faculty,2,18,"which presents the academic service and administrative roles of a faculty member, including departmental committee work"
+Faculty,2,19,which contains an annotated bibliography of publications and working papers by a UT CS research scientist
+Faculty,2,20,which serves as the faculty information page for a professor emeritus in computer sciences at UT Austin
+Faculty,2,21,which highlights the research interests in computational linguistics and natural language processing of a UT CS department member
+Faculty,2,22,"which offers office hours, a campus phone number, and a Taylor Hall room location for a UT Austin computer science instructor"
+Faculty,2,23,which inventories grants received from NSF and other agencies by a University of Texas computer sciences professor
+Faculty,2,24,which details the Ph.D. dissertation supervision record and placement of doctoral students for a UT CS faculty adviser
+Faculty,2,25,"which is the web presence of a UT Austin CS associate professor, including a short biography and research statement"
+Faculty,2,26,which includes a list of invited talks and keynote addresses given by a faculty member in the Department of Computer Sciences
+Faculty,2,27,which describes the research thrusts in computer graphics and visualization of a UT Austin CS professor's laboratory
+Faculty,2,28,"which provides the full professional contact information, including fax number, of a UT CS department chair"
+Faculty,2,29,which features a faculty member's teaching evaluations and sample syllabi for upper-division computer science courses
+Faculty,2,30,which lists the patents and software developed by a UT Austin computer sciences researcher
+Faculty,2,31,which outlines the theoretical computer science research interests and collaborative projects of a professor at UT Austin
+Faculty,2,32,which contains the office location in TAY 4.xxx and a campus mailing code for a UT CS faculty member
+Faculty,2,33,which presents the participation in multidisciplinary research centers and institutes by a UT Austin CS professor
+Faculty,2,34,"which is the home page of a lecturer in the UT computer sciences department, focusing on introductory programming courses"
+Faculty,2,35,which highlights the research and development of parallel architecture tools by a UT Austin CS faculty member and his team
+Faculty,2,36,which provides a complete list of publications sorted by year for a computer science professor at The University of Texas
+Faculty,2,37,which details the academic background and degrees earned by a faculty member in the UT Austin Department of Computer Sciences
+Faculty,2,38,which describes the sponsored project activities and industrial collaborations of a UT Austin CS research professor
+Faculty,2,39,"which serves as a directory entry for a visiting assistant professor, including research interests and term of appointment"
+Faculty,2,40,"which offers a detailed CV with sections on teaching experience, research grants, and public service for a UT CS faculty member"
+Faculty,2,41,which catalogs the books and book chapters authored or edited by a UT Austin computer sciences professor
+Faculty,2,42,which contains information on graduate seminars and reading groups organized by a UT Austin CS faculty adviser
+Faculty,2,43,which features the research on formal methods and software verification conducted by a UT CS department researcher
+Faculty,2,44,which includes a photograph and a welcome message from the professor on a personal website hosted by UT CS
+Faculty,2,45,which lists the current postdoctoral researchers and graduate research assistants supervised by a UT Austin CS faculty member
+Faculty,2,46,which presents the research interests in computer networks and security of a professor in the UT Austin CS department
+Faculty,2,47,which provides the departmental address and phone number for a professor who also holds a joint appointment in electrical engineering
+Faculty,2,48,which describes a faculty member's undergraduate research mentoring program and student projects
+Faculty,2,49,which showcases the ongoing work on operating systems and real-time computing by a UT CS associate professor
+Faculty,2,50,which includes a bibliography of technical memoranda and department reports from a UT Austin computer sciences faculty
+Faculty,2,51,which is the faculty homepage of a visiting scientist with a UT CS office in Taylor Hall and research summary
+Faculty,2,52,which details the research contributions to machine learning and data mining by a UT Austin CS professor
+Faculty,2,53,"which lists the current and past course numbers (e.g., CS 372, CS 395T) taught by the faculty member"
+Faculty,2,54,which provides the telephone and fax numbers with 512 area code for a computer sciences professor at UT Austin
+Faculty,2,55,which highlights the involvement in professional societies such as ACM and IEEE by a UT CS department faculty member
+Faculty,2,56,which outlines the research on software engineering and programming environments led by a UT Austin CS professor
+Faculty,2,57,which contains the scheduled office hours and an email alias to reach a UT CS faculty member during the semester
+Faculty,2,58,which features a comprehensive publications page with download links to PostScript and PDF copies for a UT CS researcher
+Faculty,2,59,which describes the faculty member's responsibilities as director of the UT Austin computer science honors program
+Faculty,2,60,which presents a biography emphasizing academic career milestones of a distinguished chair in computer sciences
+Faculty,2,61,"which lists the grants for which the professor serves as principal investigator, along with project descriptions"
+Faculty,2,62,which provides a map and directions to the faculty member's office in Taylor Hall on the UT Austin campus
+Faculty,2,63,which details the research on human-computer interaction and user interface design by a UT CS faculty member
+Faculty,2,64,which offers access to the professor's course materials for graduate-level computer architecture
+Faculty,2,65,which includes the faculty member's teaching load and advising load for the current academic year
+Faculty,2,66,which is the homepage of a UT Austin CS research scientist focused on scientific computing and high-performance math libraries
+Faculty,2,67,which features the research statement and future plans of an assistant professor in the Department of Computer Sciences
+Faculty,2,68,which lists the colloquium series and invited speakers organized by the faculty member on behalf of the department
+Faculty,2,69,which describes the research on embedded systems and VLSI design automation by a UT Austin CS professor
+Faculty,2,70,which provides a contact form and email link for a UT CS lecturer handling large undergraduate sections
+Faculty,2,71,which catalogs the dissertations and thesis committees chaired by a senior UT Austin computer sciences professor
+Faculty,2,72,which highlights the international collaborations and visiting scholar exchanges of a UT CS faculty member
+Faculty,2,73,which provides the research group's URL alongside the professor's personal homepage in the UT Austin CS domain
+Faculty,2,74,which includes a list of current advisees with their research topics and expected graduation dates
+Faculty,2,75,which outlines the research interests in program analysis and compiler construction of a UT CS department professor
+Faculty,2,76,which presents the academic biography of a distinguished teaching professor in the UT Austin computer sciences department
+Faculty,2,77,which details the hardware and software resources available in the professor's laboratory in Taylor Hall
+Faculty,2,78,which serves as a faculty information sheet for prospective graduate students interested in specific research areas
+Faculty,2,79,which includes a record of the professor's previous industrial experience before joining UT Austin CS
+Faculty,2,80,which describes the research on robotics and autonomous systems led by a faculty member in the UT CS department
+Faculty,2,81,which provides the biographical sketch used in grant proposals for a UT Austin computer sciences professor
+Faculty,2,82,which lists the professional talks and tutorials delivered at international conferences by a UT CS researcher
+Faculty,2,83,which features a page describing the advising philosophy and expectations for graduate students under the professor
+Faculty,2,84,which offers the professor's schedule of travel and availability for meetings during the semester
+Faculty,2,85,which describes the collaborative research with other UT departments and external institutions by a CS faculty member
+Faculty,2,86,which contains the URL for the faculty member's collection of course syllabi and reading lists from past semesters
+Faculty,2,87,which highlights the awards for excellence in teaching received by a UT Austin CS instructor
+Faculty,2,88,which summarizes the research contributions to computer vision and image processing by a UT CS professor
+Faculty,2,89,which provides the departmental mailing address and phone for a professor who is the graduate advisor for the CS program
+Faculty,2,90,which includes an in-depth curriculum vitae enumerating all conference activities and journal editorships for a UT Austin CS faculty
+Faculty,2,91,which presents the research on logic programming and knowledge representation by a UT CS researcher
+Faculty,2,92,which details the office location in TAY 2.xxx and the best times to contact the professor by phone
+Faculty,2,93,which is the personal web site of a UT CS faculty member featuring links to his published software and data sets
+Faculty,2,94,which highlights the professor's role as director of the computer sciences computation center at UT Austin
+Faculty,2,95,which contains a list of invited lectures delivered at other universities and research labs by a UT CS professor
+Faculty,2,96,which outlines the interdisciplinary research at the intersection of computer science and biology by a UT Austin faculty member
+Faculty,2,97,"which provides the full name, title, and departmental affiliation for a UT CS faculty member with a Taylor Hall office"
+Faculty,2,98,"which catalogs the academic honors, such as NSF CAREER award, of an assistant professor in the UT CS department"
+Faculty,2,99,which describes the teaching and research mission of a UT Austin CS professor and includes contact information
+Student,3,0,"which presents a Ph.D. candidate's research interests in machine learning, advisor, and email address at the UT Austin CS department."
+Student,3,1,"which contains a graduate student’s online resume, list of publications, and office location in Taylor Hall, Austin, TX 78712."
+Student,3,2,"which serves as a personal academic homepage for a UT Austin CS doctoral student, with education background, research topics, and contact details."
+Student,3,3,"which provides a master's student's CV, teaching assistant duties, and advisor's name within the Department of Computer Sciences at UT Austin."
+Student,3,4,"which describes a Ph.D. candidate's research on distributed systems, including a link to a PostScript resume and a photo in TAY 2.124."
+Student,3,5,"which features a senior undergraduate student’s academic interests, completed CS courses, and personal email hosted on the UT CS web server."
+Student,3,6,"which includes a graduate researcher's biography, current research in computer vision, and advisor contact at Taylor Hall, Austin TX."
+Student,3,7,"which is the web page of a UT Austin CS Ph.D. student highlighting dissertation work, educational history, and conference papers."
+Student,3,8,"which outlines a computer science graduate student's thesis topic, publications, and office hours in TAY 3.108, with Austin, TX 78712 address."
+Student,3,9,"which contains a doctoral candidate’s academic portfolio, including funded research projects and a downloadable curriculum vitae from the UT CS department."
+Student,3,10,"which presents a personal homepage of a UT Austin CS M.S. student, with links to class projects, research interests in AI, and email contact."
+Student,3,11,"which offers a Ph.D. student's research statement, previous degrees from other universities, and an Austin-based phone number."
+Student,3,12,"which displays a graduate student's teaching experience, research in natural language processing, and a picture outside Taylor Hall."
+Student,3,13,"which is a UT Computer Sciences student's homepage listing advisor, current research on database systems, and a resume in LaTeX format."
+Student,3,14,"which provides the educational background, honors, and research topic of a Ph.D. candidate in theoretical computer science at UT Austin."
+Student,3,15,"which contains a CS graduate student's personal page with a short bio, research interests in robotics, and an e-mail link to their UT account."
+Student,3,16,"which details a doctoral student's research on parallel computing, along with links to technical reports and a Taylor Hall mailbox number."
+Student,3,17,"which serves as an undergraduate student’s academic web presence, showing completed upper-division CS courses and a link to their resume."
+Student,3,18,"which features a Ph.D. candidate’s personal site at UT Austin CS, including conference publications, advisor info, and a research group affiliation."
+Student,3,19,"which shows a graduate student's academic profile with B.S. from UT Austin, research in graphics, and contact information at TAY 2.208."
+Student,3,20,"which is a personal homepage for a UT Austin CS Ph.D. student, featuring a downloadable CV, research areas in security, and personal hobbies."
+Student,3,21,"which includes a master's student’s research summary on human-computer interaction, academic lineage, and email within the UT CS department."
+Student,3,22,"which presents a CS undergraduate’s educational journey, technical skills, and a link to a senior design project from the Department of Computer Sciences."
+Student,3,23,"which provides a Ph.D. student's personal academic page with advisor name, research in formal methods, and a list of UT Austin CS courses taken."
+Student,3,24,"which contains a graduate researcher's home on the web, with a PostScript resume, research description in algorithms, and a Taylor Hall room number."
+Student,3,25,"which highlights a doctoral student's published papers, dissertation abstract, and contact details at the University of Texas at Austin CS department."
+Student,3,26,"which is a student-oriented page from UT Austin CS featuring a curriculum vitae, email address, and a brief research interest in operating systems."
+Student,3,27,"which presents a computer sciences graduate student's current advisor, education history from a foreign institution, and an Austin TX 78712 postal address."
+Student,3,28,"which displays a master’s thesis student’s homepage, including research topic in programming languages, a photo, and links to reading lists."
+Student,3,29,"which serves as a UT Austin CS Ph.D. candidate’s academic profile with publication links, work experience as a research assistant, and office in Taylor Hall."
+Student,3,30,"which contains a personal homepage of a graduate student in computer sciences, listing academic background, research in data mining, and contact email."
+Student,3,31,"which details a doctoral student's education, advisor’s guidance, and research on networking, accompanied by a phone number in the 512 area code."
+Student,3,32,"which offers a UT Austin CS undergraduate’s personal web page with course highlights, a resume, and a mention of their mentor in the department."
+Student,3,33,"which features a Ph.D. candidate’s online CV, research statement on bioinformatics, and an office location inside Taylor Hall, UT Austin."
+Student,3,34,"which is the academic homepage of a computer science graduate student, including advisor information, research interest in software engineering, and email."
+Student,3,35,"which showcases a UT CS master’s student’s research on neural networks, with links to a conference paper, resume, and a TAY building room."
+Student,3,36,"which provides a doctoral candidate’s research overview in cryptography, list of TA assignments, and personal contact page at The University of Texas at Austin."
+Student,3,37,"which contains a student’s academic homepage from UT Austin CS, with an education timeline, advisor’s webpage link, and a downloadable resume."
+Student,3,38,"which presents a personal page of a Ph.D. student, highlighting research in computer architecture, a list of publications, and an email to reach them."
+Student,3,39,"which describes a UT Computer Sciences undergraduate’s interests, projects, and contact phone in Austin, TX, styled as a simple 1990s homepage."
+Student,3,40,"which includes a graduate researcher’s personal bio, research area in artificial intelligence, and a link to their advisor’s homepage at UT CS."
+Student,3,41,"which features a Ph.D. candidate’s page with dissertation progress, previous M.S. degree details, and a Taylor Hall office phone extension."
+Student,3,42,"which serves as a web presence for a UT Austin CS master’s student, with research topic in distributed databases, resume, and advisor contact."
+Student,3,43,"which provides a CS graduate student’s educational background, a list of current research papers, and email signature with Austin TX 78712."
+Student,3,44,"which is a UT Austin Department of Computer Sciences student page showing a doctoral candidate’s advisor, research in robotics, and personal photo."
+Student,3,45,"which contains a computer sciences student’s resume, research interests in compiler design, and a link to a TA schedule for a CS course."
+Student,3,46,"which presents a Ph.D. student’s homepage with advisor details, research on wireless networks, and academic email address ending in utexas.edu."
+Student,3,47,"which details a master’s student’s thesis work in human language technology, academic background, and a link to their CV in plain text."
+Student,3,48,"which offers a personal homepage of a UT Austin CS graduate student, with research statement on symbolic computation, and contact information at Taylor Hall."
+Student,3,49,"which highlights a doctoral candidate’s research group affiliation, publication list, and a short biography mentioning their undergraduate institution."
+Student,3,50,"which is the academic web page of a CS undergraduate including a resume, list of relevant courses, and a description of a research internship."
+Student,3,51,"which displays a UT Computer Sciences Ph.D. candidate’s curriculum vitae, advisor name, and research focus on embedded systems."
+Student,3,52,"which contains a graduate student’s homepage with a research abstract, link to a PDF resume, and office hours at TAY 4.144."
+Student,3,53,"which serves as a personal page for a doctoral student, featuring educational history, advisor, and research on computer vision with a UT Austin email."
+Student,3,54,"which presents a master’s candidate’s research on knowledge representation, a list of departmental talks attended, and Taylor Hall coordinates."
+Student,3,55,"which is a UT Austin CS student homepage showing a resume, research in operating systems, and a mailing address in Austin, TX 78712."
+Student,3,56,"which includes a Ph.D. student’s research interests in grid computing, educational background from UT Austin, and a link to a personal blog from the 90s."
+Student,3,57,"which details a CS graduate student’s academic credentials, advisor’s direction, and research topic in computer graphics with links to rendered images."
+Student,3,58,"which offers an undergraduate student’s academic page listing CS electives, a resume, and an email link to student@cs.utexas.edu."
+Student,3,59,"which presents a doctoral student’s site with research in machine learning, a photo of the student at Taylor Hall, and a downloadable CV from 1998."
+Student,3,60,"which is a personal homepage of a UT Austin CS master’s student, including a resume, research on network security, and office phone in TAY."
+Student,3,61,"which features a Ph.D. candidate’s webpage with dissertation topic, advisor’s profile link, and a list of completed graduate courses in CS."
+Student,3,62,"which contains a graduate researcher’s educational background, research on parallel algorithms, and contact information with a Taylor Hall room and phone."
+Student,3,63,"which serves as an academic homepage for a UT CS doctoral student, providing a CV, email, and a brief research summary on software testing."
+Student,3,64,"which highlights a computer sciences student's personal interests, academic journey, and research project on multimedia systems, plus a resume link."
+Student,3,65,"which presents a Ph.D. student’s resume, research interest in fault-tolerant computing, and details of their B.S. from a Texas university."
+Student,3,66,"which provides a UT Austin CS master’s student’s homepage with thesis progress, advisor info, and a link to a paper presented at a conference."
+Student,3,67,"which contains a Ph.D. candidate’s personal page featuring research on computational biology, a downloadable PostScript CV, and a TAY mailbox."
+Student,3,68,"which details a graduate student’s education, research in programming language semantics, and an advisor’s email for reference."
+Student,3,69,"which is a student homepage in UT CS showing an undergraduate’s resume, CS 395 topic interests, and a link to a personal project in assembly."
+Student,3,70,"which offers a doctoral student’s academic site with research on computer networks, a list of publications in IEEE journals, and office in Taylor Hall."
+Student,3,71,"which presents a master’s student’s page including research interests in AI planning, coursework taken, and a contact page with Austin, TX address."
+Student,3,72,"which features a CS Ph.D. candidate’s research in reconfigurable computing, a resume with TA experiences, and an office at TAY 2.124."
+Student,3,73,"which contains a UT Austin computer sciences graduate student’s homepage with advisor, education history from India, and research topic in databases."
+Student,3,74,"which describes a Ph.D. student’s personal page, with research on speech recognition, a link to a technical report, and email at cs.utexas.edu."
+Student,3,75,"which is a simple student page with a resume, list of current classes for Spring 1997, and a mention of the Department of Computer Sciences at UT."
+Student,3,76,"which provides an undergraduate’s academic profile, including a research assistant role, resume, and an Austin TX phone number."
+Student,3,77,"which details a Ph.D. candidate’s research in formal verification, list of degrees, and contact at Taylor Hall with a campus mail code."
+Student,3,78,"which presents a CS graduate student’s homepage featuring research interests in high-performance computing, advisor, and a downloadable resume in PDF."
+Student,3,79,"which offers a student-oriented page at UT Austin CS with a biography, research on cognitive science, and a link to a CV from 1999."
+Student,3,80,"which is a master’s student’s personal academic page listing education, research on database performance, and an email hyperlink to contact them."
+Student,3,81,"which contains a doctoral student’s website showcasing a dissertation outline, previous M.S. work, and UT CS department office in Taylor Hall."
+Student,3,82,"which highlights a Ph.D. candidate’s academic interests, list of invited talks, and a resume with UT Austin, Austin TX 78712 footer."
+Student,3,83,"which shows a UT Computer Sciences student’s personal homepage, including education summary, research in graphics, and a picture with a Taylor Hall sign."
+Student,3,84,"which presents a graduate student’s research on real-time systems, a CV with references, and an office phone number in the TAY building."
+Student,3,85,"which includes a CS Ph.D. student’s academic homepage with research interests in information retrieval, publications, and advisor’s guidance."
+Student,3,86,"which serves as a UT Austin CS undergraduate’s page with a resume, description of a research project on computer simulations, and email contact."
+Student,3,87,"which details a master’s student’s thesis topic on software architecture, background education, and a link to their advisor’s faculty page."
+Student,3,88,"which contains a doctoral candidate’s personal webpage featuring research on mobile computing, a downloadable resume, and a Taylor Hall address."
+Student,3,89,"which offers a CS graduate student’s page with research in distributed AI, education from UT Austin, and an email to reach for collaborations."
+Student,3,90,"which provides a Ph.D. student’s site with advisor name, research area in algorithmic game theory, and a short list of published workshop papers."
+Student,3,91,"which is a personal homepage of a UT Austin CS master’s candidate, showing research on user interface design, CV, and a photo in TAY."
+Student,3,92,"which features a Ph.D. candidate’s curriculum vitae, research topic in sensor networks, and academic mailing address at Department of Computer Sciences."
+Student,3,93,"which describes a UT Austin CS graduate student’s personal webpage with education background in math, research in cryptography, and phone contact."
+Student,3,94,"which presents a student’s homepage for a doctoral researcher in operating systems, with a link to a published paper and an advisor’s email."
+Student,3,95,"which contains an undergraduate’s academic site featuring a resume, list of CS courses including CS 378, and a personal statement about research interests."
+Student,3,96,"which details a Ph.D. candidate’s research on computer animation, education at a liberal arts college, and office location in Taylor Hall, UT Austin."
+Student,3,97,"which offers a graduate researcher’s personal page with research in machine translation, a downloadable CV, and a contact link to their UT email."
+Student,3,98,"which serves as a UT Austin CS student’s academic hub, listing research on high-assurance systems, advisor information, and a biography from the 1990s."
+Student,3,99,"which presents a doctoral student’s homepage with a research statement on security protocols, educational background, and a phone number at TAY."
+Staff,4,0,"which lists the administrative staff directory for the Department of Computer Sciences with names, titles, phone extensions, and Taylor Hall office numbers"
+Staff,4,1,"which provides the mailing address, building location, and main department phone number for the UT Austin CS department office"
+Staff,4,2,which describes the responsibilities of the departmental administrative assistant including scheduling appointments and handling faculty correspondence
+Staff,4,3,which presents contact information for the CS graduate program coordinator including walk-in hours in TAY 2.126
+Staff,4,4,which contains the office hours and phone number for the undergraduate advising staff member in Computer Sciences
+Staff,4,5,which details the role of the departmental receptionist and main front desk services for Taylor Hall visitors
+Staff,4,6,which outlines the computing support staff roster with areas of expertise and help request procedures
+Staff,4,7,which explains the CS department payroll and human resources contact person including payroll deadline reminders
+Staff,4,8,which shows the staff member handling room reservations for Taylor Hall classrooms and conference spaces
+Staff,4,9,which provides the shipping and receiving address for the Computer Sciences department along with package pickup instructions
+Staff,4,10,which introduces the departmental accountant with office location and instructions for travel reimbursement requests
+Staff,4,11,"which lists all staff responsible for course scheduling, catalog updates, and final exam matrix coordination"
+Staff,4,12,which describes the Student Employment Office contact and procedures for hiring teaching assistants and graders
+Staff,4,13,which gives the staff liaison for building maintenance issues in Taylor Hall including after-hours emergency numbers
+Staff,4,14,which announces staff changes and new administrative hires in the CS department with short biographical notes
+Staff,4,15,which outlines how to contact the staff person who manages the CS department key card access system
+Staff,4,16,which specifies the administrative contact for prospective faculty applicants and interview visit logistics
+Staff,4,17,which includes the phone tree for the main CS office line routing to individual staff extensions
+Staff,4,18,which describes the role of the departmental secretary who supports multiple faculty research groups with typing and grant paperwork
+Staff,4,19,which presents the shipping address for express mail deliveries to the CS department at the Taylor Hall loading dock
+Staff,4,20,which provides the fax number and fax machine location managed by the front office staff
+Staff,4,21,which explains the staff-managed process for reserving the department’s audiovisual equipment and overhead projectors
+Staff,4,22,"which contains the directory of technical support staff for Unix, VMS, and Windows lab machines in Taylor Hall"
+Staff,4,23,which lists the names and contact details of staff who issue departmental photocopier access codes
+Staff,4,24,which gives the office location and email of the staff person handling alumni relations and newsletter mailing lists
+Staff,4,25,which details the administrative support person responsible for coordinating department colloquia and seminar logistics
+Staff,4,26,which shows the contact for the CS departmental library assistant and the Taylor Hall reading room hours
+Staff,4,27,which provides the mailing list subscription instructions managed by the department’s information systems staff
+Staff,4,28,which describes the staff role that manages the departmental lost-and-found located in the main office
+Staff,4,29,which outlines how to reach the administrative manager who handles purchase orders and vendor relations
+Staff,4,30,which lists the office numbers and phone extensions for the CS department’s grant and contract support staff
+Staff,4,31,which provides the procedure and staff contact for requesting transcript evaluations for transfer students
+Staff,4,32,which gives the staff contact for arranging building tours for prospective students and their families
+Staff,4,33,which explains the role of the staff member who coordinates departmental awards and honors ceremonies
+Staff,4,34,which contains the contact information for the Computer Sciences personnel responsible for web page updates
+Staff,4,35,which describes how to get an after-hours staff escort from Taylor Hall to parking lots
+Staff,4,36,"which provides the department’s Austin, TX 78712 mailing address formatted for all official correspondence"
+Staff,4,37,which lists the staff who maintain the CS graduate student lounge and its vending machine service
+Staff,4,38,which details the office manager’s responsibilities including supply inventory and telephone service requests
+Staff,4,39,which shows the staff schedule for proctoring makeup exams in the departmental testing center
+Staff,4,40,which gives the name and extension of the departmental network administrator for Taylor Hall subnet issues
+Staff,4,41,which explains the procedures and staff contacts for submitting facilities work orders in the CS department
+Staff,4,42,which outlines the role of the staff editorial assistant who produces the departmental annual report
+Staff,4,43,which contains the contact details for the staff member coordinating summer internship programs
+Staff,4,44,which provides instructions on how to contact the administrative assistant responsible for faculty travel reimbursements
+Staff,4,45,which presents the office hours of the staff person who issues parking permits for CS visitors
+Staff,4,46,which lists the staff responsible for maintaining the departmental bulletin boards and display cases
+Staff,4,47,which describes the role of the staff member who manages the department’s off-campus storage facility
+Staff,4,48,which gives the email alias and staff contacts for reporting problems with the CS department’s web server
+Staff,4,49,which specifies the phone number and location of the Computer Sciences staff break room for deliveries
+Staff,4,50,which provides the contact for the staff person who maintains the department’s emergency contact list and phone tree
+Staff,4,51,which explains how staff can access the department’s personnel policies and procedures manual
+Staff,4,52,which lists the staff who coordinate the CS department’s participation in campus-wide open house events
+Staff,4,53,which describes the administrative support for the departmental curriculum committee including minute-taking
+Staff,4,54,which contains the fax cover sheet template and staff instructions for sending official documents
+Staff,4,55,which gives the Taylor Hall room number for the staff mailroom and daily mail pickup schedule
+Staff,4,56,which presents the responsibilities of the staff member in charge of departmental publications and preprint series
+Staff,4,57,which provides the contact for the CS department’s staff who handle F-1 and J-1 visa paperwork for international scholars
+Staff,4,58,which outlines the duties of the staff assistant who updates the department’s online faculty and course listings
+Staff,4,59,which lists the office location for the staff person managing departmental petty cash and cash advances
+Staff,4,60,"which describes the staff role that coordinates laboratory animal protocols for AI research, though rarely used"
+Staff,4,61,which provides the staff contact for arranging building access for weekend and holiday research work
+Staff,4,62,which explains how to reach the system administrator staff for account creation on CS research machines
+Staff,4,63,which shows the staff member responsible for ordering and distributing departmental keys
+Staff,4,64,which gives the extension for the staff person who manages the CS faculty recruitment calendar
+Staff,4,65,which contains the location of the departmental administrative files and staff-only reference library
+Staff,4,66,which describes how staff can reserve the Taylor Hall loading dock for large equipment deliveries
+Staff,4,67,which provides the contact for the staff member who assists with grant proposal formatting and submission
+Staff,4,68,which lists the staff who maintain the department’s internal phone directory and emergency flip charts
+Staff,4,69,which explains the procedure for staff to submit items to the departmental weekly email digest
+Staff,4,70,which gives the name and office of the staff member who administers the CS department’s bicycle registration program
+Staff,4,71,which outlines the support provided by the staff statistician for educational research projects
+Staff,4,72,which provides the contact for the staff person who arranges catering for departmental receptions
+Staff,4,73,which describes the staff who handle the processing of independent study forms and special permission requests
+Staff,4,74,which lists the office hours for the staff person who notarizes official university forms
+Staff,4,75,which presents the staff contact for reporting safety hazards in Taylor Hall hallways and labs
+Staff,4,76,which shows the main office staff rotation for covering the reception desk during lunch hours
+Staff,4,77,which explains how staff can request surplus property pickup through the departmental administrative manager
+Staff,4,78,which gives the contact for the Computer Sciences staff member who coordinates building evacuation drills
+Staff,4,79,which details the responsibilities of the department’s records retention coordinator
+Staff,4,80,which provides instructions to staff for using the departmental telephone conferencing system
+Staff,4,81,which lists the staff who process travel advances and reconcile expense reports for research staff
+Staff,4,82,which shows the email address for the staff person who distributes department-wide parking closure notices
+Staff,4,83,which describes the role of the staff member who maintains the CS department’s official organizational chart
+Staff,4,84,which gives the office number of the staff person who manages the photo ID card production for new hires
+Staff,4,85,which provides the contact for the staff member who updates the departmental policies on the web
+Staff,4,86,which outlines how staff can request letterhead and business card orders through the administrative assistant
+Staff,4,87,which lists the emergency procedures and staff contacts for chemical spills in CS research labs
+Staff,4,88,which provides the staff contact for arranging departmental vehicle reservations for field trips
+Staff,4,89,which describes the role of the staff member who coordinates the CS mentorship program matching
+Staff,4,90,which gives the extension for the staff person who verifies student employment hours for payroll
+Staff,4,91,which contains the staff guide for using the department’s dictation equipment and transcription services
+Staff,4,92,which explains the process and staff contact for adding new phone lines in Taylor Hall offices
+Staff,4,93,which lists the staff member in charge of departmental archives and historical photograph collection
+Staff,4,94,which provides the contact for the staff person who manages the CS department’s recycle program
+Staff,4,95,which describes how the administrative staff process incoming and outgoing express shipments
+Staff,4,96,which gives the name and phone of the staff person who handles departmental donations and gift processing
+Staff,4,97,which presents the staff directory with photographs and short descriptions of each person’s role
+Staff,4,98,which outlines the support staff duties related to faculty secretarial pools and word processing
+Staff,4,99,which lists the office hours and location for the staff who distribute paychecks to student employees

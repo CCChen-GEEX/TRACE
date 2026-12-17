@@ -1,0 +1,49 @@
+# TRACE
+
+TRACE adjusts each test node's neighborhood for zero-shot classification with a frozen GraphCLIP model.
+It uses spectral entropy to select neighborhoods and feature gradients to rank edge updates.
+
+## Setup
+
+Use Python 3.10. Download `TRACE-assets.tar.gz` and place it in the repository root.
+The archive includes all ten datasets, the [GraphCLIP checkpoint](https://drive.google.com/file/d/178RikDLXPy-4eMGDhG5V6RzmlJhp-8fy/view?usp=sharing),
+and the MiniLM encoder and tokenizer (`sentence-transformers/all-MiniLM-L6-v2`).
+
+```bash
+python -m pip install -r requirements.txt
+tar -xzf TRACE-assets.tar.gz
+```
+
+Keep the extracted `data/` and `cache/` directories next to `evaluate.py`.
+Once the dependencies are installed, evaluation works offline.
+
+## Evaluation
+
+```bash
+# Clean graph
+python evaluate.py --dataset cora
+
+# PRBCD with a 20% perturbation budget
+python evaluate.py --dataset citeseer --attack PRBCD --ratio 0.2
+
+# Preview the 50 evaluations, then run them
+python scripts/run_suite.py all --dry-run
+python scripts/run_suite.py all
+```
+
+Replace `all` with a dataset name, `clean`, `PGD`, `PRBCD`, or `heterophily` to run a subset.
+Use `--seeds 0 --limit 8` for a quick check. The default seeds are 0 through 4.
+
+Each JSON file in `results/` records the settings and accuracy per seed and iteration.
+Iteration 0 is the GraphCLIP baseline. The last iteration is the TRACE result.
+
+## Datasets
+
+| Datasets | Available graphs |
+| --- | --- |
+| Cora, CiteSeer, WikiCS, History, Children | Clean, PGD and PRBCD at 10%, 20%, 30% and 40% |
+| Texas, Cornell, Washington, Wisconsin, Actor | Clean only |
+
+[Dataset settings](configs/datasets.json) apply across all conditions for each dataset.
+Use `python evaluate.py --dataset actor --show-config` to inspect them.
+The [TRACE implementation](utils/anti_attack.py) uses the same update rule for all ten datasets.

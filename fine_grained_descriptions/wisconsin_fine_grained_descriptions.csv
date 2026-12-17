@@ -1,0 +1,501 @@
+class_name,class_index,description_index,fine_grained_description
+Course,0,0,"which details undergraduate computer science course offerings, including prerequisites, credit hours, and learning outcomes."
+Course,0,1,which provides graduate-level CS course syllabi with emphasis on advanced algorithms and computational theory.
+Course,0,2,"which lists current semester CS course schedules with lecture times, lab sections, and enrollment limits."
+Course,0,3,"which outlines required textbooks, software tools, and development environments for introductory programming courses."
+Course,0,4,"which includes assignment deadlines, project milestones, and grading rubrics for data structures and algorithms classes."
+Course,0,5,"which describes course content for artificial intelligence electives, covering machine learning, NLP, and computer vision."
+Course,0,6,which presents course objectives and weekly topics for operating systems and distributed systems courses.
+Course,0,7,"which catalogs capstone project requirements, team formation guidelines, and industry partnership opportunities."
+Course,0,8,"which offers access to past exams, sample solutions, and study guides for core CS theory courses."
+Course,0,9,which specifies hardware and software requirements for computer architecture and embedded systems labs.
+Course,0,10,which details research-oriented seminar courses led by faculty in areas like quantum computing and cryptography.
+Course,0,11,which provides links to online coding platforms and version control repositories used in software engineering courses.
+Course,0,12,which explains course substitutions and transfer credit policies for computer science majors.
+Course,0,13,"which includes instructor office hours, contact information, and teaching assistant assignments for each CS course."
+Course,0,14,which outlines ethics modules and societal impact discussions integrated into modern computing curricula.
+Course,0,15,"which describes interdisciplinary courses co-listed with mathematics, electrical engineering, or data science departments."
+Course,0,16,"which presents course pathways for specializations such as cybersecurity, human-computer interaction, or robotics."
+Course,0,17,which includes accessibility accommodations and inclusive teaching practices for CS classroom environments.
+Course,0,18,"which provides real-time updates on course availability, waitlist status, and registration windows."
+Course,0,19,which details collaborative coding expectations and pair programming policies in introductory CS labs.
+Course,0,20,which catalogs course evaluations and student feedback summaries for continuous curriculum improvement.
+Course,0,21,"which outlines expectations for academic integrity, plagiarism detection, and code similarity checks in programming assignments."
+Course,0,22,which includes links to open-source datasets and APIs used in machine learning and data mining courses.
+Course,0,23,which describes cloud computing resources and virtual machine setups for systems programming courses.
+Course,0,24,"which provides guidance on using LaTeX, Git, and Jupyter Notebooks as standard tools in CS coursework."
+Course,0,25,which lists co-requisite lab components that accompany lecture-based computer science courses.
+Course,0,26,which details flipped classroom models and active learning strategies employed in modern CS pedagogy.
+Course,0,27,which includes sample final projects from prior offerings of web development and mobile app design courses.
+Course,0,28,"which outlines the use of Docker, Kubernetes, and CI/CD pipelines in software engineering curricula."
+Course,0,29,"which describes course content focused on formal methods, verification, and program correctness."
+Course,0,30,"which provides information on CS course waitlists, overrides, and departmental approval processes."
+Course,0,31,"which includes syllabi for courses on blockchain technology, smart contracts, and decentralized systems."
+Course,0,32,"which details expectations for technical writing, documentation, and code commenting in CS assignments."
+Course,0,33,which outlines the integration of algorithm visualization tools and interactive simulators in teaching.
+Course,0,34,which describes course structures that emphasize agile methodologies and sprint-based development cycles.
+Course,0,35,which includes safety and ethical guidelines for courses involving AI model deployment and data collection.
+Course,0,36,which provides prerequisites validation and course sequencing maps for CS degree planning.
+Course,0,37,"which details the use of Python, Java, C++, and Rust across different levels of CS coursework."
+Course,0,38,which outlines peer review protocols and code walkthrough requirements in collaborative assignments.
+Course,0,39,which includes information on industry certifications aligned with specific CS course content.
+Course,0,40,which describes courses that incorporate competitive programming and hackathon-style challenges.
+Course,0,41,which provides access to department-maintained coding style guides and linter configurations.
+Course,0,42,which outlines the use of FPGA boards and hardware description languages in computer organization courses.
+Course,0,43,which details guest lectures from industry professionals integrated into software design courses.
+Course,0,44,"which includes rubrics for assessing debugging skills, test coverage, and error handling in student code."
+Course,0,45,which describes course modules on privacy-preserving computation and differential privacy.
+Course,0,46,which provides guidance on using university high-performance computing clusters for course projects.
+Course,0,47,"which outlines the role of teaching assistants in grading, lab support, and office hours for CS courses."
+Course,0,48,which includes links to departmental coding bootcamps and preparatory workshops for new CS students.
+Course,0,49,which details the use of relational and NoSQL databases in coursework on data management systems.
+Course,0,50,"which describes course content covering compiler design, parsing, and code generation techniques."
+Course,0,51,which provides syllabi for courses on natural language processing using transformer models and embeddings.
+Course,0,52,"which outlines expectations for reproducibility, containerization, and environment setup in research projects."
+Course,0,53,"which includes information on CS course credit toward minors, certificates, or dual-degree programs."
+Course,0,54,which describes flipped video lectures and asynchronous learning components in hybrid CS courses.
+Course,0,55,which details the use of game engines and graphics libraries in computer graphics and simulation courses.
+Course,0,56,which provides links to departmental GitHub Classroom repositories and autograding infrastructure.
+Course,0,57,which outlines curriculum alignment with ABET accreditation standards and CS2020 guidelines.
+Course,0,58,which includes sample midterm exams and problem sets from theory of computation courses.
+Course,0,59,which describes course content on adversarial machine learning and model robustness testing.
+Course,0,60,which provides information on CS course substitutions for study abroad or exchange programs.
+Course,0,61,"which details the use of TensorFlow, PyTorch, and scikit-learn in applied AI and data science courses."
+Course,0,62,which outlines project-based learning approaches in courses on internet of things and edge computing.
+Course,0,63,which includes accessibility compliance statements and alternative assessment options for CS coursework.
+Course,0,64,"which describes courses that integrate formal logic, type theory, and functional programming paradigms."
+Course,0,65,which provides syllabi for seminars on emerging topics like neuromorphic computing or federated learning.
+Course,0,66,which details the use of network simulators and protocol analyzers in computer networking courses.
+Course,0,67,"which outlines expectations for version control hygiene, branching strategies, and pull request workflows."
+Course,0,68,which includes information on CS course waitlist notification systems and enrollment alerts.
+Course,0,69,"which describes course modules on computational complexity, NP-completeness, and approximation algorithms."
+Course,0,70,which provides links to departmental coding standards for secure software development practices.
+Course,0,71,which outlines the integration of user experience research and usability testing in HCI courses.
+Course,0,72,which details the use of simulation environments like Gazebo or ROS in robotics coursework.
+Course,0,73,which includes sample capstone proposals and final reports from prior senior design projects.
+Course,0,74,"which describes course content on information retrieval, search engines, and recommendation systems."
+Course,0,75,"which provides guidance on using SSH, Linux command-line tools, and remote development environments."
+Course,0,76,which outlines the use of automated testing frameworks and mocking libraries in software courses.
+Course,0,77,which includes information on CS course prerequisites enforced through the university’s registration system.
+Course,0,78,which describes flipped labs where students debug pre-written code to understand common pitfalls.
+Course,0,79,which details the use of graph databases and knowledge representation in AI coursework.
+Course,0,80,"which provides syllabi for courses on computational biology, bioinformatics, and algorithmic genomics."
+Course,0,81,"which outlines expectations for oral presentations, demo days, and technical poster sessions in project courses."
+Course,0,82,which includes links to departmental policies on late submission penalties and extension requests.
+Course,0,83,"which describes course content on program analysis, static checking, and symbolic execution."
+Course,0,84,"which provides information on CS course audits, non-degree enrollment, and community learner access."
+Course,0,85,"which details the use of RESTful APIs, microservices, and serverless architectures in web development courses."
+Course,0,86,which outlines the integration of DevOps practices and infrastructure-as-code in systems courses.
+Course,0,87,which includes sample coding interviews and whiteboard problem sets used in career prep workshops.
+Course,0,88,"which describes course modules on fairness, bias, and interpretability in machine learning systems."
+Course,0,89,which provides links to departmental sandbox environments for secure code execution and testing.
+Course,0,90,"which outlines the use of concurrency primitives, thread safety, and parallel programming models."
+Course,0,91,which includes information on CS course overrides for students with non-traditional backgrounds.
+Course,0,92,"which describes courses that incorporate real-world datasets from Kaggle, UCI, or government portals."
+Course,0,93,which provides syllabi for interdisciplinary courses on computational social science or digital humanities.
+Course,0,94,which details the use of probabilistic programming and Bayesian inference in advanced AI courses.
+Course,0,95,"which outlines expectations for software licensing, open-source contributions, and IP considerations."
+Course,0,96,which includes links to departmental coding challenge archives and practice problem repositories.
+Course,0,97,"which describes course content on formal verification, model checking, and theorem proving."
+Course,0,98,"which provides information on CS course enrollment caps, major restrictions, and priority registration."
+Course,0,99,which outlines the integration of green computing principles and energy-aware algorithm design in modern curricula.
+Project,1,0,"which details ongoing research projects in artificial intelligence, machine learning, and natural language processing led by CS faculty and graduate students."
+Project,1,1,which presents collaborative initiatives between the CS department and industry partners focused on software engineering and system design.
+Project,1,2,"which showcases undergraduate capstone projects demonstrating applications in computer vision, robotics, and data analytics."
+Project,1,3,"which highlights NSF-funded research in cybersecurity, privacy, and secure software development."
+Project,1,4,which documents interdisciplinary research at the intersection of computer science and computational biology.
+Project,1,5,which features graduate student thesis projects in theoretical computer science and algorithm design.
+Project,1,6,which outlines departmental initiatives in quantum computing and quantum algorithms.
+Project,1,7,"which provides summaries of research in distributed systems, cloud computing, and edge computing architectures."
+Project,1,8,"which presents projects exploring human-computer interaction, user experience design, and accessibility technologies."
+Project,1,9,"which describes research efforts in programming languages, type systems, and formal verification methods."
+Project,1,10,which catalogs student-led open-source software projects developed as part of CS coursework or independent study.
+Project,1,11,"which highlights research in data mining, big data infrastructure, and scalable data processing frameworks."
+Project,1,12,"which details projects in computer graphics, virtual reality, and real-time rendering systems."
+Project,1,13,"which showcases research in embedded systems, IoT devices, and low-power computing platforms."
+Project,1,14,"which presents initiatives in ethical AI, algorithmic fairness, and responsible data science."
+Project,1,15,"which documents research in network protocols, wireless communication, and 5G/6G system integration."
+Project,1,16,which features projects in computational social science using CS methodologies to analyze societal trends.
+Project,1,17,"which outlines research in autonomous systems, including drones, self-driving vehicles, and robotic control."
+Project,1,18,"which describes departmental efforts in blockchain technology, smart contracts, and decentralized applications."
+Project,1,19,"which presents faculty-led investigations into computational complexity, approximation algorithms, and graph theory."
+Project,1,20,which highlights undergraduate research assistantships in machine learning model optimization and evaluation.
+Project,1,21,"which showcases projects in software testing, debugging tools, and program analysis frameworks."
+Project,1,22,which details initiatives in high-performance computing and parallel processing architectures.
+Project,1,23,"which documents research in database systems, query optimization, and transaction processing."
+Project,1,24,which presents student and faculty collaborations in natural language generation and dialogue systems.
+Project,1,25,"which features projects exploring compiler design, optimization passes, and runtime systems."
+Project,1,26,"which outlines research in computer architecture, including CPU design, memory hierarchies, and accelerators."
+Project,1,27,which describes interdisciplinary projects combining computer science and digital humanities.
+Project,1,28,which highlights research in privacy-preserving machine learning and federated learning systems.
+Project,1,29,which presents departmental projects in educational technology and CS pedagogy innovation.
+Project,1,30,"which showcases research in computer security, intrusion detection, and malware analysis."
+Project,1,31,"which details initiatives in mobile computing, smartphone applications, and context-aware systems."
+Project,1,32,"which documents student projects in game development using Unity, Unreal Engine, and custom game engines."
+Project,1,33,which presents research in bioinformatics algorithms and genomic data analysis pipelines.
+Project,1,34,"which features projects in reinforcement learning, multi-agent systems, and decision-making under uncertainty."
+Project,1,35,which outlines faculty and student work in formal methods for verifying safety-critical systems.
+Project,1,36,"which describes research in data visualization, interactive dashboards, and visual analytics."
+Project,1,37,which highlights departmental collaborations in smart city infrastructure and urban computing.
+Project,1,38,which presents projects in computational neuroscience and brain-inspired computing architectures.
+Project,1,39,which showcases research in software-defined networking and network function virtualization.
+Project,1,40,"which details initiatives in automated reasoning, SAT solvers, and constraint satisfaction."
+Project,1,41,"which documents student-led research in web development frameworks, full-stack applications, and API design."
+Project,1,42,which presents faculty projects in probabilistic programming and Bayesian inference systems.
+Project,1,43,which features research in computer-supported collaborative work and remote collaboration tools.
+Project,1,44,which outlines departmental efforts in green computing and energy-efficient algorithms.
+Project,1,45,which describes projects in computational photography and image processing pipelines.
+Project,1,46,which highlights undergraduate research in algorithmic game theory and mechanism design.
+Project,1,47,"which presents initiatives in speech recognition, speaker identification, and audio signal processing."
+Project,1,48,"which showcases research in fault-tolerant systems, reliability engineering, and system resilience."
+Project,1,49,which details collaborative projects in digital forensics and incident response methodologies.
+Project,1,50,"which documents research in geometric algorithms, computational geometry, and spatial data structures."
+Project,1,51,which presents student projects in mobile health applications and wearable computing systems.
+Project,1,52,"which features departmental research in logic programming, declarative languages, and knowledge representation."
+Project,1,53,which outlines initiatives in social network analysis and influence propagation modeling.
+Project,1,54,"which describes projects in real-time systems, scheduling algorithms, and embedded OS design."
+Project,1,55,"which highlights research in program synthesis, automatic code generation, and sketch-based programming."
+Project,1,56,which presents faculty and student work in adversarial machine learning and robustness evaluation.
+Project,1,57,"which showcases projects in computational linguistics, syntactic parsing, and semantic role labeling."
+Project,1,58,"which details initiatives in edge AI, on-device inference, and model compression techniques."
+Project,1,59,"which documents research in symbolic computation, computer algebra systems, and automated theorem proving."
+Project,1,60,"which presents student capstone projects in fintech applications, algorithmic trading, and risk modeling."
+Project,1,61,"which features research in operating systems kernels, virtualization, and hypervisor design."
+Project,1,62,which outlines departmental projects in augmented reality and mixed reality interaction paradigms.
+Project,1,63,which describes initiatives in computational sustainability and environmental modeling using CS techniques.
+Project,1,64,"which highlights research in information retrieval, search engine architecture, and ranking algorithms."
+Project,1,65,"which presents collaborative work in medical imaging, diagnostic AI, and health informatics."
+Project,1,66,"which showcases projects in software product lines, variability modeling, and configuration systems."
+Project,1,67,"which details research in stream processing, event-driven architectures, and real-time analytics."
+Project,1,68,which documents faculty-led investigations into zero-knowledge proofs and cryptographic protocols.
+Project,1,69,"which presents student projects in smart home automation, sensor networks, and ambient intelligence."
+Project,1,70,"which features research in deep learning architectures, including transformers, GANs, and diffusion models."
+Project,1,71,which outlines initiatives in computational journalism and automated fact-checking systems.
+Project,1,72,"which describes projects in computer music, audio synthesis, and digital signal processing."
+Project,1,73,"which highlights departmental research in multi-core concurrency, memory models, and synchronization primitives."
+Project,1,74,which presents collaborative projects in disaster response systems and crisis informatics.
+Project,1,75,"which showcases research in semantic web technologies, ontologies, and linked data."
+Project,1,76,which details initiatives in algorithmic accountability and transparency in AI systems.
+Project,1,77,"which documents student work in e-learning platforms, adaptive tutoring systems, and intelligent courseware."
+Project,1,78,which presents faculty projects in combinatorial optimization and operations research applications.
+Project,1,79,"which features research in mobile crowdsensing, participatory sensing, and incentive mechanisms."
+Project,1,80,which outlines departmental efforts in computational art and creative coding installations.
+Project,1,81,"which describes projects in anomaly detection, outlier analysis, and unsupervised learning techniques."
+Project,1,82,"which highlights research in program repair, bug localization, and automated debugging."
+Project,1,83,"which presents student initiatives in cybersecurity competitions, capture-the-flag platforms, and red teaming."
+Project,1,84,"which showcases projects in language modeling, text summarization, and machine translation."
+Project,1,85,which details collaborative research in supply chain optimization using discrete-event simulation.
+Project,1,86,which documents faculty work in interactive theorem proving and proof assistants like Coq and Isabelle.
+Project,1,87,which presents research in scalable machine learning infrastructure and distributed training frameworks.
+Project,1,88,"which features projects in computational finance, risk analytics, and algorithmic portfolio management."
+Project,1,89,"which outlines departmental initiatives in digital accessibility, inclusive design, and assistive technologies."
+Project,1,90,"which describes student-led research in recommender systems, collaborative filtering, and personalization engines."
+Project,1,91,which highlights projects in formal specification of software requirements and model checking.
+Project,1,92,which presents faculty collaborations in satellite data processing and remote sensing algorithms.
+Project,1,93,"which showcases research in evolutionary algorithms, genetic programming, and bio-inspired computation."
+Project,1,94,"which details initiatives in computational education research, CS curriculum design, and assessment tools."
+Project,1,95,"which documents projects in video analytics, object tracking, and surveillance system design."
+Project,1,96,which presents student work in cloud-native application development using Kubernetes and serverless architectures.
+Project,1,97,"which features research in causal inference, counterfactual reasoning, and interpretable models."
+Project,1,98,"which outlines departmental projects in digital twins, simulation-based modeling, and cyber-physical systems."
+Project,1,99,"which describes collaborative efforts in open science, reproducible research workflows, and computational notebooks."
+Faculty,2,0,"which details faculty members’ research expertise in artificial intelligence, machine learning, and natural language processing."
+Faculty,2,1,"which lists computer science professors along with their office hours, contact information, and teaching schedules."
+Faculty,2,2,"which showcases faculty publications in top-tier computer science conferences like NeurIPS, SIGCOMM, and POPL."
+Faculty,2,3,"which highlights faculty-led research labs focused on cybersecurity, data science, and human-computer interaction."
+Faculty,2,4,which provides overviews of faculty teaching responsibilities across undergraduate and graduate CS courses.
+Faculty,2,5,"which includes faculty CVs, educational background, and professional affiliations in computer science organizations."
+Faculty,2,6,"which features faculty profiles with links to personal websites, GitHub repositories, and research group pages."
+Faculty,2,7,which outlines faculty involvement in interdisciplinary CS initiatives such as computational biology or quantum computing.
+Faculty,2,8,which describes faculty roles in advising CS graduate students and supervising thesis research.
+Faculty,2,9,"which presents faculty awards, honors, and recognitions from the ACM, IEEE, and other computing societies."
+Faculty,2,10,which catalogs faculty contributions to open-source software projects and widely used programming frameworks.
+Faculty,2,11,"which summarizes faculty research grants from NSF, DARPA, and industry partners in computer science domains."
+Faculty,2,12,which displays faculty participation in curriculum development for core CS courses like algorithms and operating systems.
+Faculty,2,13,which includes faculty mentoring activities for undergraduate research in areas such as robotics and computer vision.
+Faculty,2,14,"which documents faculty service on departmental, university, and national computer science education committees."
+Faculty,2,15,which links to faculty-authored textbooks and educational resources for computer science instruction.
+Faculty,2,16,"which describes faculty expertise in programming languages such as Python, Java, C++, and Rust."
+Faculty,2,17,"which highlights faculty work in emerging CS fields like edge computing, federated learning, and AI ethics."
+Faculty,2,18,which provides faculty contact details for prospective PhD applicants and research collaborators.
+Faculty,2,19,"which lists faculty involvement in organizing CS workshops, hackathons, and seminar series."
+Faculty,2,20,"which features faculty profiles sorted by research clusters such as systems, theory, and human-centered computing."
+Faculty,2,21,which includes faculty teaching evaluations and course feedback summaries for CS classes.
+Faculty,2,22,which outlines faculty contributions to diversity and inclusion initiatives within the computer science department.
+Faculty,2,23,which showcases faculty patents and technology transfer activities in computer science innovations.
+Faculty,2,24,which details faculty roles in directing CS research centers and interdisciplinary institutes.
+Faculty,2,25,which presents faculty collaborations with industry partners on applied computer science projects.
+Faculty,2,26,which includes faculty media appearances and public outreach on topics like AI safety and algorithmic fairness.
+Faculty,2,27,which documents faculty supervision of senior capstone projects in software engineering and data analytics.
+Faculty,2,28,which lists faculty editorial roles in computer science journals and conference program committees.
+Faculty,2,29,which highlights faculty development of MOOCs and online learning platforms for CS education.
+Faculty,2,30,"which describes faculty research in formal methods, verification, and programming language semantics."
+Faculty,2,31,which features faculty engagement with K–12 computer science education and outreach programs.
+Faculty,2,32,"which provides faculty profiles with links to DBLP, Google Scholar, and ORCID publication records."
+Faculty,2,33,"which outlines faculty teaching of specialized CS electives in blockchain, AR/VR, and computational neuroscience."
+Faculty,2,34,which includes faculty leadership roles in professional societies like ACM SIGs and IEEE Computer Society.
+Faculty,2,35,which catalogs faculty involvement in university-wide data science and AI task forces.
+Faculty,2,36,which details faculty mentoring of student competition teams in programming contests and cybersecurity challenges.
+Faculty,2,37,"which presents faculty research output in databases, distributed systems, and cloud computing."
+Faculty,2,38,which features faculty profiles with teaching philosophy statements and pedagogical approaches in CS.
+Faculty,2,39,which lists faculty contributions to the design of CS department degree requirements and learning outcomes.
+Faculty,2,40,"which highlights faculty work on ethical implications of algorithms, bias in machine learning, and responsible AI."
+Faculty,2,41,"which includes faculty profiles with information on sabbaticals, visiting positions, and international collaborations."
+Faculty,2,42,"which describes faculty expertise in computer architecture, embedded systems, and hardware-software co-design."
+Faculty,2,43,"which outlines faculty roles in accreditation processes for computer science programs (e.g., ABET)."
+Faculty,2,44,which showcases faculty development of interactive educational tools for teaching CS concepts.
+Faculty,2,45,which provides faculty research statements aligned with national priorities in computing and digital infrastructure.
+Faculty,2,46,which lists faculty affiliations with national laboratories and research consortia in computer science.
+Faculty,2,47,"which features faculty profiles with summaries of funded research projects in AI, networking, and security."
+Faculty,2,48,which details faculty contributions to open educational resources for introductory CS courses.
+Faculty,2,49,which includes faculty involvement in peer review of CS curriculum innovations and teaching grants.
+Faculty,2,50,"which highlights faculty research in computational social science, digital humanities, and algorithmic culture."
+Faculty,2,51,which presents faculty profiles with information on postdoctoral researchers and research assistants they supervise.
+Faculty,2,52,which outlines faculty teaching of foundational CS courses such as discrete mathematics and computer organization.
+Faculty,2,53,which catalogs faculty participation in NSF-funded broadening participation in computing (BPC) initiatives.
+Faculty,2,54,which describes faculty work on scalable machine learning systems and large language models.
+Faculty,2,55,which features faculty profiles with teaching awards and recognition for excellence in CS education.
+Faculty,2,56,which lists faculty collaborations with medical schools on health informatics and biomedical computing projects.
+Faculty,2,57,"which includes faculty expertise in software engineering practices, testing, and DevOps methodologies."
+Faculty,2,58,which highlights faculty leadership in creating inclusive CS classroom environments and curricula.
+Faculty,2,59,"which details faculty research in privacy-preserving technologies, cryptography, and secure computation."
+Faculty,2,60,"which presents faculty profiles with links to video lectures, recorded seminars, and public talks."
+Faculty,2,61,which outlines faculty roles in graduate admissions committees and PhD qualifying exam design.
+Faculty,2,62,which showcases faculty development of simulation platforms for teaching operating systems and networks.
+Faculty,2,63,which includes faculty profiles with information on industrial sabbaticals and tech-sector consulting roles.
+Faculty,2,64,"which describes faculty contributions to the theory of computation, complexity, and algorithms."
+Faculty,2,65,which lists faculty involvement in university innovation hubs and CS-focused entrepreneurship programs.
+Faculty,2,66,which features faculty mentoring of undergraduate honors theses in theoretical and applied computer science.
+Faculty,2,67,"which highlights faculty research in autonomous systems, drones, and intelligent robotics."
+Faculty,2,68,which provides faculty profiles with data on student placement outcomes from their research groups.
+Faculty,2,69,which outlines faculty participation in global CS education initiatives and international curriculum exchanges.
+Faculty,2,70,"which catalogs faculty work on energy-efficient computing, green IT, and sustainable software design."
+Faculty,2,71,which includes faculty profiles with teaching materials shared via GitHub or institutional repositories.
+Faculty,2,72,"which describes faculty expertise in mobile computing, IoT systems, and wearable technologies."
+Faculty,2,73,which features faculty involvement in ethics review boards for AI and data science research projects.
+Faculty,2,74,which highlights faculty development of adaptive learning systems for personalized CS instruction.
+Faculty,2,75,which lists faculty roles in organizing departmental colloquia on cutting-edge computer science topics.
+Faculty,2,76,"which presents faculty research in graph algorithms, optimization, and combinatorial problems."
+Faculty,2,77,which outlines faculty contributions to accessibility in computing and assistive technologies.
+Faculty,2,78,which includes faculty profiles with information on summer research programs for undergraduates (REUs).
+Faculty,2,79,"which describes faculty work on compiler design, program analysis, and static verification tools."
+Faculty,2,80,which showcases faculty leadership in establishing new CS specializations such as quantum information science.
+Faculty,2,81,which features faculty profiles with student testimonials and teaching impact narratives.
+Faculty,2,82,"which highlights faculty research in network protocols, 5G/6G systems, and internet architecture."
+Faculty,2,83,which lists faculty participation in national dialogues on computing workforce development and policy.
+Faculty,2,84,which details faculty mentoring of students in research-to-product translation and startup formation.
+Faculty,2,85,which presents faculty profiles with summaries of invited talks at major CS conferences and institutions.
+Faculty,2,86,which outlines faculty roles in developing CS assessment rubrics and program evaluation metrics.
+Faculty,2,87,"which includes faculty expertise in computational geometry, computer graphics, and visualization."
+Faculty,2,88,which describes faculty contributions to reproducible research practices in computer science.
+Faculty,2,89,which features faculty profiles with information on interdisciplinary graduate certificates they help administer.
+Faculty,2,90,"which highlights faculty research in social computing, online communities, and digital collaboration tools."
+Faculty,2,91,which lists faculty involvement in creating CS pathways for non-majors and cross-disciplinary programs.
+Faculty,2,92,"which presents faculty work on benchmarking, performance evaluation, and empirical software studies."
+Faculty,2,93,which outlines faculty roles in coordinating study abroad programs with CS content.
+Faculty,2,94,which includes faculty profiles with links to datasets and code repositories supporting their research.
+Faculty,2,95,"which describes faculty expertise in real-time systems, embedded AI, and cyber-physical systems."
+Faculty,2,96,which features faculty development of gamified learning modules for introductory programming courses.
+Faculty,2,97,which highlights faculty leadership in campus-wide digital literacy and computational thinking initiatives.
+Faculty,2,98,which lists faculty participation in CS education research on effective teaching strategies and learning analytics.
+Faculty,2,99,which details faculty engagement with alumni networks to support CS career development and industry partnerships.
+Student,3,0,"which displays undergraduate CS student profiles including declared specializations, GPA, and completed core courses."
+Student,3,1,"which provides access to CS student academic transcripts, degree audits, and progress toward graduation requirements."
+Student,3,2,"which lists CS students enrolled in capstone projects along with their team members, project titles, and advisors."
+Student,3,3,"which showcases CS student achievements such as scholarships, hackathon wins, and research publications."
+Student,3,4,"which contains CS student enrollment data for current and past semesters, including course loads and credit hours."
+Student,3,5,"which features CS student involvement in departmental clubs like ACM, IEEE, and cybersecurity teams."
+Student,3,6,"which presents CS student internship placements, co-op employers, and career outcomes."
+Student,3,7,"which includes CS student academic standing, probation status, and honors distinctions."
+Student,3,8,which details CS student participation in undergraduate research under faculty supervision.
+Student,3,9,which highlights CS student contributions to open-source software and departmental tech initiatives.
+Student,3,10,"which tracks CS student progress through required sequences like data structures, algorithms, and systems programming."
+Student,3,11,"which displays CS student course registration history, including dropped and repeated courses."
+Student,3,12,which provides summaries of CS student academic advising appointments and degree planning documents.
+Student,3,13,which lists CS students who have completed departmental honors theses or independent study projects.
+Student,3,14,which shows CS student involvement in teaching assistantships and peer mentoring roles.
+Student,3,15,which includes CS student academic performance metrics such as class rankings and grade distributions.
+Student,3,16,"which features CS student profiles with declared concentrations in AI, cybersecurity, or software engineering."
+Student,3,17,"which documents CS student attendance at departmental seminars, workshops, and guest lectures."
+Student,3,18,"which contains CS student evaluations of courses and teaching assistants, aggregated for departmental review."
+Student,3,19,"which presents CS student eligibility for departmental awards, fellowships, and travel grants."
+Student,3,20,"which displays CS student completion of required programming language proficiencies (e.g., Python, Java, C++)."
+Student,3,21,which lists CS students currently on academic leave or study-abroad programs with CS credit approvals.
+Student,3,22,"which provides access to CS student academic petitions, appeals, and exception requests."
+Student,3,23,"which showcases CS student portfolios containing code repositories, project demos, and design documents."
+Student,3,24,which details CS student enrollment in graduate-level courses with undergraduate prerequisites met.
+Student,3,25,which includes CS student participation in departmental diversity and inclusion initiatives.
+Student,3,26,which features CS student progress toward fulfilling breadth and depth requirements in computer science.
+Student,3,27,"which displays CS student academic holds, registration blocks, and resolution steps."
+Student,3,28,which lists CS students who have presented at undergraduate research symposia or conferences.
+Student,3,29,which provides CS student access to degree requirement checklists and curriculum maps.
+Student,3,30,which contains CS student records of academic integrity violations and disciplinary actions.
+Student,3,31,which highlights CS student involvement in competitive programming teams and coding competitions.
+Student,3,32,which presents CS student course waitlist status and enrollment priority levels.
+Student,3,33,which includes CS student academic plans for double majors or combined degrees with CS.
+Student,3,34,which features CS student completion of required laboratory and design courses.
+Student,3,35,which displays CS student access to tutoring center usage logs and academic support services.
+Student,3,36,which lists CS students who have completed internships with credit-bearing academic components.
+Student,3,37,which provides CS student summaries of prerequisite course completions and transfer credit evaluations.
+Student,3,38,which showcases CS student involvement in faculty-led research labs focused on machine learning or systems.
+Student,3,39,which details CS student academic milestones such as candidacy for graduation and thesis proposals.
+Student,3,40,"which includes CS student profiles with links to personal websites, GitHub accounts, and LinkedIn profiles."
+Student,3,41,which displays CS student progress in fulfilling university and departmental general education requirements.
+Student,3,42,which lists CS students who have received departmental travel funding for academic conferences.
+Student,3,43,which provides CS student access to course override request histories and approvals.
+Student,3,44,which features CS student participation in industry-sponsored design projects and sponsored research.
+Student,3,45,"which contains CS student records of academic probation, reinstatement, and recovery plans."
+Student,3,46,which highlights CS student engagement in outreach programs like coding bootcamps for K–12 students.
+Student,3,47,"which presents CS student enrollment in cross-listed courses with mathematics, engineering, or data science."
+Student,3,48,which includes CS student academic timelines showing expected graduation dates and degree paths.
+Student,3,49,which displays CS student access to departmental computing resources and lab usage records.
+Student,3,50,which lists CS students who have completed senior design projects with public demonstrations.
+Student,3,51,which provides CS student summaries of course equivalency evaluations for study abroad credits.
+Student,3,52,which showcases CS student contributions to departmental software tools and educational platforms.
+Student,3,53,which details CS student academic readiness for advanced topics like distributed systems or NLP.
+Student,3,54,which includes CS student profiles indicating interest in graduate school or industry careers.
+Student,3,55,which displays CS student participation in departmental mentoring programs for first-year students.
+Student,3,56,which lists CS students who have published in undergraduate research journals or conference proceedings.
+Student,3,57,"which provides CS student access to academic calendars, registration deadlines, and add/drop dates."
+Student,3,58,which features CS student completion of ethics modules and professional responsibility coursework.
+Student,3,59,which contains CS student records of academic accommodations and disability service approvals.
+Student,3,60,which highlights CS student involvement in student government or departmental advisory committees.
+Student,3,61,"which presents CS student course load balance across theory, systems, and application domains."
+Student,3,62,which includes CS student academic reflections submitted for honors or portfolio requirements.
+Student,3,63,which displays CS student access to alumni networking events and career development workshops.
+Student,3,64,which lists CS students who have completed departmental teaching practicums or lab instructor roles.
+Student,3,65,"which provides CS student summaries of language proficiency certifications relevant to CS (e.g., SQL, R, Rust)."
+Student,3,66,which showcases CS student participation in national competitions like ICPC or Cybersecurity Challenges.
+Student,3,67,which details CS student academic progress in fulfilling minor or certificate requirements alongside CS.
+Student,3,68,which includes CS student profiles with advisor-assigned research interests and career goals.
+Student,3,69,which displays CS student enrollment in online or hybrid CS courses with synchronous requirements.
+Student,3,70,which lists CS students who have received departmental commendations for academic excellence.
+Student,3,71,which provides CS student access to course syllabi archives and historical curriculum changes.
+Student,3,72,which features CS student involvement in developing departmental mobile apps or web services.
+Student,3,73,which contains CS student records of academic leave requests and re-enrollment procedures.
+Student,3,74,"which highlights CS student engagement in interdisciplinary projects with biology, art, or business."
+Student,3,75,which presents CS student academic performance in foundational courses like discrete math and calculus.
+Student,3,76,"which includes CS student timelines for thesis completion, defense scheduling, and final submissions."
+Student,3,77,which displays CS student access to departmental job boards and recruitment event calendars.
+Student,3,78,which lists CS students who have completed cybersecurity training modules or certification prep.
+Student,3,79,which provides CS student summaries of academic advising notes and degree audit discrepancies.
+Student,3,80,which showcases CS student participation in summer research experiences (REUs) hosted by the department.
+Student,3,81,which details CS student academic readiness for graduate-level theory or systems coursework.
+Student,3,82,"which includes CS student profiles with declared interests in quantum computing, HCI, or robotics."
+Student,3,83,which displays CS student enrollment in service-learning courses with community tech projects.
+Student,3,84,which lists CS students who have contributed to departmental open educational resources (OERs).
+Student,3,85,which provides CS student access to academic integrity policy acknowledgments and training records.
+Student,3,86,which features CS student involvement in virtual reality or game development clubs affiliated with CS.
+Student,3,87,which contains CS student records of course withdrawal reasons and academic impact analyses.
+Student,3,88,which highlights CS student participation in faculty office hours and supplemental instruction sessions.
+Student,3,89,which presents CS student academic pathways for accelerated master’s or 4+1 programs.
+Student,3,90,which includes CS student summaries of technical interview preparation and coding bootcamp participation.
+Student,3,91,which displays CS student access to departmental equipment checkout logs and project hardware usage.
+Student,3,92,which lists CS students who have completed data science or AI-focused elective sequences.
+Student,3,93,which provides CS student overviews of prerequisite chains and course dependency graphs.
+Student,3,94,which showcases CS student contributions to departmental GitHub organizations and collaborative repos.
+Student,3,95,which details CS student academic standing relative to cohort benchmarks and historical norms.
+Student,3,96,"which includes CS student profiles with links to technical blogs, project wikis, and demo videos."
+Student,3,97,which displays CS student enrollment in seminar courses on emerging topics like blockchain or AI ethics.
+Student,3,98,which lists CS students who have served as undergraduate representatives on curriculum committees.
+Student,3,99,which provides CS student access to digital badges or micro-credentials earned through departmental programs.
+Staff,4,0,"which lists administrative staff members responsible for managing CS department operations, budgets, and logistics."
+Staff,4,1,which provides contact information and office hours for CS department support personnel handling student inquiries.
+Staff,4,2,which details the roles of academic advisors who guide CS undergraduates through degree requirements and course planning.
+Staff,4,3,"which showcases IT support staff who maintain CS department servers, networks, and classroom technology infrastructure."
+Staff,4,4,"which features administrative coordinators who organize CS faculty meetings, events, and departmental communications."
+Staff,4,5,"which includes profiles of CS lab managers who oversee computing facilities, hardware, and software resources."
+Staff,4,6,"which describes staff who process CS course enrollments, waitlists, and academic petitions for computer science students."
+Staff,4,7,"which highlights personnel who manage CS department websites, digital content, and online learning platforms."
+Staff,4,8,which identifies staff responsible for coordinating CS internship and career placement programs with industry partners.
+Staff,4,9,which outlines the responsibilities of CS department schedulers who assign classrooms and teaching assistants for CS courses.
+Staff,4,10,"which presents staff who assist with CS graduate admissions, including application processing and onboarding logistics."
+Staff,4,11,which details the functions of CS department procurement officers who handle software licenses and hardware acquisitions.
+Staff,4,12,"which features administrative assistants who support CS faculty with grant administration, travel, and research logistics."
+Staff,4,13,"which includes personnel who manage CS departmental records, accreditation documentation, and compliance reporting."
+Staff,4,14,"which describes staff who coordinate CS outreach programs, K–12 workshops, and community engagement initiatives."
+Staff,4,15,"which lists CS department finance officers who oversee research funding, travel reimbursements, and expense tracking."
+Staff,4,16,"which highlights staff who facilitate CS student organizations, hackathons, and coding competitions."
+Staff,4,17,which provides information on CS department receptionists who serve as first points of contact for visitors and callers.
+Staff,4,18,which details the roles of CS curriculum coordinators who assist with course catalog updates and syllabus management.
+Staff,4,19,"which includes staff who manage CS departmental mailrooms, supply inventories, and office space allocations."
+Staff,4,20,"which describes personnel who support CS faculty with conference coordination, publication submissions, and research dissemination."
+Staff,4,21,"which features administrative staff who handle CS departmental awards, honors, and recognition ceremonies."
+Staff,4,22,which outlines the duties of CS safety officers who ensure compliance with lab safety and cybersecurity protocols.
+Staff,4,23,"which lists staff who assist with CS alumni relations, newsletters, and donor engagement activities."
+Staff,4,24,which details the responsibilities of CS teaching assistants coordinators who manage TA assignments and training.
+Staff,4,25,"which includes staff who oversee CS departmental printing services, poster production, and promotional materials."
+Staff,4,26,"which describes personnel who manage CS departmental calendars, room bookings, and event logistics."
+Staff,4,27,"which highlights staff who support CS diversity and inclusion initiatives, mentoring programs, and equity efforts."
+Staff,4,28,"which features administrative staff who coordinate CS faculty hiring processes, onboarding, and orientation."
+Staff,4,29,"which provides contact details for CS department staff who handle student grievances, accommodations, and academic integrity cases."
+Staff,4,30,"which lists staff responsible for maintaining CS departmental databases, student records, and faculty directories."
+Staff,4,31,"which details the roles of CS communications specialists who draft press releases, social media content, and news updates."
+Staff,4,32,which includes personnel who manage CS departmental partnerships with industry sponsors and research collaborators.
+Staff,4,33,"which describes staff who assist with CS course evaluation collection, analysis, and feedback reporting."
+Staff,4,34,"which highlights administrative staff who coordinate CS department retreats, seminars, and faculty development workshops."
+Staff,4,35,"which features staff who manage CS departmental subscriptions to journals, software, and online learning resources."
+Staff,4,36,"which outlines the responsibilities of CS equipment coordinators who distribute and maintain laptops, VR headsets, and robotics kits."
+Staff,4,37,"which lists staff who support CS international student services, visa documentation, and cross-cultural programs."
+Staff,4,38,"which details the roles of CS data entry clerks who update student grades, transcripts, and academic standing records."
+Staff,4,39,"which includes administrative staff who handle CS departmental parking, building access, and security clearances."
+Staff,4,40,"which describes personnel who manage CS departmental surveys, climate assessments, and strategic planning inputs."
+Staff,4,41,"which highlights staff who coordinate CS departmental printing of course materials, textbooks, and lab manuals."
+Staff,4,42,"which features staff who assist CS faculty with classroom technology setup, including Zoom, Canvas, and interactive whiteboards."
+Staff,4,43,which provides information on CS department staff who manage student locker assignments and lab access permissions.
+Staff,4,44,"which lists staff who oversee CS departmental recycling, sustainability initiatives, and green computing efforts."
+Staff,4,45,"which details the responsibilities of CS staff who manage departmental email lists, mailing groups, and communication channels."
+Staff,4,46,which includes personnel who support CS departmental accreditation self-studies and program review documentation.
+Staff,4,47,"which describes staff who coordinate CS departmental photo shoots, video production, and multimedia content creation."
+Staff,4,48,which highlights administrative staff who manage CS departmental travel arrangements for conferences and site visits.
+Staff,4,49,"which features staff who handle CS departmental lost-and-found services, key distribution, and asset tracking."
+Staff,4,50,"which outlines the roles of CS staff who assist with thesis formatting, submission logistics, and graduation checks."
+Staff,4,51,"which lists staff who manage CS departmental emergency response plans, drills, and continuity protocols."
+Staff,4,52,which details the responsibilities of CS staff who coordinate departmental feedback sessions with student advisory boards.
+Staff,4,53,"which includes administrative staff who manage CS departmental gift processing, endowment tracking, and fundraising records."
+Staff,4,54,which describes personnel who support CS departmental language localization efforts for international student materials.
+Staff,4,55,"which highlights staff who manage CS departmental cloud storage quotas, user accounts, and data backup systems."
+Staff,4,56,which features staff who assist with CS departmental accessibility compliance for digital content and physical spaces.
+Staff,4,57,"which provides contact information for CS staff who handle copyright permissions, software licensing, and IP documentation."
+Staff,4,58,"which lists staff who coordinate CS departmental mentorship matching between students, alumni, and industry professionals."
+Staff,4,59,"which details the roles of CS administrative staff who manage departmental branding, logos, and style guidelines."
+Staff,4,60,"which includes personnel who support CS departmental survey design, data collection, and statistical reporting."
+Staff,4,61,"which describes staff who manage CS departmental classroom reservations, including smart classrooms and VR labs."
+Staff,4,62,which highlights administrative staff who coordinate CS departmental textbook adoptions and open educational resources.
+Staff,4,63,"which features staff who assist with CS departmental onboarding of new hires, including IT setup and orientation packets."
+Staff,4,64,"which outlines the responsibilities of CS staff who manage departmental inventory of Raspberry Pi kits, Arduino boards, and drones."
+Staff,4,65,"which lists staff who handle CS departmental interdepartmental collaborations, MOUs, and joint program logistics."
+Staff,4,66,which details the roles of CS staff who manage departmental feedback loops from course evaluations to curriculum updates.
+Staff,4,67,which includes administrative staff who support CS departmental mental health and wellness resource coordination.
+Staff,4,68,"which describes personnel who manage CS departmental signage, wayfinding, and digital displays throughout the building."
+Staff,4,69,"which highlights staff who coordinate CS departmental vendor relationships for software, hardware, and services."
+Staff,4,70,which features staff who assist with CS departmental data visualization for annual reports and performance dashboards.
+Staff,4,71,"which provides information on CS staff who manage departmental student employment, work-study, and hourly payroll."
+Staff,4,72,"which lists staff who oversee CS departmental ethics compliance, IRB coordination, and research integrity support."
+Staff,4,73,which details the responsibilities of CS administrative staff who manage departmental press inquiries and media relations.
+Staff,4,74,which includes personnel who support CS departmental virtual reality lab scheduling and equipment maintenance.
+Staff,4,75,"which describes staff who manage CS departmental alumni career panels, networking events, and job fairs."
+Staff,4,76,which highlights administrative staff who coordinate CS departmental tutoring center logistics and peer mentor assignments.
+Staff,4,77,"which features staff who handle CS departmental syllabus archiving, historical course data, and accreditation evidence."
+Staff,4,78,which outlines the roles of CS staff who manage departmental student orientation sessions and welcome materials.
+Staff,4,79,"which lists staff who assist with CS departmental grant budget tracking, expenditure reports, and fiscal compliance."
+Staff,4,80,which details the responsibilities of CS staff who manage departmental digital signage content and event promotions.
+Staff,4,81,which includes administrative staff who support CS departmental cybersecurity awareness training and phishing simulations.
+Staff,4,82,"which describes personnel who manage CS departmental student travel grants, conference funding, and reimbursement forms."
+Staff,4,83,"which highlights staff who coordinate CS departmental classroom furniture requests, whiteboard replacements, and AV upgrades."
+Staff,4,84,which features staff who assist with CS departmental course cross-listing approvals and interdepartmental scheduling.
+Staff,4,85,"which provides contact information for CS staff who manage departmental student awards, scholarships, and fellowships."
+Staff,4,86,"which lists staff who oversee CS departmental software installation requests, license renewals, and patch management."
+Staff,4,87,which details the roles of CS administrative staff who manage departmental student complaint resolution processes.
+Staff,4,88,"which includes personnel who support CS departmental open house events, campus tours, and prospective student visits."
+Staff,4,89,"which describes staff who manage CS departmental faculty sabbatical coordination, leave requests, and coverage planning."
+Staff,4,90,which highlights administrative staff who coordinate CS departmental student thesis defense logistics and committee scheduling.
+Staff,4,91,which features staff who handle CS departmental classroom observation scheduling and teaching evaluation coordination.
+Staff,4,92,"which outlines the responsibilities of CS staff who manage departmental student club funding, event approvals, and budgets."
+Staff,4,93,which lists staff who assist with CS departmental transfer credit evaluations and articulation agreements.
+Staff,4,94,which details the roles of CS staff who manage departmental student onboarding for research labs and capstone projects.
+Staff,4,95,which includes administrative staff who support CS departmental remote learning infrastructure and hybrid classroom setups.
+Staff,4,96,"which describes personnel who manage CS departmental faculty development grants, workshop registrations, and training logistics."
+Staff,4,97,"which highlights staff who coordinate CS departmental data privacy compliance, FERPA training, and record retention policies."
+Staff,4,98,"which features staff who assist with CS departmental course waitlist management, enrollment caps, and override approvals."
+Staff,4,99,"which provides information on CS administrative staff who facilitate intercampus collaborations, shared resources, and system-wide initiatives."

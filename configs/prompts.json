@@ -1,0 +1,240 @@
+{
+  "cora": {
+    "template": "this paper has a topic on {c}",
+    "classes": [
+      "Case Based",
+      "Genetic Algorithms",
+      "Neural Networks",
+      "Probabilistic Methods",
+      "Reinforcement Learning",
+      "Rule Learning",
+      "Theory"
+    ],
+    "descriptions": [
+      " which refers to research papers focusing on case-based reasoning (CBR) in the field of artificial intelligence. Case-based reasoning is a problem-solving approach that utilizes specific knowledge of previously encountered, concrete problem situations (cases). In this method, a new problem is solved by finding similar past cases and reusing them in the new situation. The approach relies on the idea of learning from past experiences to solve new problems, which makes it relevant in many applications including medical diagnosis, legal decision-making, and others. Thus, the \"\"Case Based\"\" category would include papers that primarily focus on this particular methodology and its various aspects.",
+      " which would include research papers related to genetic algorithms (GAs). Genetic algorithms are a type of optimization and search algorithms inspired by the process of natural selection and genetics. These algorithms generate solutions to optimization problems using techniques inspired by natural evolution, such as inheritance, mutation, selection, and crossover. In practice, genetic algorithms can be used to find solutions to complex problems that are difficult to solve with traditional methods, particularly in domains where the search space is large, complex, or poorly understood. This category would cover various aspects of genetic algorithms, including their design, analysis, implementation, theoretical background, and diverse applications.",
+      " which refers to research papers revolving around the concept of artificial neural networks (ANNs). Neural networks are a subset of machine learning algorithms modelled after the human brain, designed to learn from observational data. They are the foundation of deep learning technologies and can process complex data inputs, find patterns, and make decisions. The network consists of interconnected layers of nodes, or neurons, and each connection is assigned a weight that shapes the data and helps produce a meaningful output. Topics covered under this category could range from the architecture and function of different neural network models, advancements in training techniques, to their application in a multitude of fields such as image and speech recognition, natural language processing, and medical diagnosis.",
+      " which pertains to research papers that focus on probabilistic methods and models in machine learning and artificial intelligence. Probabilistic methods use the mathematics of probability to make predictions and decisions. They provide a framework to handle and quantify the uncertainty and incomplete information, which is a common scenario in real-world problems. This category could include topics like Bayesian networks, Gaussian processes, Markov decision processes, and statistical techniques for prediction and inference. These methods have applications in various areas such as computer vision, natural language processing, robotics, and data analysis, among others, due to their ability to model complex, uncertain systems and make probabilistic predictions.",
+      " which refers to research papers focusing on the area of machine learning known as reinforcement learning (RL). Reinforcement learning is a type of machine learning where an agent learns to make decisions by taking actions in an environment to achieve a goal. The agent learns from the consequences of its actions, rather than from being explicitly taught, and adjusts its behavior based on the positive or negative feedback it receives, known as rewards or penalties. This category would include research exploring various RL algorithms, methodologies, theoretical underpinnings, performance enhancements, and practical applications. This field is particularly relevant in areas where decision making is crucial, such as game playing, robotics, resource management, and autonomous driving.",
+      " which pertains to research papers that concentrate on the domain of rule-based learning, also known as rule-based machine learning. Rule learning is a method in machine learning that involves the generation of a set of rules to predict the output in a decision-making system based on the patterns discovered from the data. These rules are often in an if-then format, making them interpretable and transparent. This category would encompass research involving various rule learning algorithms, their enhancements, theoretical foundations, and applications. Rule learning methods are particularly beneficial in domains where interpretability and understanding of the learned knowledge is important, such as in medical diagnosis, credit risk prediction, and more.",
+      " which likely refers to research papers that delve into the theoretical aspects of machine learning and artificial intelligence. This includes a broad array of topics such as theoretical foundations of various machine learning algorithms, performance analysis, studies on learning theory, statistical learning, information theory, and optimization methods. Additionally, it could encompass the development of new theoretical frameworks, investigations into the essence of intelligence, the potential for artificial general intelligence, as well as the ethical implications surrounding AI. Essentially, the \"\"Theory\"\" category encapsulates papers that primarily focus on theoretical concepts and discussions, contrasting with more application-oriented research which centers on specific techniques and their practical implementation."
+    ]
+  },
+  "citeseer": {
+    "template": "good paper of {c}",
+    "classes": [
+      "Agents",
+      "Machine Learning",
+      "Information Retrieval",
+      "Database",
+      "Human Computer Interaction",
+      "Artificial Intelligence"
+    ],
+    "descriptions": [
+      ". Specifically, agents are autonomous entities that perceive their environment through sensors and act upon it using actuators. They are designed to achieve specific goals or tasks.",
+      ". Specifically, ML research investigates how to create systems that can automatically improve their performance on tasks by identifying patterns and insights from vast amounts of data. Researchers in Machine Learning explore diverse techniques such as supervised learning, unsupervised learning, reinforcement learning, and deep learning to build systems that can predict outcomes, classify data, and make intelligent decisions.",
+      ". Specifically, IR research focuses on the study of information retrieval systems, which are designed to help users find relevant information in large collections of data. Researchers in Information Retrieval explore techniques such as indexing, querying, and ranking to build systems that can efficiently retrieve information based on user queries.",
+      ". Specifically, DB research investigates how to design, build, and manage databases, which are organized collections of data that can be accessed, managed, and updated. Researchers in Database Systems explore techniques such as data modeling, query languages, and transaction processing to build systems that can store, retrieve, and manipulate data.",
+      ". Specifically, HCI research focuses on the study of human-computer interaction, which explores how people interact with computers and other digital technologies. Researchers in Human-Computer Interaction investigate how to design user-friendly interfaces, improve usability, and enhance user experience to build systems that are intuitive, efficient, and effective.",
+      ". Specifically, AI research investigates how to create intelligent systems that can perform tasks that typically require human intelligence, such as perception, reasoning, learning, and decision-making. Researchers in Artificial Intelligence explore diverse techniques such as knowledge representation, planning, and natural language processing to build systems that can solve complex problems, adapt to new environments, and interact with humans."
+    ]
+  },
+  "wikics": {
+    "template": "it belongs to {c} research area",
+    "classes": [
+      "Computational linguistics",
+      "Databases",
+      "Operating systems",
+      "Computer architecture",
+      "Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits",
+      "Internet protocols",
+      "Computer file systems",
+      "Distributed computing architecture",
+      "Web technology, Web software, Web services",
+      "Programming language topics, Programming language theory, Programming language concepts, Programming language classification"
+    ],
+    "descriptions": [
+      ". Computational linguistics is an interdisciplinary field combining linguistics and computer science to analyze and model natural language. It involves developing algorithms and computational models to understand, generate, and manipulate human language. Applications include machine translation, speech recognition, sentiment analysis, and chatbot development. By leveraging statistical methods and artificial intelligence, computational linguistics aims to enhance human-computer interaction and improve the processing of linguistic data.",
+      ". Databases are organized collections of data, designed to store, manage, and retrieve information efficiently. They enable structured querying and data manipulation through languages like SQL. Databases can be categorized into relational (e.g., MySQL, PostgreSQL) and non-relational (e.g., MongoDB, Cassandra) systems, each suited for different applications and data structures. They play a vital role in various domains, including business, research, and web applications, facilitating data-driven decision-making.",
+      ". Operating systems (OS) are essential software that manage computer hardware and software resources, providing a user interface and facilitating interactions between applications and hardware. Key functions include process management, memory management, file system handling, and device control. Popular operating systems include Windows, macOS, and Linux. OSs enable multitasking, security, and resource allocation, playing a crucial role in the overall functionality and performance of computing devices.",
+      ". Computer architecture is the design and organization of computer systems, encompassing the structure and functionality of hardware components. It includes the CPU, memory hierarchy, and input/output systems, focusing on how they interact to perform tasks efficiently. Key concepts involve instruction sets, parallelism, and microarchitecture. Understanding computer architecture is crucial for optimizing performance, enhancing energy efficiency, and developing new computing technologies, impacting both hardware design and software development.",
+      ". Computer security encompasses measures to protect systems from threats, ensuring confidentiality, integrity, and availability of data. Computer network security focuses on safeguarding networks from unauthorized access and attacks. Access control regulates who can view or use resources, while data security protects sensitive information from breaches. Computational trust ensures reliability in transactions and interactions, and computer security exploits are vulnerabilities that attackers leverage to compromise systems. Together, these elements safeguard digital environments.",
+      ". Internet protocols are standardized rules that govern data communication over the internet, ensuring devices can communicate effectively. Key examples include TCP (Transmission Control Protocol), which ensures reliable data transmission, and IP (Internet Protocol), which handles addressing and routing. Other protocols, like HTTP (for web traffic) and FTP (for file transfer), facilitate specific types of data exchange. Collectively, these protocols enable the seamless functioning of the internet and support diverse applications and services.",
+      ". Computer file systems are crucial components of operating systems that manage how data is stored, organized, and accessed on storage devices. They arrange files into directories, facilitate operations like creation and deletion, and manage permissions and metadata. Various file systems exist, such as NTFS (Windows), ext4 (Linux), and HFS+ (macOS), each designed for specific performance, reliability, and compatibility needs across different platforms.",
+      ". Distributed computing architecture involves a system of interconnected computers that collaboratively process data and tasks. It enables resource sharing and parallel processing across multiple machines, enhancing performance and scalability. Key components include clients, servers, and communication protocols that facilitate coordination and data exchange. Common examples are cloud computing and grid computing. This architecture is vital for handling large-scale applications, improving efficiency, and supporting fault tolerance in various domains, from scientific research to enterprise solutions.",
+      ". Web technology encompasses tools and protocols that facilitate the creation and interaction of web applications and services. Web software refers to applications designed to run on web servers, such as content management systems and e-commerce platforms. Web services are standardized methods for enabling communication between different software systems over the internet, typically using protocols like HTTP and XML or JSON for data exchange. Together, they underpin the functionality and connectivity of the modern web.",
+      ". Programming language topics encompass the study of languages used for software development, focusing on syntax, semantics, and implementation. Programming language theory investigates foundational concepts, including type systems, compilers, and language design. Programming language concepts cover key ideas like abstraction, encapsulation, and concurrency, shaping how languages are built and used. Programming language classification categorizes languages based on paradigms (e.g., procedural, functional, object-oriented), syntax, and application domains, aiding in understanding their strengths and weaknesses."
+    ]
+  },
+  "history": {
+    "template": "this book belongs to {c}",
+    "classes": [
+      "World",
+      "Americas",
+      "Asia",
+      "Military",
+      "Europe",
+      "Russia",
+      "Africa",
+      "Ancient Civilizations",
+      "Middle East",
+      "Historical Study & Educational Resources",
+      "Australia & Oceania",
+      "Arctic & Antarctica"
+    ],
+    "descriptions": [
+      " which explores global events and trends throughout history.",
+      " which delves into the rich history of North, Central, and South America.",
+      " which focuses on the diverse cultures and historical developments in Asia.",
+      " which examines wars, conflicts, military strategy, and their impact on history.",
+      " which covers the complex history of the European continent.",
+      " which specifically studies the history of Russia, its empires, and its role in the world.",
+      " which explores the vast and diverse histories of African nations and cultures.",
+      " which investigates the origins, rise, and fall of early civilizations.",
+      " which examines the history of the Middle East, including its cultures and pivotal events.",
+      " which provides tools, guides, and resources for the study of history.",
+      " which focuses on the history of Australia, New Zealand, and Pacific Island nations.",
+      " which explores the history and significance of the polar regions."
+    ]
+  },
+  "children": {
+    "template": "the book is about {c}",
+    "classes": [
+      "Literature & Fiction",
+      "Animals",
+      "Growing Up & Facts of Life",
+      "Humor",
+      "Cars, Trains & Things That Go",
+      "Fairy Tales, Folk Tales & Myths",
+      "Activities, Crafts & Games",
+      "Science Fiction & Fantasy",
+      "Classics",
+      "Mysteries & Detectives",
+      "Action & Adventure",
+      "Geography & Cultures",
+      "Education & Reference",
+      "Arts, Music & Photography",
+      "Holidays & Celebrations",
+      "Science, Nature & How It Works",
+      "Early Learning",
+      "Biographies",
+      "History",
+      "Children's Cookbooks",
+      "Religions",
+      "Sports & Outdoors",
+      "Comics & Graphic Novels",
+      "Computers & Technology"
+    ],
+    "descriptions": [
+      "which develop empathy, vocabulary, and narrative understanding through richly imagined stories that explore character, emotion, and the complexities of life.",
+      "which introduce children to the wonders of the animal kingdom, fostering empathy, curiosity, and a love for nature through stories and facts.",
+      "which guide children through emotional development, relationships, and everyday challenges with gentle, honest narratives that build confidence.",
+      "which delight with silly situations, witty wordplay, and laugh-out-loud characters, encouraging joy, stress relief, and a love for reading through pure fun.",
+      "which captivate young minds with roaring engines, speeding rails, and mechanical marvels, fueling fascination with transportation and engineering.",
+      "which enchant with magical realms, moral lessons, and cultural heritage, helping children explore universal themes through timeless storytelling.",
+      "which inspire creativity and hands-on learning through engaging projects, puzzles, and interactive play designed for fun and skill-building.",
+      "which expand imagination beyond reality with futuristic worlds, magical realms, and extraordinary beings, encouraging wonder and creative problem-solving.",
+      "which preserve timeless tales that have shaped generations, offering enduring lessons in morality, adventure, and the human spirit.",
+      "which challenge young minds with puzzles, clues, and logical deduction, turning reading into an exciting game of solving the unsolvable.",
+      "which transport young readers into thrilling worlds of courage, discovery, and daring exploits that spark imagination and resilience.",
+      "which broaden horizons by showcasing diverse lands, peoples, traditions, and global perspectives, fostering empathy and cultural awareness.",
+      "which provide reliable, age-appropriate information across subjects—from science to social studies—supporting homework, curiosity, and lifelong learning.",
+      "which nurture creative expression and aesthetic appreciation by exploring drawing, painting, instruments, rhythm, and visual storytelling.",
+      "which celebrate seasonal and cultural traditions around the globe, promoting inclusivity, joy, and the shared human experience of marking special times.",
+      "which explain the natural world and scientific principles through clear, engaging text and illustrations, sparking curiosity and inquiry-based learning.",
+      "which lay the foundation for school readiness with colorful books introducing letters, numbers, shapes, colors, and first words through playful repetition.",
+      "which bring inspiring real-life figures to life, teaching children about perseverance, achievement, and the impact one person can make on the world.",
+      "which bring the past to life with accessible stories of people, events, and civilizations, cultivating critical thinking and an understanding of how the world evolved.",
+      "which encourage kitchen exploration and healthy eating habits through simple, fun recipes and step-by-step instructions perfect for little chefs.",
+      "which present spiritual beliefs, values, and traditions in respectful, age-appropriate ways, helping children understand faith and ethics across cultures.",
+      "which celebrate physical activity, teamwork, and the joy of being outside, inspiring children to move, compete, explore, and appreciate nature.",
+      "which combine visual art and narrative to engage reluctant readers and build literacy skills through dynamic storytelling and expressive characters.",
+      "which demystify digital tools and coding concepts, empowering children to understand, create, and innovate in our tech-driven world."
+    ]
+  },
+  "texas": {
+    "template": "this UT CS page is a {c} page",
+    "classes": [
+      "Course",
+      "Project",
+      "Faculty",
+      "Student",
+      "Staff"
+    ],
+    "descriptions": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "cornell": {
+    "template": "this university webpage is a {c} page",
+    "classes": [
+      "Course",
+      "Project",
+      "Faculty",
+      "Student",
+      "Staff"
+    ],
+    "descriptions": [
+      "which contains Cornell course home pages with semester information, lecture schedules, assignments, prelims, TAs, handouts, and other teaching materials",
+      "which presents Cornell computing-related project, institute, laboratory, or technical report pages with research goals, systems, public files, archives, or searchable resources",
+      "which features Cornell faculty or researcher profile pages with publications, research interests, curriculum vitae, office details, and academic affiliations",
+      "which contains Cornell graduate student or personal academic home pages with advisor information, thesis or research topics, resumes, contact details, and scholarly background",
+      "which shows Cornell administrative, support, coordination, or service-oriented pages with staff responsibilities, office contacts, operational information, and institutional assistance functions"
+    ]
+  },
+  "washington": {
+    "template": "this university webpage is a {c} page",
+    "classes": [
+      "Course",
+      "Project",
+      "Faculty",
+      "Student",
+      "Staff"
+    ],
+    "descriptions": [
+      "which encompasses academic courses offered by the university, including course descriptions, syllabi, requirements, and educational content designed for student learning",
+      "which represents research projects and academic initiatives undertaken within the university, showcasing scholarly work, research findings, and collaborative efforts",
+      "which involves faculty members and their academic profiles, including their research interests, publications, teaching responsibilities, and professional achievements",
+      "which contains student profiles and academic records, including enrollment information, academic progress, achievements, and campus involvement",
+      "which shows administrative staff and support personnel who contribute to the university's operations, including their roles, departments, and service functions"
+    ]
+  },
+  "wisconsin": {
+    "template": "this computer science department webpage is a {c} page",
+    "classes": [
+      "Course",
+      "Project",
+      "Faculty",
+      "Student",
+      "Staff"
+    ],
+    "descriptions": [
+      "which encompasses academic courses offered by the university, including course descriptions, syllabi, requirements, and educational content designed for student learning",
+      "which represents research projects and academic initiatives undertaken within the university, showcasing scholarly work, research findings, and collaborative efforts",
+      "which involves faculty members and their academic profiles, including their research interests, publications, teaching responsibilities, and professional achievements",
+      "which contains student profiles and academic records, including enrollment information, academic progress, achievements, and campus involvement",
+      "which shows administrative staff and support personnel who contribute to the university's operations, including their roles, departments, and service functions"
+    ]
+  },
+  "actor": {
+    "template": "this performer is classified as {c}",
+    "classes": [
+      "American film actors (only)",
+      "American film actors and American television actors",
+      "American television actors and American stage actors",
+      "English actors",
+      "Canadian actors"
+    ],
+    "descriptions": [
+      "Actors who work exclusively in American cinema, known primarily for their contributions to film.",
+      "American actors active in both film and television, demonstrating versatility across visual media.",
+      "American actors specializing in television and live theater, with strong roots in performance arts beyond cinema.",
+      "Actors from England, often trained in classical British theatre and recognized for distinctive theatrical and screen styles.",
+      "Actors from Canada, many of whom have achieved prominence in both Canadian and international film and television industries."
+    ]
+  }
+}
