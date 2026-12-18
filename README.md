@@ -1,6 +1,6 @@
 # TRACE
 
-**Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models**
+**[Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models](https://openreview.net/pdf?id=2vn2dWrcD4)**
 
 Chunchun Chen, Zhen Luo, Xing Wei, Yuxing Zhang, Xiaofeng Cao, Rui Fan, Ambuj Singh, Wei Ye
 
