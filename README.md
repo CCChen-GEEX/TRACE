@@ -1,5 +1,11 @@
 # TRACE
 
+**Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models**
+
+Chunchun Chen, Zhen Luo, Xing Wei, Yuxing Zhang, Xiaofeng Cao, Rui Fan, Ambuj Singh, Wei Ye
+
+*The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*
+
 > **Abstract:** This work investigates robust graph learning within graph foundation models. Prior studies primarily rely on data-centric structural purification or adversarial augmentation during training to achieve robustness. However, in practical zero-shot inference, such methods remain vulnerable to unseen adversarial structures because of static defenses and prohibitive retraining costs. We propose Test-time gRaph recAlibration for enhancing robust zero-shot inferenCE (TRACE). TRACE selectively learns a structural anti-attack directly on noisy graphs during inference, neutralizing adversarial perturbations while preserving clean-graph performance. Specifically, TRACE introduces a non-parametric diagnostic metric based on smoothed spectral entropy to quantify structural-semantic misalignment induced by adversarial attacks, providing an adaptive recalibration trigger. Furthermore, a uniformity-guided objective leverages semantic anchors from pretrained text encoders to guide the distorted graph back to the clean manifold. To ensure efficiency for sparse graph encoders, a first-order gradient-based edge-flipping strategy reconstructs the optimal graph structure directly in the discrete domain. Extensive experiments across benchmark datasets and graph attacks demonstrate TRACE's superiority over state-of-the-art baselines.
 
 ## 🖼️ Framework
